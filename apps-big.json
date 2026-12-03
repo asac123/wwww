@@ -1,0 +1,3554 @@
+{
+  "name": "Monika 大容量软件源",
+  "identifier": "online.xccmyvps.ipa.source.big",
+  "website": "https://ipa.xccmyvps.online",
+  "subtitle": "大容量 LiveContainer 软件源（100+ 应用，每 2 天更新）",
+  "iconURL": "https://ipa.xccmyvps.online/icon.png",
+  "headerURL": "https://ipa.xccmyvps.online/icon.png",
+  "apps": [
+    {
+      "name": "3Speak",
+      "bundleIdentifier": "com.example.acela",
+      "developerName": "spknetwork",
+      "subtitle": "去中心化视频平台",
+      "version": "1.0.3_48",
+      "versionDate": "2022-12-07",
+      "downloadURL": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/altStore_app_which_allows_custom_sources.ipa",
+      "localizedDescription": "去中心化视频平台",
+      "versions": [
+        {
+          "version": "1.0.3_48",
+          "date": "2022-12-07",
+          "downloadURL": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/altStore_app_which_allows_custom_sources.ipa",
+          "localizedDescription": "去中心化视频平台"
+        }
+      ],
+      "iconURL": "https://github.com/spknetwork.png"
+    },
+    {
+      "name": "ActiveGS",
+      "bundleIdentifier": "com.yoshisuga.activeGS",
+      "developerName": "yoshisuga",
+      "subtitle": "Apple IIgs 模拟器",
+      "version": "2021.9",
+      "versionDate": "2021-09-23",
+      "downloadURL": "https://github.com/yoshisuga/activegs-ios/releases/download/2021.9/ActiveGS.ipa",
+      "localizedDescription": "Apple IIgs 模拟器",
+      "versions": [
+        {
+          "version": "2021.9",
+          "date": "2021-09-23",
+          "downloadURL": "https://github.com/yoshisuga/activegs-ios/releases/download/2021.9/ActiveGS.ipa",
+          "localizedDescription": "Apple IIgs 模拟器"
+        }
+      ],
+      "iconURL": "https://github.com/yoshisuga.png"
+    },
+    {
+      "name": "AerioTV",
+      "bundleIdentifier": "app.molinete.aerio",
+      "developerName": "jonzey231",
+      "subtitle": "直播电视播放器",
+      "version": "1.8.45",
+      "versionDate": "2026-11-16",
+      "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
+      "localizedDescription": "直播电视与点播播放器，支持 M3U/Xtream 与 EPG。",
+      "versions": [
+        {
+          "version": "1.8.45",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
+          "localizedDescription": "直播电视与点播播放器，支持 M3U/Xtream 与 EPG。"
+        },
+        {
+          "version": "1.8.44",
+          "date": "2026-10-16",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.44/Aerio_iOS_1.8.44.ipa",
+          "localizedDescription": "直播电视与点播播放器，支持 M3U/Xtream 与 EPG。"
+        },
+        {
+          "version": "1.8.43",
+          "date": "2026-10-14",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.43/Aerio_iOS_1.8.43.ipa",
+          "localizedDescription": "直播电视与点播播放器，支持 M3U/Xtream 与 EPG。"
+        },
+        {
+          "version": "1.8.42",
+          "date": "2026-10-12",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.42/Aerio_iOS_1.8.42.ipa",
+          "localizedDescription": "直播电视与点播播放器，支持 M3U/Xtream 与 EPG。"
+        },
+        {
+          "version": "1.8.41",
+          "date": "2026-10-05",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.41/Aerio_iOS_1.8.41.ipa",
+          "localizedDescription": "直播电视与点播播放器，支持 M3U/Xtream 与 EPG。"
+        }
+      ],
+      "iconURL": "https://github.com/jonzey231.png"
+    },
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Aidoku",
+      "subtitle": "漫画阅读器",
+      "version": "0.9-4",
+      "versionDate": "2026-10-16",
+      "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9-4/Aidoku.ipa",
+      "localizedDescription": "漫画阅读器，支持多图源。",
+      "versions": [
+        {
+          "version": "0.9-4",
+          "date": "2026-10-16",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9-4/Aidoku.ipa",
+          "localizedDescription": "漫画阅读器，支持多图源。"
+        },
+        {
+          "version": "0.9.1",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "localizedDescription": "漫画阅读器，支持多图源。"
+        },
+        {
+          "version": "0.9",
+          "date": "2026-09-03",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9/Aidoku.ipa",
+          "localizedDescription": "漫画阅读器，支持多图源。"
+        },
+        {
+          "version": "0.8.4",
+          "date": "2026-07-03",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.4/Aidoku.ipa",
+          "localizedDescription": "漫画阅读器，支持多图源。"
+        },
+        {
+          "version": "0.8.3",
+          "date": "2026-05-18",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.3/Aidoku.ipa",
+          "localizedDescription": "漫画阅读器，支持多图源。"
+        }
+      ],
+      "iconURL": "https://github.com/Aidoku.png"
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "online.xccmyvps.ipa.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "在设备上装 AltStore",
+      "version": "2.0.0",
+      "versionDate": "2026-11-30",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
+      "localizedDescription": "在设备上安装 AltStore/SideStore，无需电脑。",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
+          "localizedDescription": "在设备上安装 AltStore/SideStore，无需电脑。"
+        },
+        {
+          "version": "1.9.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.9.0/AltLoad.ipa",
+          "localizedDescription": "在设备上安装 AltStore/SideStore，无需电脑。"
+        },
+        {
+          "version": "1.8.1",
+          "date": "2026-11-25",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.1/AltLoad.ipa",
+          "localizedDescription": "在设备上安装 AltStore/SideStore，无需电脑。"
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.0/AltLoad.ipa",
+          "localizedDescription": "在设备上安装 AltStore/SideStore，无需电脑。"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.6.1/AltLoad.ipa",
+          "localizedDescription": "在设备上安装 AltStore/SideStore，无需电脑。"
+        }
+      ],
+      "iconURL": "https://github.com/mirazbakis.png"
+    },
+    {
+      "name": "AltStore",
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "developerName": "Riley Testut",
+      "subtitle": "侧载签名工具",
+      "version": "2.3",
+      "versionDate": "2026-09-30",
+      "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+      "localizedDescription": "侧载签名安装工具，需电脑配合 AltServer。",
+      "versions": [
+        {
+          "version": "2.3",
+          "date": "2026-09-30",
+          "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+          "localizedDescription": "侧载签名安装工具，需电脑配合 AltServer。"
+        }
+      ],
+      "iconURL": "https://github.com/altstoreio.png"
+    },
+    {
+      "name": "Amperfy",
+      "bundleIdentifier": "online.xccmyvps.ipa.bleeez.amperfy",
+      "developerName": "BLeeEZ",
+      "subtitle": "Subsonic 音乐客户端",
+      "version": "0.3.2",
+      "versionDate": "2020-03-19",
+      "downloadURL": "https://github.com/BLeeEZ/amperfy/releases/download/v0.3.2/Amperfy.ipa",
+      "localizedDescription": "Subsonic 音乐服务器客户端。",
+      "versions": [
+        {
+          "version": "0.3.2",
+          "date": "2020-03-19",
+          "downloadURL": "https://github.com/BLeeEZ/amperfy/releases/download/v0.3.2/Amperfy.ipa",
+          "localizedDescription": "Subsonic 音乐服务器客户端。"
+        },
+        {
+          "version": "0.3.1",
+          "date": "2020-02-01",
+          "downloadURL": "https://github.com/BLeeEZ/amperfy/releases/download/v0.3.1/Amperfy.ipa",
+          "localizedDescription": "Subsonic 音乐服务器客户端。"
+        }
+      ],
+      "iconURL": "https://github.com/BLeeEZ.png"
+    },
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "online.xccmyvps.ipa.imxieyi.kernarium",
+      "developerName": "imxieyi",
+      "subtitle": "在 iOS 上运行 Android",
+      "version": "andarium-1.2",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+      "localizedDescription": "在 iOS 上运行 Android 系统。",
+      "versions": [
+        {
+          "version": "andarium-1.2",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "localizedDescription": "在 iOS 上运行 Android 系统。"
+        },
+        {
+          "version": "andarium-1.1",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
+          "localizedDescription": "在 iOS 上运行 Android 系统。"
+        },
+        {
+          "version": "1.0b15-release",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/1.0b15-release/Andarium-1.0-15.ipa",
+          "localizedDescription": "在 iOS 上运行 Android 系统。"
+        }
+      ],
+      "iconURL": "https://github.com/imxieyi.png"
+    },
+    {
+      "name": "Apollo (Patched)",
+      "bundleIdentifier": "com.christianselig.Apollo",
+      "developerName": "ichitaso",
+      "subtitle": "Reddit 客户端",
+      "version": "0.1.3",
+      "versionDate": "2026-11-17",
+      "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.1.3/Apollo-1.15.11_ApolloPatcher_0.1.3.ipa",
+      "localizedDescription": "Reddit 第三方客户端 Apollo（已修补，填自己的 API Key 可用）。",
+      "versions": [
+        {
+          "version": "0.1.3",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.1.3/Apollo-1.15.11_ApolloPatcher_0.1.3.ipa",
+          "localizedDescription": "Reddit 第三方客户端 Apollo（已修补，填自己的 API Key 可用）。"
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.1.2/Apollo-1.15.11_ApolloPatcher_0.1.2.ipa",
+          "localizedDescription": "Reddit 第三方客户端 Apollo（已修补，填自己的 API Key 可用）。"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-02-18",
+          "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.1.0/Apollo-1.15.11_ApolloPatcher_0.1.0.ipa",
+          "localizedDescription": "Reddit 第三方客户端 Apollo（已修补，填自己的 API Key 可用）。"
+        },
+        {
+          "version": "0.0.9",
+          "date": "2024-07-26",
+          "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.0.9/Apollo_1.15.11_ApolloPatcher_0.0.9.ipa",
+          "localizedDescription": "Reddit 第三方客户端 Apollo（已修补，填自己的 API Key 可用）。"
+        },
+        {
+          "version": "0.0.8",
+          "date": "2024-03-02",
+          "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.0.8/Apollo_1.15.11_ApolloPatcher_0.0.8.ipa",
+          "localizedDescription": "Reddit 第三方客户端 Apollo（已修补，填自己的 API Key 可用）。"
+        }
+      ],
+      "iconURL": "https://github.com/ichitaso.png"
+    },
+    {
+      "name": "AppDB",
+      "bundleIdentifier": "it.ned.appdb-ios",
+      "developerName": "n3d1117",
+      "subtitle": "第三方应用商店客户端",
+      "version": "1.1.6",
+      "versionDate": "2023-08-24",
+      "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.6/appdb-v1.1.6-stev3fvcks.ipa",
+      "localizedDescription": "AppDB 第三方应用商店客户端，浏览安装海量侧载应用。",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2023-08-24",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.6/appdb-v1.1.6-stev3fvcks.ipa",
+          "localizedDescription": "AppDB 第三方应用商店客户端，浏览安装海量侧载应用。"
+        },
+        {
+          "version": "1.1.5",
+          "date": "2023-04-06",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.5/appdb-v1.1.5-stev3fvcks.ipa",
+          "localizedDescription": "AppDB 第三方应用商店客户端，浏览安装海量侧载应用。"
+        },
+        {
+          "version": "1.1.4",
+          "date": "2023-04-03",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.4/appdb_1.1.4.ipa",
+          "localizedDescription": "AppDB 第三方应用商店客户端，浏览安装海量侧载应用。"
+        },
+        {
+          "version": "1.1.3",
+          "date": "2022-03-24",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.3/appdb_1.1.3_hotfix4.ipa",
+          "localizedDescription": "AppDB 第三方应用商店客户端，浏览安装海量侧载应用。"
+        },
+        {
+          "version": "1.1.2",
+          "date": "2022-01-05",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.2/appdb_1.1.2.ipa",
+          "localizedDescription": "AppDB 第三方应用商店客户端，浏览安装海量侧载应用。"
+        }
+      ],
+      "iconURL": "https://github.com/n3d1117.png"
+    },
+    {
+      "name": "ARMSX2",
+      "bundleIdentifier": "online.xccmyvps.ipa.armsx2.armsx2",
+      "developerName": "ARMSX2",
+      "subtitle": "PS2 模拟器",
+      "version": "iOSv2.6.1",
+      "versionDate": "2026-11-25",
+      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
+      "localizedDescription": "PS2 模拟器。",
+      "versions": [
+        {
+          "version": "iOSv2.6.1",
+          "date": "2026-11-25",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
+          "localizedDescription": "PS2 模拟器。"
+        },
+        {
+          "version": "iOSv2.6.0",
+          "date": "2026-10-02",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.0/ARMSX2-iOS-2.6.0.ipa",
+          "localizedDescription": "PS2 模拟器。"
+        },
+        {
+          "version": "iOSv2.5.2",
+          "date": "2026-08-06",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.5.2/ARMSX2-iOS-2.5.2.ipa",
+          "localizedDescription": "PS2 模拟器。"
+        },
+        {
+          "version": "iOSv2.5.1",
+          "date": "2026-07-31",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.5.1/ARMSX2-iOS-2.5.1.ipa",
+          "localizedDescription": "PS2 模拟器。"
+        },
+        {
+          "version": "iOSv2.5.0",
+          "date": "2026-07-30",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.5.0/ARMSX2-iOS-2.5.0.ipa",
+          "localizedDescription": "PS2 模拟器。"
+        }
+      ],
+      "iconURL": "https://github.com/ARMSX2.png"
+    },
+    {
+      "name": "Artemis",
+      "bundleIdentifier": "com.github.auties00.artemis",
+      "developerName": "auties00",
+      "subtitle": "Reddit 客户端",
+      "version": "3.0-19",
+      "versionDate": "2024-10-31",
+      "downloadURL": "https://github.com/Auties00/Artemis/releases/download/3.0-19/Artemis.ipa",
+      "localizedDescription": "Reddit 客户端",
+      "versions": [
+        {
+          "version": "3.0-19",
+          "date": "2024-10-31",
+          "downloadURL": "https://github.com/Auties00/Artemis/releases/download/3.0-19/Artemis.ipa",
+          "localizedDescription": "Reddit 客户端"
+        },
+        {
+          "version": "2.0-16",
+          "date": "2024-09-28",
+          "downloadURL": "https://github.com/Auties00/Artemis/releases/download/2.0-16/artemis.ipa",
+          "localizedDescription": "Reddit 客户端"
+        },
+        {
+          "version": "2.0",
+          "date": "2024-09-06",
+          "downloadURL": "https://github.com/Auties00/Artemis/releases/download/2.0/Artemis.ipa",
+          "localizedDescription": "Reddit 客户端"
+        }
+      ],
+      "iconURL": "https://github.com/auties00.png"
+    },
+    {
+      "name": "Azula",
+      "bundleIdentifier": "com.paisseon.Azula",
+      "developerName": "Paisseon",
+      "subtitle": "给 IPA 注入动态库",
+      "version": "1.0.1",
+      "versionDate": "2023-03-16",
+      "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.1/Azula.ipa",
+      "localizedDescription": "在设备上给 IPA 注入动态库（dylib），无需电脑。",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2023-03-16",
+          "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.1/Azula.ipa",
+          "localizedDescription": "在设备上给 IPA 注入动态库（dylib），无需电脑。"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2023-03-14",
+          "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.0/Azula.ipa",
+          "localizedDescription": "在设备上给 IPA 注入动态库（dylib），无需电脑。"
+        }
+      ],
+      "iconURL": "https://github.com/Paisseon.png"
+    },
+    {
+      "name": "BHTikTok",
+      "bundleIdentifier": "online.xccmyvps.ipa.bandarhl.bhtiktok",
+      "developerName": "BandarHL",
+      "subtitle": "TikTok 增强版",
+      "version": "0.0.1",
+      "versionDate": "2023-07-12",
+      "downloadURL": "https://github.com/BandarHL/BHTikTok/releases/download/0.0.1/TikTok_30.3.0_BHTikTok_0.0.1.ipa",
+      "localizedDescription": "TikTok 增强版：去广告、下载视频。",
+      "versions": [
+        {
+          "version": "0.0.1",
+          "date": "2023-07-12",
+          "downloadURL": "https://github.com/BandarHL/BHTikTok/releases/download/0.0.1/TikTok_30.3.0_BHTikTok_0.0.1.ipa",
+          "localizedDescription": "TikTok 增强版：去广告、下载视频。"
+        }
+      ],
+      "iconURL": "https://github.com/BandarHL.png"
+    },
+    {
+      "name": "BHTwitter",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "BandarHL",
+      "subtitle": "X/Twitter 增强版",
+      "version": "4.4",
+      "versionDate": "2025-05-13",
+      "downloadURL": "https://github.com/BandarHL/BHTwitter/releases/download/4.4/BHTwitter-sideloaded.ipa",
+      "localizedDescription": "X/Twitter 增强版：去广告、下载视频图片、解锁高级功能。",
+      "versions": [
+        {
+          "version": "4.4",
+          "date": "2025-05-13",
+          "downloadURL": "https://github.com/BandarHL/BHTwitter/releases/download/4.4/BHTwitter-sideloaded.ipa",
+          "localizedDescription": "X/Twitter 增强版：去广告、下载视频图片、解锁高级功能。"
+        },
+        {
+          "version": "4.3",
+          "date": "2024-02-10",
+          "downloadURL": "https://github.com/BandarHL/BHTwitter/releases/download/4.3/BHTwitter-sideloaded.ipa",
+          "localizedDescription": "X/Twitter 增强版：去广告、下载视频图片、解锁高级功能。"
+        },
+        {
+          "version": "4.2-1",
+          "date": "2023-12-17",
+          "downloadURL": "https://github.com/BandarHL/BHTwitter/releases/download/4.2-1/BHTwitter-sideloaded.ipa",
+          "localizedDescription": "X/Twitter 增强版：去广告、下载视频图片、解锁高级功能。"
+        },
+        {
+          "version": "4.2",
+          "date": "2023-12-14",
+          "downloadURL": "https://github.com/BandarHL/BHTwitter/releases/download/4.2/BHTwitter-sideloaded.ipa",
+          "localizedDescription": "X/Twitter 增强版：去广告、下载视频图片、解锁高级功能。"
+        },
+        {
+          "version": "4.1",
+          "date": "2023-12-08",
+          "downloadURL": "https://github.com/BandarHL/BHTwitter/releases/download/4.1/Twitter_10.19_BHTwitter_4.1.ipa",
+          "localizedDescription": "X/Twitter 增强版：去广告、下载视频图片、解锁高级功能。"
+        }
+      ],
+      "iconURL": "https://github.com/BandarHL.png"
+    },
+    {
+      "name": "Blurt",
+      "bundleIdentifier": "blog.blurt.blurt",
+      "developerName": "sag333ar",
+      "subtitle": "博客应用",
+      "version": "1.0.7(36)",
+      "versionDate": "2023-01-01",
+      "downloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7%2836%29/Runner.ipa",
+      "localizedDescription": "博客应用",
+      "versions": [
+        {
+          "version": "1.0.7(36)",
+          "date": "2023-01-01",
+          "downloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7%2836%29/Runner.ipa",
+          "localizedDescription": "博客应用"
+        },
+        {
+          "version": "1.0.6(35)",
+          "date": "2022-12-24",
+          "downloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.6%2835%29/Runner.ipa",
+          "localizedDescription": "博客应用"
+        }
+      ],
+      "iconURL": "https://github.com/sag333ar.png"
+    },
+    {
+      "name": "Code App",
+      "bundleIdentifier": "online.xccmyvps.ipa.thebaselab.codeapp",
+      "developerName": "thebaselab",
+      "subtitle": "iOS 代码编辑器",
+      "version": "1.12.4",
+      "versionDate": "2026-11-23",
+      "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+      "localizedDescription": "iOS 代码编辑器，支持多种语言。",
+      "versions": [
+        {
+          "version": "1.12.4",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+          "localizedDescription": "iOS 代码编辑器，支持多种语言。"
+        }
+      ],
+      "iconURL": "https://github.com/thebaselab.png"
+    },
+    {
+      "name": "Countdown",
+      "bundleIdentifier": "com.neo.countdown",
+      "developerName": "neoarz",
+      "subtitle": "倒计时应用",
+      "version": "1.6",
+      "versionDate": "2025-02-24",
+      "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/1.6/Countdown.ipa",
+      "localizedDescription": "倒计时应用",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2025-02-24",
+          "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/1.6/Countdown.ipa",
+          "localizedDescription": "倒计时应用"
+        },
+        {
+          "version": "1.5",
+          "date": "2025-01-28",
+          "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/1.5/Countdown.ipa",
+          "localizedDescription": "倒计时应用"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2025-01-21",
+          "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/1.4.1/Countdown.ipa",
+          "localizedDescription": "倒计时应用"
+        },
+        {
+          "version": "1.4",
+          "date": "2025-01-19",
+          "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/v1.4/Countdown.ipa",
+          "localizedDescription": "倒计时应用"
+        },
+        {
+          "version": "1.3",
+          "date": "2025-01-16",
+          "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/v1.3/Countdown.ipa",
+          "localizedDescription": "倒计时应用"
+        }
+      ],
+      "iconURL": "https://github.com/neoarz.png"
+    },
+    {
+      "name": "Cowabunga",
+      "bundleIdentifier": "com.leemin.Cowabunga",
+      "developerName": "leminlimez",
+      "subtitle": "iOS 自定义工具",
+      "version": "10.3.2",
+      "versionDate": "2023-05-29",
+      "downloadURL": "https://github.com/leminlimez/Cowabunga/releases/download/v10.3.2/Cowabunga.ipa",
+      "localizedDescription": "iOS 自定义工具：主题、图标、状态栏修改，无需越狱。",
+      "versions": [
+        {
+          "version": "10.3.2",
+          "date": "2023-05-29",
+          "downloadURL": "https://github.com/leminlimez/Cowabunga/releases/download/v10.3.2/Cowabunga.ipa",
+          "localizedDescription": "iOS 自定义工具：主题、图标、状态栏修改，无需越狱。"
+        },
+        {
+          "version": "10.3.1",
+          "date": "2023-05-29",
+          "downloadURL": "https://github.com/leminlimez/Cowabunga/releases/download/v10.3.1/Cowabunga.ipa",
+          "localizedDescription": "iOS 自定义工具：主题、图标、状态栏修改，无需越狱。"
+        },
+        {
+          "version": "10.3.0",
+          "date": "2023-05-29",
+          "downloadURL": "https://github.com/leminlimez/Cowabunga/releases/download/v10.3.0/Cowabunga.ipa",
+          "localizedDescription": "iOS 自定义工具：主题、图标、状态栏修改，无需越狱。"
+        },
+        {
+          "version": "10.2.0",
+          "date": "2023-05-12",
+          "downloadURL": "https://github.com/leminlimez/Cowabunga/releases/download/v10.2.0/Cowabunga.ipa",
+          "localizedDescription": "iOS 自定义工具：主题、图标、状态栏修改，无需越狱。"
+        },
+        {
+          "version": "10.1.1",
+          "date": "2023-03-30",
+          "downloadURL": "https://github.com/leminlimez/Cowabunga/releases/download/v10.1.1/Cowabunga.ipa",
+          "localizedDescription": "iOS 自定义工具：主题、图标、状态栏修改，无需越狱。"
+        }
+      ],
+      "iconURL": "https://github.com/leminlimez.png"
+    },
+    {
+      "name": "Crunchyroll++",
+      "bundleIdentifier": "com.crunchyroll.iphone",
+      "developerName": "QuarkSources",
+      "subtitle": "Crunchyroll 增强版（去广告）",
+      "version": "1.0",
+      "versionDate": "2023-01-01",
+      "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Crunchyroll++.ipa",
+      "localizedDescription": "Crunchyroll 增强版（去广告）",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2023-01-01",
+          "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Crunchyroll++.ipa",
+          "localizedDescription": "Crunchyroll 增强版（去广告）"
+        }
+      ],
+      "iconURL": "https://github.com/QuarkSources.png"
+    },
+    {
+      "name": "DebToIPA",
+      "bundleIdentifier": "net.sourceloc.DebToIPA",
+      "developerName": "sourcelocation",
+      "subtitle": ".deb 转 .ipa",
+      "version": "1.1.1",
+      "versionDate": "2022-10-18",
+      "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.1.1/DebToIPA-1.1.1.ipa",
+      "localizedDescription": "把越狱 .deb 包转成可侧载的 .ipa，直接在设备上完成。",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2022-10-18",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.1.1/DebToIPA-1.1.1.ipa",
+          "localizedDescription": "把越狱 .deb 包转成可侧载的 .ipa，直接在设备上完成。"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2022-10-15",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.0.2/DebToIPA-1.0.2.ipa",
+          "localizedDescription": "把越狱 .deb 包转成可侧载的 .ipa，直接在设备上完成。"
+        },
+        {
+          "version": "1.0",
+          "date": "2022-10-15",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.0/DebToIPA-1.0.1.ipa",
+          "localizedDescription": "把越狱 .deb 包转成可侧载的 .ipa，直接在设备上完成。"
+        }
+      ],
+      "iconURL": "https://github.com/sourcelocation.png"
+    },
+    {
+      "name": "Delta iPac Edition",
+      "bundleIdentifier": "com.ianclawson.DeltaPacEdition",
+      "developerName": "ianclawson",
+      "subtitle": "多机种复古游戏模拟器（Delta 分支）",
+      "version": "1.0.1",
+      "versionDate": "2021-11-19",
+      "downloadURL": "https://github.com/ianclawson/Delta-iPac-Edition/releases/download/1.0.1/Delta-iPac.ipa",
+      "localizedDescription": "多机种复古游戏模拟器（Delta 分支）",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2021-11-19",
+          "downloadURL": "https://github.com/ianclawson/Delta-iPac-Edition/releases/download/1.0.1/Delta-iPac.ipa",
+          "localizedDescription": "多机种复古游戏模拟器（Delta 分支）"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2021-11-19",
+          "downloadURL": "https://github.com/ianclawson/Delta-iPac-Edition/releases/download/1.0.0/Delta-iPac.ipa",
+          "localizedDescription": "多机种复古游戏模拟器（Delta 分支）"
+        }
+      ],
+      "iconURL": "https://github.com/ianclawson.png"
+    },
+    {
+      "name": "Deltroid",
+      "bundleIdentifier": "com.rileytestut.Deltroid",
+      "developerName": "lonkelle",
+      "subtitle": "多机种复古游戏模拟器（Delta 分支）",
+      "version": "0.9.1",
+      "versionDate": "2023-02-02",
+      "downloadURL": "https://github.com/lonkelle/Deltroid/releases/download/v0.9.1/Deltroid.ipa",
+      "localizedDescription": "多机种复古游戏模拟器（Delta 分支）",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2023-02-02",
+          "downloadURL": "https://github.com/lonkelle/Deltroid/releases/download/v0.9.1/Deltroid.ipa",
+          "localizedDescription": "多机种复古游戏模拟器（Delta 分支）"
+        }
+      ],
+      "iconURL": "https://github.com/lonkelle.png"
+    },
+    {
+      "name": "DevilutionX",
+      "bundleIdentifier": "online.xccmyvps.ipa.diasurgical.devilutionx",
+      "developerName": "DevilutionX",
+      "subtitle": "暗黑破坏神 1",
+      "version": "1.5.5",
+      "versionDate": "2025-10-30",
+      "downloadURL": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-iOS.ipa",
+      "localizedDescription": "开源暗黑破坏神 1 移植版。",
+      "versions": [
+        {
+          "version": "1.5.5",
+          "date": "2025-10-30",
+          "downloadURL": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-iOS.ipa",
+          "localizedDescription": "开源暗黑破坏神 1 移植版。"
+        },
+        {
+          "version": "1.5.4",
+          "date": "2025-02-08",
+          "downloadURL": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.4/devilutionx-iOS.ipa",
+          "localizedDescription": "开源暗黑破坏神 1 移植版。"
+        },
+        {
+          "version": "1.5.3",
+          "date": "2024-08-31",
+          "downloadURL": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.3/devilutionx-iOS.ipa",
+          "localizedDescription": "开源暗黑破坏神 1 移植版。"
+        },
+        {
+          "version": "1.5.2",
+          "date": "2024-02-05",
+          "downloadURL": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.2/devilutionx-iOS.ipa",
+          "localizedDescription": "开源暗黑破坏神 1 移植版。"
+        },
+        {
+          "version": "1.5.1",
+          "date": "2023-09-01",
+          "downloadURL": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.1/devilutionx-iOS.ipa",
+          "localizedDescription": "开源暗黑破坏神 1 移植版。"
+        }
+      ],
+      "iconURL": "https://github.com/diasurgical.png"
+    },
+    {
+      "name": "DLiPA",
+      "bundleIdentifier": "online.xccmyvps.ipa.ahmedbafkir.dlipa",
+      "developerName": "AhmedBafkir",
+      "subtitle": "下载 App Store 的 IPA",
+      "version": "1.4",
+      "versionDate": "2026-08-03",
+      "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
+      "localizedDescription": "下载 App Store 应用的 IPA 文件。",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-08-03",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
+          "localizedDescription": "下载 App Store 应用的 IPA 文件。"
+        },
+        {
+          "version": "1.3",
+          "date": "2026-06-17",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.3/DLiPA_v1.3.ipa",
+          "localizedDescription": "下载 App Store 应用的 IPA 文件。"
+        },
+        {
+          "version": "1.2",
+          "date": "2026-02-22",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.2/DLiPA_v1.2.ipa",
+          "localizedDescription": "下载 App Store 应用的 IPA 文件。"
+        },
+        {
+          "version": "1.1",
+          "date": "2025-11-16",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.1/DLiPA_v1.1.ipa",
+          "localizedDescription": "下载 App Store 应用的 IPA 文件。"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2025-06-07",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/1.0.0/DLiPA_v1.0.0.ipa",
+          "localizedDescription": "下载 App Store 应用的 IPA 文件。"
+        }
+      ],
+      "iconURL": "https://github.com/AhmedBafkir.png"
+    },
+    {
+      "name": "Dopamine",
+      "bundleIdentifier": "online.xccmyvps.ipa.opa334.dopamine",
+      "developerName": "opa334",
+      "subtitle": "iOS 越狱工具",
+      "version": "3.0.13",
+      "versionDate": "2026-11-03",
+      "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.13/Dopamine.ipa",
+      "localizedDescription": "iOS 越狱工具。",
+      "versions": [
+        {
+          "version": "3.0.13",
+          "date": "2026-11-03",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.13/Dopamine.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "3.0.12",
+          "date": "2026-10-20",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.12/Dopamine.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "3.0.11",
+          "date": "2026-10-12",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.11/Dopamine.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "3.0.10",
+          "date": "2026-09-23",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.10/Dopamine.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "3.0.9",
+          "date": "2026-08-22",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.9/Dopamine.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        }
+      ],
+      "iconURL": "https://github.com/opa334.png"
+    },
+    {
+      "name": "DukeX",
+      "bundleIdentifier": "online.xccmyvps.ipa.maftymanicemu.dukex",
+      "developerName": "MaftyManicEMU",
+      "subtitle": "毁灭公爵 3D",
+      "version": "1.0.2",
+      "versionDate": "2026-06-30",
+      "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.2/DukeX.v1.0.2.ipa",
+      "localizedDescription": "毁灭公爵 3D iOS 移植版。",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-06-30",
+          "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.2/DukeX.v1.0.2.ipa",
+          "localizedDescription": "毁灭公爵 3D iOS 移植版。"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-06-08",
+          "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.1/DukeX.v1.0.1.ipa",
+          "localizedDescription": "毁灭公爵 3D iOS 移植版。"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-05-18",
+          "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.0/DukeX.v1.0.0.ipa",
+          "localizedDescription": "毁灭公爵 3D iOS 移植版。"
+        },
+        {
+          "version": "0.1.5",
+          "date": "2026-05-17",
+          "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v0.1.5/DukeX.Alpha.Build.v0.1.5.ipa",
+          "localizedDescription": "毁灭公爵 3D iOS 移植版。"
+        },
+        {
+          "version": "0.1.4",
+          "date": "2026-05-16",
+          "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v0.1.4/DukeX.Alpha.Build.v0.1.4.ipa",
+          "localizedDescription": "毁灭公爵 3D iOS 移植版。"
+        }
+      ],
+      "iconURL": "https://github.com/MaftyManicEMU.png"
+    },
+    {
+      "name": "EhPanda",
+      "bundleIdentifier": "app.ehpanda",
+      "developerName": "EhPanda-Team",
+      "subtitle": "E-Hentai 客户端",
+      "version": "3.1.0",
+      "versionDate": "2026-11-30",
+      "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+      "localizedDescription": "E-Hentai 客户端",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+          "localizedDescription": "E-Hentai 客户端"
+        },
+        {
+          "version": "3.0.0",
+          "date": "2026-11-12",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.0.0/EhPanda-AltStore.ipa",
+          "localizedDescription": "E-Hentai 客户端"
+        },
+        {
+          "version": "2.8.1",
+          "date": "2026-07-20",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa",
+          "localizedDescription": "E-Hentai 客户端"
+        },
+        {
+          "version": "2.7.10",
+          "date": "2024-12-21",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.7.10/EhPanda.ipa",
+          "localizedDescription": "E-Hentai 客户端"
+        },
+        {
+          "version": "2.7.9",
+          "date": "2024-12-15",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.7.9/EhPanda.ipa",
+          "localizedDescription": "E-Hentai 客户端"
+        }
+      ],
+      "iconURL": "https://github.com/EhPanda-Team.png"
+    },
+    {
+      "name": "Enmity",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "enmity-mod",
+      "subtitle": "Discord 插件增强客户端",
+      "version": "2.2.6",
+      "versionDate": "2025-01-08",
+      "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.6/Enmity.Development.ipa",
+      "localizedDescription": "Discord 插件增强客户端",
+      "versions": [
+        {
+          "version": "2.2.6",
+          "date": "2025-01-08",
+          "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.6/Enmity.Development.ipa",
+          "localizedDescription": "Discord 插件增强客户端"
+        },
+        {
+          "version": "2.2.5",
+          "date": "2023-04-25",
+          "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.5/Enmity.Development.ipa",
+          "localizedDescription": "Discord 插件增强客户端"
+        },
+        {
+          "version": "2.2.4",
+          "date": "2023-04-14",
+          "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.4/Enmity.Development.ipa",
+          "localizedDescription": "Discord 插件增强客户端"
+        },
+        {
+          "version": "2.2.3",
+          "date": "2023-04-14",
+          "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.3/Enmity.Development.ipa",
+          "localizedDescription": "Discord 插件增强客户端"
+        },
+        {
+          "version": "2.2.2",
+          "date": "2023-04-12",
+          "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.2/Enmity.Development.ipa",
+          "localizedDescription": "Discord 插件增强客户端"
+        }
+      ],
+      "iconURL": "https://github.com/enmity-mod.png"
+    },
+    {
+      "name": "EnSign",
+      "bundleIdentifier": "online.xccmyvps.ipa.cc158999.ensign",
+      "developerName": "cc158999",
+      "subtitle": "设备端签名工具",
+      "version": "2.1.5",
+      "versionDate": "2026-08-09",
+      "downloadURL": "https://github.com/cc158999/EnSign/releases/download/2.1.5/ESign-2.1.5.1.ipa",
+      "localizedDescription": "设备端一体化签名工具，支持插件注入与软件源。",
+      "versions": [
+        {
+          "version": "2.1.5",
+          "date": "2026-08-09",
+          "downloadURL": "https://github.com/cc158999/EnSign/releases/download/2.1.5/ESign-2.1.5.1.ipa",
+          "localizedDescription": "设备端一体化签名工具，支持插件注入与软件源。"
+        },
+        {
+          "version": "2.1.3",
+          "date": "2026-08-04",
+          "downloadURL": "https://github.com/cc158999/EnSign/releases/download/v2.1.3/-2.1.3.1.ipa",
+          "localizedDescription": "设备端一体化签名工具，支持插件注入与软件源。"
+        }
+      ],
+      "iconURL": "https://github.com/cc158999.png"
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "online.xccmyvps.ipa.khcrysalis.feather",
+      "developerName": "khcrysalis",
+      "subtitle": "设备端侧载签名工具",
+      "version": "2.9.0",
+      "versionDate": "2026-07-05",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+      "localizedDescription": "设备端侧载签名工具",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-07-05",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "localizedDescription": "设备端侧载签名工具"
+        },
+        {
+          "version": "2.8.2",
+          "date": "2026-04-22",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
+          "localizedDescription": "设备端侧载签名工具"
+        },
+        {
+          "version": "2.7.0",
+          "date": "2026-04-05",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.7.0/Feather.ipa",
+          "localizedDescription": "设备端侧载签名工具"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-02-04",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.6.0/Feather.ipa",
+          "localizedDescription": "设备端侧载签名工具"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2025-12-23",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.5.0/Feather.ipa",
+          "localizedDescription": "设备端侧载签名工具"
+        }
+      ],
+      "iconURL": "https://github.com/khcrysalis.png"
+    },
+    {
+      "name": "Feather (clarat)",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "claration",
+      "subtitle": "侧载签名工具",
+      "version": "2.9.0",
+      "versionDate": "2026-07-05",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+      "localizedDescription": "侧载签名工具",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-07-05",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "localizedDescription": "侧载签名工具"
+        },
+        {
+          "version": "2.8.2",
+          "date": "2026-04-22",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
+          "localizedDescription": "侧载签名工具"
+        },
+        {
+          "version": "2.7.0",
+          "date": "2026-04-05",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.7.0/Feather.ipa",
+          "localizedDescription": "侧载签名工具"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-02-04",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.6.0/Feather.ipa",
+          "localizedDescription": "侧载签名工具"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2025-12-23",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.5.0/Feather.ipa",
+          "localizedDescription": "侧载签名工具"
+        }
+      ],
+      "iconURL": "https://github.com/claration.png"
+    },
+    {
+      "name": "Filza Escaped",
+      "bundleIdentifier": "com.dry05.filzaescaped11-12",
+      "developerName": "QuarkSources",
+      "subtitle": "iOS 文件管理器（免越狱版）",
+      "version": "1.0",
+      "versionDate": "2021-01-01",
+      "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Filza-Escaped.ipa",
+      "localizedDescription": "iOS 文件管理器（免越狱版）",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2021-01-01",
+          "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Filza-Escaped.ipa",
+          "localizedDescription": "iOS 文件管理器（免越狱版）"
+        }
+      ],
+      "iconURL": "https://github.com/QuarkSources.png"
+    },
+    {
+      "name": "Firebird Emu",
+      "bundleIdentifier": "com.adriweb.firebird-emu",
+      "developerName": "nspire-emus",
+      "subtitle": "Nspire 计算器模拟器",
+      "version": "1.6",
+      "versionDate": "2023-03-16",
+      "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa",
+      "localizedDescription": "Nspire 计算器模拟器",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2023-03-16",
+          "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa",
+          "localizedDescription": "Nspire 计算器模拟器"
+        },
+        {
+          "version": "1.5",
+          "date": "2020-03-28",
+          "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.5/firebird-iOS.ipa",
+          "localizedDescription": "Nspire 计算器模拟器"
+        },
+        {
+          "version": "1.3",
+          "date": "2017-05-14",
+          "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.3/firebird-iOS.ipa",
+          "localizedDescription": "Nspire 计算器模拟器"
+        },
+        {
+          "version": "1.2",
+          "date": "2016-12-06",
+          "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.2/firebird-iOS.ipa",
+          "localizedDescription": "Nspire 计算器模拟器"
+        },
+        {
+          "version": "1.1.1",
+          "date": "2016-11-28",
+          "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.1.1/firebird-iOS.ipa",
+          "localizedDescription": "Nspire 计算器模拟器"
+        }
+      ],
+      "iconURL": "https://github.com/nspire-emus.png"
+    },
+    {
+      "name": "Flappy Bird",
+      "bundleIdentifier": "org.brandonplank.flappybird",
+      "developerName": "crypticplank",
+      "subtitle": "像素小鸟游戏",
+      "version": "4.5",
+      "versionDate": "2026-09-10",
+      "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.5/org.brandonplank.flappybird.ipa",
+      "localizedDescription": "像素小鸟游戏",
+      "versions": [
+        {
+          "version": "4.5",
+          "date": "2026-09-10",
+          "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.5/org.brandonplank.flappybird.ipa",
+          "localizedDescription": "像素小鸟游戏"
+        },
+        {
+          "version": "4.3",
+          "date": "2022-06-14",
+          "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.3/org.brandonplank.flappybird.ipa",
+          "localizedDescription": "像素小鸟游戏"
+        },
+        {
+          "version": "4.2.2",
+          "date": "2022-06-11",
+          "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.2.2/org.brandonplank.flappybird.ipa",
+          "localizedDescription": "像素小鸟游戏"
+        },
+        {
+          "version": "4.2.1",
+          "date": "2022-06-11",
+          "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.2.1/org.brandonplank.flappybird.ipa",
+          "localizedDescription": "像素小鸟游戏"
+        },
+        {
+          "version": "4.2.0",
+          "date": "2022-06-07",
+          "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.2.0/org.brandonplank.flappybird.ipa",
+          "localizedDescription": "像素小鸟游戏"
+        }
+      ],
+      "iconURL": "https://github.com/crypticplank.png"
+    },
+    {
+      "name": "FlowDownload",
+      "bundleIdentifier": "online.xccmyvps.ipa.muhammad-favel.flowdownload-releases",
+      "developerName": "Muhammad-Favel",
+      "subtitle": "下载加速",
+      "version": "2.0.0",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa",
+      "localizedDescription": "下载加速工具，聚合 WiFi 与蜂窝网络。",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa",
+          "localizedDescription": "下载加速工具，聚合 WiFi 与蜂窝网络。"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v1.0.0/FlowDownload-v1.0.0.ipa",
+          "localizedDescription": "下载加速工具，聚合 WiFi 与蜂窝网络。"
+        }
+      ],
+      "iconURL": "https://github.com/Muhammad-Favel.png"
+    },
+    {
+      "name": "ForgeSign",
+      "bundleIdentifier": "online.xccmyvps.ipa.mesutcydev.forgesign-ios",
+      "developerName": "Mesutcydev",
+      "subtitle": "设备端重签名工具",
+      "version": "2.8.9",
+      "versionDate": "2026-11-20",
+      "downloadURL": "https://github.com/Mesutcydev/ForgeSign-iOS/releases/download/v2.8.9/ForgeSign-2.8.9.ipa",
+      "localizedDescription": "设备端 IPA 重签名工具。",
+      "versions": [
+        {
+          "version": "2.8.9",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/Mesutcydev/ForgeSign-iOS/releases/download/v2.8.9/ForgeSign-2.8.9.ipa",
+          "localizedDescription": "设备端 IPA 重签名工具。"
+        },
+        {
+          "version": "2.8.8",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/Mesutcydev/ForgeSign-iOS/releases/download/v2.8.8/ForgeSign-2.8.8.ipa",
+          "localizedDescription": "设备端 IPA 重签名工具。"
+        },
+        {
+          "version": "2.8.7",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/Mesutcydev/ForgeSign-iOS/releases/download/v2.8.7/ForgeSign-2.8.7.ipa",
+          "localizedDescription": "设备端 IPA 重签名工具。"
+        },
+        {
+          "version": "2.8.6",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/Mesutcydev/ForgeSign-iOS/releases/download/v2.8.6/ForgeSign-2.8.6.ipa",
+          "localizedDescription": "设备端 IPA 重签名工具。"
+        },
+        {
+          "version": "2.8.5",
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/Mesutcydev/ForgeSign-iOS/releases/download/v2.8.5/ForgeSign-2.8.5.ipa",
+          "localizedDescription": "设备端 IPA 重签名工具。"
+        }
+      ],
+      "iconURL": "https://github.com/Mesutcydev.png"
+    },
+    {
+      "name": "Hiddify",
+      "bundleIdentifier": "online.xccmyvps.ipa.hiddify.hiddify-app",
+      "developerName": "Hiddify",
+      "subtitle": "VPN/代理客户端",
+      "version": "5.9.15",
+      "versionDate": "2026-11-19",
+      "downloadURL": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-iOS.ipa",
+      "localizedDescription": "VPN/代理客户端。",
+      "versions": [
+        {
+          "version": "5.9.15",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-iOS.ipa",
+          "localizedDescription": "VPN/代理客户端。"
+        }
+      ],
+      "iconURL": "https://github.com/hiddify.png"
+    },
+    {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Leviidev",
+      "subtitle": "在 iOS 上运行 Android",
+      "version": "3.4",
+      "versionDate": "2026-11-05",
+      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+      "localizedDescription": "在 iOS 上运行 Android 系统（原生或模拟）。",
+      "versions": [
+        {
+          "version": "3.4",
+          "date": "2026-11-05",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+          "localizedDescription": "在 iOS 上运行 Android 系统（原生或模拟）。"
+        },
+        {
+          "version": "3.3",
+          "date": "2026-11-01",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.3/Husk.ipa",
+          "localizedDescription": "在 iOS 上运行 Android 系统（原生或模拟）。"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.2.1/Husk.ipa",
+          "localizedDescription": "在 iOS 上运行 Android 系统（原生或模拟）。"
+        },
+        {
+          "version": "3.2",
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.2/Husk.ipa",
+          "localizedDescription": "在 iOS 上运行 Android 系统（原生或模拟）。"
+        },
+        {
+          "version": "3.1",
+          "date": "2026-10-27",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.1/Husk.ipa",
+          "localizedDescription": "在 iOS 上运行 Android 系统（原生或模拟）。"
+        }
+      ],
+      "iconURL": "https://github.com/Leviidev.png"
+    },
+    {
+      "name": "iDOS",
+      "bundleIdentifier": "com.litchie.idosgames",
+      "developerName": "litchie",
+      "subtitle": "DOS 游戏模拟器",
+      "version": "2.1",
+      "versionDate": "2020-10-20",
+      "downloadURL": "https://github.com/litchie/dospad/releases/download/2.1/iDOS.ipa",
+      "localizedDescription": "DOS 游戏模拟器",
+      "versions": [
+        {
+          "version": "2.1",
+          "date": "2020-10-20",
+          "downloadURL": "https://github.com/litchie/dospad/releases/download/2.1/iDOS.ipa",
+          "localizedDescription": "DOS 游戏模拟器"
+        },
+        {
+          "version": "2.0",
+          "date": "2020-10-06",
+          "downloadURL": "https://github.com/litchie/dospad/releases/download/v2.0/iDOS-v2.0.ipa",
+          "localizedDescription": "DOS 游戏模拟器"
+        }
+      ],
+      "iconURL": "https://github.com/litchie.png"
+    },
+    {
+      "name": "iNDS",
+      "bundleIdentifier": "net.nerd.iNDS",
+      "developerName": "iNDS Team",
+      "subtitle": "任天堂 DS 模拟器",
+      "version": "1.10.8",
+      "versionDate": "2021-03-01",
+      "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.8/iNDS.ipa",
+      "localizedDescription": "任天堂 DS 模拟器。",
+      "versions": [
+        {
+          "version": "1.10.8",
+          "date": "2021-03-01",
+          "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.8/iNDS.ipa",
+          "localizedDescription": "任天堂 DS 模拟器。"
+        },
+        {
+          "version": "1.10.7",
+          "date": "2020-02-11",
+          "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.7/iNDS.ipa",
+          "localizedDescription": "任天堂 DS 模拟器。"
+        },
+        {
+          "version": "1.10.6",
+          "date": "2019-12-25",
+          "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.6/iNDS.ipa",
+          "localizedDescription": "任天堂 DS 模拟器。"
+        },
+        {
+          "version": "1.10.5",
+          "date": "2019-11-18",
+          "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.5/iNDS.ipa",
+          "localizedDescription": "任天堂 DS 模拟器。"
+        },
+        {
+          "version": "1.10.4",
+          "date": "2019-11-16",
+          "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.4/iNDS.ipa",
+          "localizedDescription": "任天堂 DS 模拟器。"
+        }
+      ],
+      "iconURL": "https://github.com/iNDS-Team.png"
+    },
+    {
+      "name": "ipadn",
+      "bundleIdentifier": "online.xccmyvps.ipa.mengangs.ipadn",
+      "developerName": "mengangs",
+      "subtitle": "下载已购应用",
+      "version": "2.3.5",
+      "versionDate": "2026-11-23",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+      "localizedDescription": "搜索、下载、安装你拥有的 App Store 应用。",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+          "localizedDescription": "搜索、下载、安装你拥有的 App Store 应用。"
+        },
+        {
+          "version": "2.3.4",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-lite-unsigned.ipa",
+          "localizedDescription": "搜索、下载、安装你拥有的 App Store 应用。"
+        },
+        {
+          "version": "2.3.3",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-lite-unsigned.ipa",
+          "localizedDescription": "搜索、下载、安装你拥有的 App Store 应用。"
+        },
+        {
+          "version": "2.3.2",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.2/iPadn-2.3.2-lite-unsigned.ipa",
+          "localizedDescription": "搜索、下载、安装你拥有的 App Store 应用。"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.1/iPadn-2.3.1-lite-unsigned.ipa",
+          "localizedDescription": "搜索、下载、安装你拥有的 App Store 应用。"
+        }
+      ],
+      "iconURL": "https://github.com/mengangs.png"
+    },
+    {
+      "name": "IPAID",
+      "bundleIdentifier": "online.xccmyvps.ipa.shplash.ipaid",
+      "developerName": "shplash",
+      "subtitle": "在设备上编辑 IPA",
+      "version": "2.0",
+      "versionDate": "2026-11-15",
+      "downloadURL": "https://github.com/shplash/IPAID/releases/download/v2.0/IPAID-2.0.ipa",
+      "localizedDescription": "在设备上编辑 IPA 文件。",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/shplash/IPAID/releases/download/v2.0/IPAID-2.0.ipa",
+          "localizedDescription": "在设备上编辑 IPA 文件。"
+        },
+        {
+          "version": "1.21",
+          "date": "2026-09-15",
+          "downloadURL": "https://github.com/shplash/IPAID/releases/download/v1.21/IPAID.ipa",
+          "localizedDescription": "在设备上编辑 IPA 文件。"
+        }
+      ],
+      "iconURL": "https://github.com/shplash.png"
+    },
+    {
+      "name": "iPSX2",
+      "bundleIdentifier": "online.xccmyvps.ipa.ipsx2.ipsx2",
+      "developerName": "iPSX2",
+      "subtitle": "PS2 模拟器",
+      "version": "1.0.0",
+      "versionDate": "2026-11-12",
+      "downloadURL": "https://github.com/iPSX2/iPSX2/releases/download/v1.0.0/iPSX2-v1.0.0.ipa",
+      "localizedDescription": "PS2 模拟器。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-12",
+          "downloadURL": "https://github.com/iPSX2/iPSX2/releases/download/v1.0.0/iPSX2-v1.0.0.ipa",
+          "localizedDescription": "PS2 模拟器。"
+        }
+      ],
+      "iconURL": "https://github.com/iPSX2.png"
+    },
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "subtitle": "BT 下载客户端",
+      "version": "2.3.0-1",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+      "localizedDescription": "原生 BT 下载客户端，支持磁力链、后台下载与 RSS。",
+      "versions": [
+        {
+          "version": "2.3.0-1",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "localizedDescription": "原生 BT 下载客户端，支持磁力链、后台下载与 RSS。"
+        },
+        {
+          "version": "2.2.0-1",
+          "date": "2026-07-19",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
+          "localizedDescription": "原生 BT 下载客户端，支持磁力链、后台下载与 RSS。"
+        },
+        {
+          "version": "2.1.1-1",
+          "date": "2025-12-18",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.1-1/iTorrent.ipa",
+          "localizedDescription": "原生 BT 下载客户端，支持磁力链、后台下载与 RSS。"
+        },
+        {
+          "version": "2.1.0-1",
+          "date": "2025-10-25",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.0-1/iTorrent.ipa",
+          "localizedDescription": "原生 BT 下载客户端，支持磁力链、后台下载与 RSS。"
+        },
+        {
+          "version": "2.0.15-1",
+          "date": "2025-09-21",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.15-1/iTorrent.ipa",
+          "localizedDescription": "原生 BT 下载客户端，支持磁力链、后台下载与 RSS。"
+        }
+      ],
+      "iconURL": "https://github.com/XITRIX.png"
+    },
+    {
+      "name": "LBox",
+      "bundleIdentifier": "Lolendor.LBox",
+      "developerName": "Lolendor",
+      "subtitle": "LiveContainer 伴侣",
+      "version": "build-2",
+      "versionDate": "2025-12-05",
+      "downloadURL": "https://github.com/Lolendor/LBox/releases/download/build-2/LBox.ipa",
+      "localizedDescription": "LiveContainer 伴侣：浏览软件源、搜索下载 IPA 并直接安装。",
+      "versions": [
+        {
+          "version": "build-2",
+          "date": "2025-12-05",
+          "downloadURL": "https://github.com/Lolendor/LBox/releases/download/build-2/LBox.ipa",
+          "localizedDescription": "LiveContainer 伴侣：浏览软件源、搜索下载 IPA 并直接安装。"
+        },
+        {
+          "version": "1.2",
+          "date": "2025-12-08",
+          "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
+          "localizedDescription": "LiveContainer 伴侣：浏览软件源、搜索下载 IPA 并直接安装。"
+        },
+        {
+          "version": "1.1",
+          "date": "2025-12-06",
+          "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.1/LBox.ipa",
+          "localizedDescription": "LiveContainer 伴侣：浏览软件源、搜索下载 IPA 并直接安装。"
+        },
+        {
+          "version": "build-1",
+          "date": "2025-12-05",
+          "downloadURL": "https://github.com/Lolendor/LBox/releases/download/build-1/LBox.ipa",
+          "localizedDescription": "LiveContainer 伴侣：浏览软件源、搜索下载 IPA 并直接安装。"
+        }
+      ],
+      "iconURL": "https://github.com/Lolendor.png"
+    },
+    {
+      "name": "LiLite",
+      "bundleIdentifier": "online.xccmyvps.ipa.liuliuya2333.lilite",
+      "developerName": "liuliuya2333",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "version": "1.0.57",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.57/LiLite-1.0.57-unsigned.ipa",
+      "localizedDescription": "哔哩哔哩第三方客户端，SwiftUI 原生界面。",
+      "versions": [
+        {
+          "version": "1.0.57",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.57/LiLite-1.0.57-unsigned.ipa",
+          "localizedDescription": "哔哩哔哩第三方客户端，SwiftUI 原生界面。"
+        },
+        {
+          "version": "1.0.56",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.56/LiLite-1.0.56-unsigned.ipa",
+          "localizedDescription": "哔哩哔哩第三方客户端，SwiftUI 原生界面。"
+        },
+        {
+          "version": "1.0.55",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.55/LiLite-1.0.55-unsigned.ipa",
+          "localizedDescription": "哔哩哔哩第三方客户端，SwiftUI 原生界面。"
+        },
+        {
+          "version": "1.0.54",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.54/LiLite-1.0.54-unsigned.ipa",
+          "localizedDescription": "哔哩哔哩第三方客户端，SwiftUI 原生界面。"
+        },
+        {
+          "version": "1.0.53",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.53/LiLite-1.0.53-unsigned.ipa",
+          "localizedDescription": "哔哩哔哩第三方客户端，SwiftUI 原生界面。"
+        }
+      ],
+      "iconURL": "https://github.com/liuliuya2333.png"
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "subtitle": "在 iOS 上玩 Windows 游戏",
+      "version": "0.2.0",
+      "versionDate": "2026-11-04",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+      "localizedDescription": "在 iOS 上运行 x86 Windows PC 游戏（Wine + FEX）。",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-11-04",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+          "localizedDescription": "在 iOS 上运行 x86 Windows PC 游戏（Wine + FEX）。"
+        },
+        {
+          "version": "0.1.3",
+          "date": "2026-10-03",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.3/Madeira-0.1.3.ipa",
+          "localizedDescription": "在 iOS 上运行 x86 Windows PC 游戏（Wine + FEX）。"
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-10-03",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.2/Madeira-0.1.2.ipa",
+          "localizedDescription": "在 iOS 上运行 x86 Windows PC 游戏（Wine + FEX）。"
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-10-02",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.1/Madeira-0.1.1.ipa",
+          "localizedDescription": "在 iOS 上运行 x86 Windows PC 游戏（Wine + FEX）。"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-10-01",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.0/Madeira-0.1.0.ipa",
+          "localizedDescription": "在 iOS 上运行 x86 Windows PC 游戏（Wine + FEX）。"
+        }
+      ],
+      "iconURL": "https://github.com/willfaust.png"
+    },
+    {
+      "name": "MAME4iOS",
+      "bundleIdentifier": "online.xccmyvps.ipa.yoshisuga.mame4ios",
+      "developerName": "yoshisuga",
+      "subtitle": "街机模拟器",
+      "version": "2022.5",
+      "versionDate": "2022-12-12",
+      "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+      "localizedDescription": "街机模拟器（MAME），可玩大量街机游戏。",
+      "versions": [
+        {
+          "version": "2022.5",
+          "date": "2022-12-12",
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+          "localizedDescription": "街机模拟器（MAME），可玩大量街机游戏。"
+        },
+        {
+          "version": "2022.3",
+          "date": "2022-09-17",
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.3/MAME4iOS-2022.3-139.ipa",
+          "localizedDescription": "街机模拟器（MAME），可玩大量街机游戏。"
+        },
+        {
+          "version": "2022.2",
+          "date": "2022-05-30",
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.2/MAME4iOS-2022.2-139.ipa",
+          "localizedDescription": "街机模拟器（MAME），可玩大量街机游戏。"
+        },
+        {
+          "version": "2022.1",
+          "date": "2022-03-28",
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.1/MAME4iOS-2022.1-139.ipa",
+          "localizedDescription": "街机模拟器（MAME），可玩大量街机游戏。"
+        },
+        {
+          "version": "2002.4",
+          "date": "2022-10-02",
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2002.4/MAME4iOS-2022.4-139.ipa",
+          "localizedDescription": "街机模拟器（MAME），可玩大量街机游戏。"
+        }
+      ],
+      "iconURL": "https://github.com/yoshisuga.png"
+    },
+    {
+      "name": "Mini vMac",
+      "bundleIdentifier": "net.namedfork.minivmac",
+      "developerName": "zydeco",
+      "subtitle": "Macintosh 模拟器",
+      "version": "2.6",
+      "versionDate": "2024-07-09",
+      "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.6/minivmac4ios-2.6.ipa",
+      "localizedDescription": "Macintosh 模拟器",
+      "versions": [
+        {
+          "version": "2.6",
+          "date": "2024-07-09",
+          "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.6/minivmac4ios-2.6.ipa",
+          "localizedDescription": "Macintosh 模拟器"
+        },
+        {
+          "version": "2.5",
+          "date": "2022-05-26",
+          "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa",
+          "localizedDescription": "Macintosh 模拟器"
+        }
+      ],
+      "iconURL": "https://github.com/zydeco.png"
+    },
+    {
+      "name": "Mirarr",
+      "bundleIdentifier": "com.example.Mirarr",
+      "developerName": "Mirarr",
+      "subtitle": "电影电视剧应用",
+      "version": "3.3.5",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa",
+      "localizedDescription": "开源电影电视剧应用，聚合多个片源。",
+      "versions": [
+        {
+          "version": "3.3.5",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa",
+          "localizedDescription": "开源电影电视剧应用，聚合多个片源。"
+        },
+        {
+          "version": "3.3.4",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.4/mirarr.ipa",
+          "localizedDescription": "开源电影电视剧应用，聚合多个片源。"
+        },
+        {
+          "version": "3.3.3",
+          "date": "2026-09-11",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.3/mirarr.ipa",
+          "localizedDescription": "开源电影电视剧应用，聚合多个片源。"
+        },
+        {
+          "version": "3.3.2",
+          "date": "2026-07-27",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.2/mirarr.ipa",
+          "localizedDescription": "开源电影电视剧应用，聚合多个片源。"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-07-26",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.2.1/mirarr.ipa",
+          "localizedDescription": "开源电影电视剧应用，聚合多个片源。"
+        }
+      ],
+      "iconURL": "https://github.com/mirarr-app.png"
+    },
+    {
+      "name": "Misaka",
+      "bundleIdentifier": "com.straighttamago.misaka",
+      "developerName": "straight-tamago",
+      "subtitle": "iOS 自定义工具",
+      "version": "8.2.4",
+      "versionDate": "2024-01-20",
+      "downloadURL": "https://github.com/straight-tamago/misaka/releases/download/8.2.4/misaka-v8.2.4.ipa",
+      "localizedDescription": "iOS 自定义工具：主题、 tweaks、画中画等，支持 KFD/MDC。",
+      "versions": [
+        {
+          "version": "8.2.4",
+          "date": "2024-01-20",
+          "downloadURL": "https://github.com/straight-tamago/misaka/releases/download/8.2.4/misaka-v8.2.4.ipa",
+          "localizedDescription": "iOS 自定义工具：主题、 tweaks、画中画等，支持 KFD/MDC。"
+        },
+        {
+          "version": "8.2.3",
+          "date": "2024-01-19",
+          "downloadURL": "https://github.com/straight-tamago/misaka/releases/download/8.2.3/misaka-v8.2.3.ipa",
+          "localizedDescription": "iOS 自定义工具：主题、 tweaks、画中画等，支持 KFD/MDC。"
+        },
+        {
+          "version": "8.2.2",
+          "date": "2024-01-17",
+          "downloadURL": "https://github.com/straight-tamago/misaka/releases/download/8.2.2/misaka-v8.2.2.ipa",
+          "localizedDescription": "iOS 自定义工具：主题、 tweaks、画中画等，支持 KFD/MDC。"
+        },
+        {
+          "version": "8.2.1",
+          "date": "2024-01-12",
+          "downloadURL": "https://github.com/straight-tamago/misaka/releases/download/8.2.1/misaka-v8.2.1.ipa",
+          "localizedDescription": "iOS 自定义工具：主题、 tweaks、画中画等，支持 KFD/MDC。"
+        },
+        {
+          "version": "8.2.0",
+          "date": "2024-01-12",
+          "downloadURL": "https://github.com/straight-tamago/misaka/releases/download/8.2.0/misaka-v8.2.0.ipa",
+          "localizedDescription": "iOS 自定义工具：主题、 tweaks、画中画等，支持 KFD/MDC。"
+        }
+      ],
+      "iconURL": "https://github.com/straight-tamago.png"
+    },
+    {
+      "name": "ModMyIPA",
+      "bundleIdentifier": "com.powen.ModMyIPA",
+      "developerName": "powenn",
+      "subtitle": "修改 IPA 的 Bundle ID",
+      "version": "1.0.2",
+      "versionDate": "2022-10-26",
+      "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.2/ModMyIPA-1.0.2.ipa",
+      "localizedDescription": "修改 IPA 的 Bundle ID，实现同一应用多开。",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2022-10-26",
+          "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.2/ModMyIPA-1.0.2.ipa",
+          "localizedDescription": "修改 IPA 的 Bundle ID，实现同一应用多开。"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2022-10-26",
+          "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.1/ModMyIPA-1.0.1.ipa",
+          "localizedDescription": "修改 IPA 的 Bundle ID，实现同一应用多开。"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2022-10-25",
+          "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.0/ModMyIPA-1.0.0.ipa",
+          "localizedDescription": "修改 IPA 的 Bundle ID，实现同一应用多开。"
+        }
+      ],
+      "iconURL": "https://github.com/powenn.png"
+    },
+    {
+      "name": "MusicDL",
+      "bundleIdentifier": "com.guohuiyuan.musicdl",
+      "developerName": "guohuiyuan",
+      "subtitle": "音乐下载工具",
+      "version": "1.1.8",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa",
+      "localizedDescription": "音乐搜索下载工具，跨平台。",
+      "versions": [
+        {
+          "version": "1.1.8",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "音乐搜索下载工具，跨平台。"
+        },
+        {
+          "version": "1.1.7",
+          "date": "2026-11-26",
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "音乐搜索下载工具，跨平台。"
+        },
+        {
+          "version": "1.1.6",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.6/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "音乐搜索下载工具，跨平台。"
+        },
+        {
+          "version": "1.1.5",
+          "date": "2026-11-09",
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.5/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "音乐搜索下载工具，跨平台。"
+        },
+        {
+          "version": "1.1.4",
+          "date": "2026-11-05",
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.4/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "音乐搜索下载工具，跨平台。"
+        }
+      ],
+      "iconURL": "https://github.com/guohuiyuan.png"
+    },
+    {
+      "name": "NineAnimator",
+      "bundleIdentifier": "com.marcuszhou.NineAnimator",
+      "developerName": "SuperMarcus",
+      "subtitle": "动漫观看应用",
+      "version": "1.2.7-6",
+      "versionDate": "2021-04-26",
+      "downloadURL": "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-6/NineAnimator_1.2.7_Build_6.ipa",
+      "localizedDescription": "动漫观看应用",
+      "versions": [
+        {
+          "version": "1.2.7-6",
+          "date": "2021-04-26",
+          "downloadURL": "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-6/NineAnimator_1.2.7_Build_6.ipa",
+          "localizedDescription": "动漫观看应用"
+        },
+        {
+          "version": "1.2.7-5",
+          "date": "2021-01-27",
+          "downloadURL": "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-5/NineAnimator_1.2.7_Build_5.ipa",
+          "localizedDescription": "动漫观看应用"
+        },
+        {
+          "version": "1.2.7-4",
+          "date": "2021-01-27",
+          "downloadURL": "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-4/NineAnimator_1.2.7_Build_4.ipa",
+          "localizedDescription": "动漫观看应用"
+        },
+        {
+          "version": "1.2.7-3",
+          "date": "2020-11-22",
+          "downloadURL": "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-3/NineAnimator_1.2.7_Build_3.ipa",
+          "localizedDescription": "动漫观看应用"
+        },
+        {
+          "version": "1.2.7-2",
+          "date": "2020-10-26",
+          "downloadURL": "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-2/NineAnimator_1.2.7_Build_2.ipa",
+          "localizedDescription": "动漫观看应用"
+        }
+      ],
+      "iconURL": "https://github.com/SuperMarcus.png"
+    },
+    {
+      "name": "Odyssey",
+      "bundleIdentifier": "org.coolstar.odyssey",
+      "developerName": "Odyssey Team",
+      "subtitle": "iOS 越狱工具",
+      "version": "1.4.3",
+      "versionDate": "2023-04-04",
+      "downloadURL": "https://github.com/Odyssey-Team/Odyssey/releases/download/v1.4.3/Odyssey-1.4.3.ipa",
+      "localizedDescription": "iOS 越狱工具。",
+      "versions": [
+        {
+          "version": "1.4.3",
+          "date": "2023-04-04",
+          "downloadURL": "https://github.com/Odyssey-Team/Odyssey/releases/download/v1.4.3/Odyssey-1.4.3.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "1.4.2",
+          "date": "2022-02-18",
+          "downloadURL": "https://github.com/Odyssey-Team/Odyssey/releases/download/v1.4.2/Odyssey-1.4.2.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2021-09-22",
+          "downloadURL": "https://github.com/Odyssey-Team/Odyssey/releases/download/1.4.1/Odyssey-1.4.1.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2021-09-15",
+          "downloadURL": "https://github.com/Odyssey-Team/Odyssey/releases/download/1.4.0/Odyssey-1.4.0.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "1.3.3",
+          "date": "2021-04-15",
+          "downloadURL": "https://github.com/Odyssey-Team/Odyssey/releases/download/1.3.3/Odyssey-1.3.3.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        }
+      ],
+      "iconURL": "https://github.com/Odyssey-Team.png"
+    },
+    {
+      "name": "OldOS",
+      "bundleIdentifier": "com.zurac.OldOS",
+      "developerName": "zzanehip",
+      "subtitle": "复古 iOS 桌面体验",
+      "version": "2.0_8",
+      "versionDate": "2026-08-22",
+      "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/2.0_8/OldOS.ipa",
+      "localizedDescription": "复古 iOS 桌面体验",
+      "versions": [
+        {
+          "version": "2.0_8",
+          "date": "2026-08-22",
+          "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/2.0_8/OldOS.ipa",
+          "localizedDescription": "复古 iOS 桌面体验"
+        },
+        {
+          "version": "2.0_7",
+          "date": "2025-12-07",
+          "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/2.0_7/OldOS.ipa",
+          "localizedDescription": "复古 iOS 桌面体验"
+        },
+        {
+          "version": "2.0_1",
+          "date": "2025-06-29",
+          "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/2.0_1/OldOS-Unsigned.ipa",
+          "localizedDescription": "复古 iOS 桌面体验"
+        },
+        {
+          "version": "1.0_18",
+          "date": "2021-11-23",
+          "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa",
+          "localizedDescription": "复古 iOS 桌面体验"
+        },
+        {
+          "version": "1.0_11",
+          "date": "2021-07-01",
+          "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_11/OldOS.ipa",
+          "localizedDescription": "复古 iOS 桌面体验"
+        }
+      ],
+      "iconURL": "https://github.com/zzanehip.png"
+    },
+    {
+      "name": "Orvix",
+      "bundleIdentifier": "online.xccmyvps.ipa.ish4ra.orvix",
+      "developerName": "Orvix",
+      "subtitle": "影音媒体客户端",
+      "version": "0.7.9",
+      "versionDate": "2026-10-11",
+      "downloadURL": "https://github.com/ish4ra/Orvix/releases/download/v0.7.9/Orvix-v0.7.9-iOS-15.5-Plus.ipa",
+      "localizedDescription": "影音媒体服务器客户端，支持 iOS 15.5+。",
+      "versions": [
+        {
+          "version": "0.7.9",
+          "date": "2026-10-11",
+          "downloadURL": "https://github.com/ish4ra/Orvix/releases/download/v0.7.9/Orvix-v0.7.9-iOS-15.5-Plus.ipa",
+          "localizedDescription": "影音媒体服务器客户端，支持 iOS 15.5+。"
+        }
+      ],
+      "iconURL": "https://github.com/ish4ra.png"
+    },
+    {
+      "name": "Outline",
+      "bundleIdentifier": "online.xccmyvps.ipa.jigsaw-code.outline-client",
+      "developerName": "Jigsaw",
+      "subtitle": "VPN 客户端",
+      "version": "daily-alalama-travis-com-test",
+      "versionDate": "2021-06-29",
+      "downloadURL": "https://github.com/OutlineFoundation/outline-apps/releases/download/daily-alalama-travis-com-test/Outline.ipa",
+      "localizedDescription": "VPN 客户端。",
+      "versions": [
+        {
+          "version": "daily-alalama-travis-com-test",
+          "date": "2021-06-29",
+          "downloadURL": "https://github.com/OutlineFoundation/outline-apps/releases/download/daily-alalama-travis-com-test/Outline.ipa",
+          "localizedDescription": "VPN 客户端。"
+        }
+      ],
+      "iconURL": "https://github.com/Jigsaw-Code.png"
+    },
+    {
+      "name": "PakePlus",
+      "bundleIdentifier": "online.xccmyvps.ipa.sjj1024.pakeplus-ios",
+      "developerName": "Sjj1024",
+      "subtitle": "网页打包成应用",
+      "version": "PakePlus",
+      "versionDate": "2026-06-29",
+      "downloadURL": "https://github.com/Sjj1024/PakePlus-iOS/releases/download/PakePlus/PakePlus-0.0.1.ipa",
+      "localizedDescription": "把网页打包成 iOS 应用。",
+      "versions": [
+        {
+          "version": "PakePlus",
+          "date": "2026-06-29",
+          "downloadURL": "https://github.com/Sjj1024/PakePlus-iOS/releases/download/PakePlus/PakePlus-0.0.1.ipa",
+          "localizedDescription": "把网页打包成 iOS 应用。"
+        }
+      ],
+      "iconURL": "https://github.com/Sjj1024.png"
+    },
+    {
+      "name": "Paperback",
+      "bundleIdentifier": "com.paperback.ios",
+      "developerName": "Paperback",
+      "subtitle": "漫画阅读器",
+      "version": "0.8.11-r2",
+      "versionDate": "2025-05-20",
+      "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+      "localizedDescription": "现代漫画阅读器，支持扩展源、离线下载与书库管理。",
+      "versions": [
+        {
+          "version": "0.8.11-r2",
+          "date": "2025-05-20",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+          "localizedDescription": "现代漫画阅读器，支持扩展源、离线下载与书库管理。"
+        },
+        {
+          "version": "0.8.6-r2",
+          "date": "2023-11-06",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.6-r2/Paperback-0.8.6r2.ipa",
+          "localizedDescription": "现代漫画阅读器，支持扩展源、离线下载与书库管理。"
+        },
+        {
+          "version": "0.7-r51",
+          "date": "2023-11-06",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.7-r51/Paperback-0.7r51.ipa",
+          "localizedDescription": "现代漫画阅读器，支持扩展源、离线下载与书库管理。"
+        },
+        {
+          "version": "0.7-r45",
+          "date": "2022-05-28",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.7-r45/Paperback.ipa",
+          "localizedDescription": "现代漫画阅读器，支持扩展源、离线下载与书库管理。"
+        },
+        {
+          "version": "0.7-r38",
+          "date": "2022-05-11",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.7-r38/Paperback.ipa",
+          "localizedDescription": "现代漫画阅读器，支持扩展源、离线下载与书库管理。"
+        }
+      ],
+      "iconURL": "https://github.com/Paperback-iOS.png"
+    },
+    {
+      "name": "Pocket8",
+      "bundleIdentifier": "com.jevon.pocket8",
+      "developerName": "Jevon Lipsey",
+      "subtitle": "PICO-8 游戏播放器",
+      "version": "1.6.2",
+      "versionDate": "2026-01-22",
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+      "localizedDescription": "PICO-8 掌机游戏播放器，自带游戏库与触屏操作。",
+      "versions": [
+        {
+          "version": "1.6.2",
+          "date": "2026-01-22",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+          "localizedDescription": "PICO-8 掌机游戏播放器，自带游戏库与触屏操作。"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-01-22",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.1/pocket8.ipa",
+          "localizedDescription": "PICO-8 掌机游戏播放器，自带游戏库与触屏操作。"
+        },
+        {
+          "version": "1.5",
+          "date": "2025-12-30",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.5/pocket8.ipa",
+          "localizedDescription": "PICO-8 掌机游戏播放器，自带游戏库与触屏操作。"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2025-12-27",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.4.1/pocket8.ipa",
+          "localizedDescription": "PICO-8 掌机游戏播放器，自带游戏库与触屏操作。"
+        }
+      ],
+      "iconURL": "https://github.com/jevonlipsey.png"
+    },
+    {
+      "name": "PojavLauncher",
+      "bundleIdentifier": "net.kdt.pojavlauncher",
+      "developerName": "PojavLauncher Team",
+      "subtitle": "Minecraft Java 版启动器",
+      "version": "2.2",
+      "versionDate": "2023-05-06",
+      "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
+      "localizedDescription": "在 iOS 上运行 Minecraft Java 版，支持模组与触屏操作。",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2023-05-06",
+          "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
+          "localizedDescription": "在 iOS 上运行 Minecraft Java 版，支持模组与触屏操作。"
+        },
+        {
+          "version": "2.1.3",
+          "date": "2023-01-17",
+          "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.1.3/net.kdt.pojavlauncher-2.1.3.ipa",
+          "localizedDescription": "在 iOS 上运行 Minecraft Java 版，支持模组与触屏操作。"
+        },
+        {
+          "version": "2.1.2",
+          "date": "2023-01-02",
+          "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.1.2/net.kdt.pojavlauncher-2.1.2.ipa",
+          "localizedDescription": "在 iOS 上运行 Minecraft Java 版，支持模组与触屏操作。"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2022-12-18",
+          "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.1.1/net.kdt.pojavlauncher-2.1.1.ipa",
+          "localizedDescription": "在 iOS 上运行 Minecraft Java 版，支持模组与触屏操作。"
+        }
+      ],
+      "iconURL": "https://github.com/PojavLauncherTeam.png"
+    },
+    {
+      "name": "Popcorn Time",
+      "bundleIdentifier": "online.xccmyvps.ipa.popcorntimetv.popcorntimetv",
+      "developerName": "PopcornTimeTV",
+      "subtitle": "影视流媒体",
+      "version": "3.2.35",
+      "versionDate": "2019-05-06",
+      "downloadURL": "https://github.com/PopcornTimeTV/PopcornTimeTV/releases/download/3.2.35/PopcornTimeiOS.ipa",
+      "localizedDescription": "影视流媒体应用。",
+      "versions": [
+        {
+          "version": "3.2.35",
+          "date": "2019-05-06",
+          "downloadURL": "https://github.com/PopcornTimeTV/PopcornTimeTV/releases/download/3.2.35/PopcornTimeiOS.ipa",
+          "localizedDescription": "影视流媒体应用。"
+        },
+        {
+          "version": "3.2.33",
+          "date": "2019-01-04",
+          "downloadURL": "https://github.com/PopcornTimeTV/PopcornTimeTV/releases/download/3.2.33/PopcornTimeiOS.ipa",
+          "localizedDescription": "影视流媒体应用。"
+        },
+        {
+          "version": "3.2.30",
+          "date": "2018-12-18",
+          "downloadURL": "https://github.com/PopcornTimeTV/PopcornTimeTV/releases/download/3.2.30/PopcornTimeiOS.ipa",
+          "localizedDescription": "影视流媒体应用。"
+        },
+        {
+          "version": "3.2.23",
+          "date": "2018-10-06",
+          "downloadURL": "https://github.com/PopcornTimeTV/PopcornTimeTV/releases/download/3.2.23/PopcornTimeiOS.ipa",
+          "localizedDescription": "影视流媒体应用。"
+        },
+        {
+          "version": "3.2.22",
+          "date": "2018-08-26",
+          "downloadURL": "https://github.com/PopcornTimeTV/PopcornTimeTV/releases/download/3.2.22/PopcornTimeiOS.ipa",
+          "localizedDescription": "影视流媒体应用。"
+        }
+      ],
+      "iconURL": "https://github.com/PopcornTimeTV.png"
+    },
+    {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance Emu",
+      "subtitle": "多机种复古游戏模拟器",
+      "version": "3.3.0",
+      "versionDate": "2026-03-14",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+      "localizedDescription": "多机种复古游戏模拟器（NES/SNES/GBA/PS1 等），支持 iCloud 同步。",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-03-14",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+          "localizedDescription": "多机种复古游戏模拟器（NES/SNES/GBA/PS1 等），支持 iCloud 同步。"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2025-11-23",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.2.1/Provenance-3.2.1-iOS.ipa",
+          "localizedDescription": "多机种复古游戏模拟器（NES/SNES/GBA/PS1 等），支持 iCloud 同步。"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2025-11-20",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.2.0/Provenance-3.2.0-iOS.ipa",
+          "localizedDescription": "多机种复古游戏模拟器（NES/SNES/GBA/PS1 等），支持 iCloud 同步。"
+        },
+        {
+          "version": "3.0.5",
+          "date": "2025-03-13",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.0.5/Provenance-3.0.5-iOS.ipa",
+          "localizedDescription": "多机种复古游戏模拟器（NES/SNES/GBA/PS1 等），支持 iCloud 同步。"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2022-06-15",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/2.1.1/Provenance-iOS.ipa",
+          "localizedDescription": "多机种复古游戏模拟器（NES/SNES/GBA/PS1 等），支持 iCloud 同步。"
+        }
+      ],
+      "iconURL": "https://github.com/Provenance-Emu.png"
+    },
+    {
+      "name": "Ready",
+      "bundleIdentifier": "at.spiderlab.c64",
+      "developerName": "T-Pau",
+      "subtitle": "Commodore 64 模拟器",
+      "version": "release-1.6.1",
+      "versionDate": "2024-05-09",
+      "downloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.6.1/Ready-1.6.1.ipa",
+      "localizedDescription": "Commodore 64 模拟器",
+      "versions": [
+        {
+          "version": "release-1.6.1",
+          "date": "2024-05-09",
+          "downloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.6.1/Ready-1.6.1.ipa",
+          "localizedDescription": "Commodore 64 模拟器"
+        },
+        {
+          "version": "release-1.6",
+          "date": "2020-07-08",
+          "downloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.6/Ready-1.6.ipa",
+          "localizedDescription": "Commodore 64 模拟器"
+        },
+        {
+          "version": "release-1.5",
+          "date": "2020-06-28",
+          "downloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.5/C64-1.5.ipa",
+          "localizedDescription": "Commodore 64 模拟器"
+        },
+        {
+          "version": "release-1.4",
+          "date": "2020-04-25",
+          "downloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.4/C64-1.4.ipa",
+          "localizedDescription": "Commodore 64 模拟器"
+        },
+        {
+          "version": "releasee-1.3",
+          "date": "2019-05-22",
+          "downloadURL": "https://github.com/T-Pau/Ready/releases/download/releasee-1.3/C64-1.3.ipa",
+          "localizedDescription": "Commodore 64 模拟器"
+        }
+      ],
+      "iconURL": "https://github.com/T-Pau.png"
+    },
+    {
+      "name": "RedditFilter",
+      "bundleIdentifier": "com.reddit.Reddit",
+      "developerName": "qnblackcat",
+      "subtitle": "Reddit 增强版",
+      "version": "2023.50.1-1.1.1",
+      "versionDate": "2024-01-05",
+      "downloadURL": "https://github.com/qnblackcat/RedditFilter_Sideloaded/releases/download/v2023.50.1-1.1.1/RedditFilter_2023.50.1_1.1.1.ipa",
+      "localizedDescription": "Reddit 增强版",
+      "versions": [
+        {
+          "version": "2023.50.1-1.1.1",
+          "date": "2024-01-05",
+          "downloadURL": "https://github.com/qnblackcat/RedditFilter_Sideloaded/releases/download/v2023.50.1-1.1.1/RedditFilter_2023.50.1_1.1.1.ipa",
+          "localizedDescription": "Reddit 增强版"
+        },
+        {
+          "version": "2023.25.0-1.1.1",
+          "date": "2023-07-03",
+          "downloadURL": "https://github.com/qnblackcat/RedditFilter_Sideloaded/releases/download/v2023.25.0-1.1.1/RedditFilter_2023.25.0_1.1.1.ipa",
+          "localizedDescription": "Reddit 增强版"
+        },
+        {
+          "version": "2023.16.0-1.1.1",
+          "date": "2023-04-27",
+          "downloadURL": "https://github.com/qnblackcat/RedditFilter_Sideloaded/releases/download/v2023.16.0-1.1.1/RedditFilter_2023.16.0_1.1.1.ipa",
+          "localizedDescription": "Reddit 增强版"
+        },
+        {
+          "version": "2023.07.0-1.1.1",
+          "date": "2023-02-22",
+          "downloadURL": "https://github.com/qnblackcat/RedditFilter_Sideloaded/releases/download/v2023.07.0-1.1.1/RedditFilter_2023.07.0_1.1.1.ipa",
+          "localizedDescription": "Reddit 增强版"
+        },
+        {
+          "version": "2022.45.0-1.0.9",
+          "date": "2022-12-12",
+          "downloadURL": "https://github.com/qnblackcat/RedditFilter_Sideloaded/releases/download/v2022.45.0-1.0.9/RedditFilter_2022.45.0_1.0.9.ipa",
+          "localizedDescription": "Reddit 增强版"
+        }
+      ],
+      "iconURL": "https://github.com/qnblackcat.png"
+    },
+    {
+      "name": "Roam Control",
+      "bundleIdentifier": "com.roamcontrol",
+      "developerName": "seanhowarthdev",
+      "subtitle": "网络漫游控制工具",
+      "version": "0.9.9",
+      "versionDate": "2026-10-20",
+      "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
+      "localizedDescription": "网络漫游控制工具",
+      "versions": [
+        {
+          "version": "0.9.9",
+          "date": "2026-10-20",
+          "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
+          "localizedDescription": "网络漫游控制工具"
+        }
+      ],
+      "iconURL": "https://github.com/seanhowarthdev.png"
+    },
+    {
+      "name": "ryP0",
+      "bundleIdentifier": "online.xccmyvps.ipa.sami-wali.ryp0",
+      "developerName": "Sami-Wali",
+      "subtitle": "iOS 应用库",
+      "version": "2.3.2",
+      "versionDate": "2026-11-12",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
+      "localizedDescription": "iOS 应用库：发现、下载、管理应用。",
+      "versions": [
+        {
+          "version": "2.3.2",
+          "date": "2026-11-12",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
+          "localizedDescription": "iOS 应用库：发现、下载、管理应用。"
+        },
+        {
+          "version": "2.3",
+          "date": "2026-11-10",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3/ryP0-2.3.ipa",
+          "localizedDescription": "iOS 应用库：发现、下载、管理应用。"
+        },
+        {
+          "version": "2.2",
+          "date": "2026-10-23",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.2/ryP0-unsigned.ipa",
+          "localizedDescription": "iOS 应用库：发现、下载、管理应用。"
+        },
+        {
+          "version": "2.1",
+          "date": "2026-10-16",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.1/ryP0-unsigned.ipa",
+          "localizedDescription": "iOS 应用库：发现、下载、管理应用。"
+        },
+        {
+          "version": "2.0",
+          "date": "2026-10-11",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.0/ryP0-unsigned.ipa",
+          "localizedDescription": "iOS 应用库：发现、下载、管理应用。"
+        }
+      ],
+      "iconURL": "https://github.com/Sami-Wali.png"
+    },
+    {
+      "name": "RyukSign",
+      "bundleIdentifier": "online.xccmyvps.ipa.faroukbmiled.ryuksign",
+      "developerName": "faroukbmiled",
+      "subtitle": "设备端签名工具",
+      "version": "4.3.0",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
+      "localizedDescription": "设备端 IPA 签名工具。",
+      "versions": [
+        {
+          "version": "4.3.0",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
+          "localizedDescription": "设备端 IPA 签名工具。"
+        },
+        {
+          "version": "4.2.0",
+          "date": "2026-11-25",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.2.0/RyukSign.ipa",
+          "localizedDescription": "设备端 IPA 签名工具。"
+        },
+        {
+          "version": "4.1.0",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.1.0/RyukSign.ipa",
+          "localizedDescription": "设备端 IPA 签名工具。"
+        },
+        {
+          "version": "4.0.0",
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.0.0/RyukSign.ipa",
+          "localizedDescription": "设备端 IPA 签名工具。"
+        },
+        {
+          "version": "3.0.1",
+          "date": "2026-09-10",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v3.0.1/RyukSign.ipa",
+          "localizedDescription": "设备端 IPA 签名工具。"
+        }
+      ],
+      "iconURL": "https://github.com/faroukbmiled.png"
+    },
+    {
+      "name": "Saily",
+      "bundleIdentifier": "online.xccmyvps.ipa.sailyteam.saily",
+      "developerName": "SailyTeam",
+      "subtitle": "软件包管理器",
+      "version": "CI-1654050540",
+      "versionDate": "2022-06-01",
+      "downloadURL": "https://github.com/Lakr233/Irisin/releases/download/CI-1654050540/chromatic.relsan.1654050540.ipa",
+      "localizedDescription": "软件包管理器",
+      "versions": [
+        {
+          "version": "CI-1654050540",
+          "date": "2022-06-01",
+          "downloadURL": "https://github.com/Lakr233/Irisin/releases/download/CI-1654050540/chromatic.relsan.1654050540.ipa",
+          "localizedDescription": "软件包管理器"
+        }
+      ],
+      "iconURL": "https://github.com/SailyTeam.png"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "online.xccmyvps.ipa.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "在设备上装 SideStore",
+      "version": "2.4.0",
+      "versionDate": "2026-11-30",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+      "localizedDescription": "在设备上安装 SideStore（iOS 27），无需电脑。",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+          "localizedDescription": "在设备上安装 SideStore（iOS 27），无需电脑。"
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.3.0/SideInstaller.ipa",
+          "localizedDescription": "在设备上安装 SideStore（iOS 27），无需电脑。"
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-11-24",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.2.0/SideInstaller.ipa",
+          "localizedDescription": "在设备上安装 SideStore（iOS 27），无需电脑。"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.1.1/SideInstaller.ipa",
+          "localizedDescription": "在设备上安装 SideStore（iOS 27），无需电脑。"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.1.0/SideInstaller.ipa",
+          "localizedDescription": "在设备上安装 SideStore（iOS 27），无需电脑。"
+        }
+      ],
+      "iconURL": "https://github.com/FrizzleM.png"
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore Team",
+      "subtitle": "侧载签名工具",
+      "version": "0.7.0-alpha",
+      "versionDate": "2026-09-15",
+      "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+      "localizedDescription": "无需电脑的侧载签名安装工具，AltStore 的分支。",
+      "versions": [
+        {
+          "version": "0.7.0-alpha",
+          "date": "2026-09-15",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+          "localizedDescription": "无需电脑的侧载签名安装工具，AltStore 的分支。"
+        },
+        {
+          "version": "0.6.4",
+          "date": "2026-09-09",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa",
+          "localizedDescription": "无需电脑的侧载签名安装工具，AltStore 的分支。"
+        },
+        {
+          "version": "0.6.3",
+          "date": "2026-05-05",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
+          "localizedDescription": "无需电脑的侧载签名安装工具，AltStore 的分支。"
+        }
+      ],
+      "iconURL": "https://github.com/SideStore.png"
+    },
+    {
+      "name": "SideStore Auto Refresh",
+      "bundleIdentifier": "online.xccmyvps.ipa.nrg-wardog.sidestore-auto-refresh",
+      "developerName": "NRG-Wardog",
+      "subtitle": "LiveContainer 自动刷新版",
+      "version": "6.0.1",
+      "versionDate": "2026-11-05",
+      "downloadURL": "https://github.com/NRG-Wardog/sidestore-auto-refresh/releases/download/v6.0.1/LiveContainer-SideStore-v6.0.1.ipa",
+      "localizedDescription": "LiveContainer 内嵌 SideStore，带原生自动刷新。",
+      "versions": [
+        {
+          "version": "6.0.1",
+          "date": "2026-11-05",
+          "downloadURL": "https://github.com/NRG-Wardog/sidestore-auto-refresh/releases/download/v6.0.1/LiveContainer-SideStore-v6.0.1.ipa",
+          "localizedDescription": "LiveContainer 内嵌 SideStore，带原生自动刷新。"
+        },
+        {
+          "version": "6.0.0",
+          "date": "2026-10-24",
+          "downloadURL": "https://github.com/NRG-Wardog/sidestore-auto-refresh/releases/download/v6.0.0/LiveContainer-SideStore-v6.0.0.ipa",
+          "localizedDescription": "LiveContainer 内嵌 SideStore，带原生自动刷新。"
+        },
+        {
+          "version": "3.1.0",
+          "date": "2026-10-04",
+          "downloadURL": "https://github.com/NRG-Wardog/sidestore-auto-refresh/releases/download/v3.1.0/LiveContainer-SideStore-v3.1.0.ipa",
+          "localizedDescription": "LiveContainer 内嵌 SideStore，带原生自动刷新。"
+        },
+        {
+          "version": "3.0.2",
+          "date": "2026-09-20",
+          "downloadURL": "https://github.com/NRG-Wardog/sidestore-auto-refresh/releases/download/v3.0.2/LiveContainer-SideStore-AutoRefresh.ipa",
+          "localizedDescription": "LiveContainer 内嵌 SideStore，带原生自动刷新。"
+        },
+        {
+          "version": "3.0.1",
+          "date": "2026-09-19",
+          "downloadURL": "https://github.com/NRG-Wardog/sidestore-auto-refresh/releases/download/v3.0.1/LiveContainer-SideStore-AutoRefresh.ipa",
+          "localizedDescription": "LiveContainer 内嵌 SideStore，带原生自动刷新。"
+        }
+      ],
+      "iconURL": "https://github.com/NRG-Wardog.png"
+    },
+    {
+      "name": "Sileo",
+      "bundleIdentifier": "online.xccmyvps.ipa.sileo.sileo",
+      "developerName": "Sileo",
+      "subtitle": "越狱插件商店",
+      "version": "xina-beta-5",
+      "versionDate": "2023-01-08",
+      "downloadURL": "https://github.com/Sileo/Sileo/releases/download/xina-beta-5/Sileo-Xina-Beta-5.ipa",
+      "localizedDescription": "越狱插件商店，浏览安装插件。",
+      "versions": [
+        {
+          "version": "xina-beta-5",
+          "date": "2023-01-08",
+          "downloadURL": "https://github.com/Sileo/Sileo/releases/download/xina-beta-5/Sileo-Xina-Beta-5.ipa",
+          "localizedDescription": "越狱插件商店，浏览安装插件。"
+        },
+        {
+          "version": "xina-beta-4",
+          "date": "2023-01-07",
+          "downloadURL": "https://github.com/Sileo/Sileo/releases/download/xina-beta-4/Sileo-Xina-Beta-4.ipa",
+          "localizedDescription": "越狱插件商店，浏览安装插件。"
+        },
+        {
+          "version": "xina-beta-3",
+          "date": "2022-12-30",
+          "downloadURL": "https://github.com/Sileo/Sileo/releases/download/xina-beta-3/Sileo-Xina-Beta-3.ipa",
+          "localizedDescription": "越狱插件商店，浏览安装插件。"
+        },
+        {
+          "version": "2.3",
+          "date": "2022-02-18",
+          "downloadURL": "https://github.com/Sileo/Sileo/releases/download/2.3/sileo_demo_2.3.ipa",
+          "localizedDescription": "越狱插件商店，浏览安装插件。"
+        },
+        {
+          "version": "2.2.5",
+          "date": "2021-09-10",
+          "downloadURL": "https://github.com/Sileo/Sileo/releases/download/2.2.5/sileo_2.2.5_demo_iphoneos-arm.ipa",
+          "localizedDescription": "越狱插件商店，浏览安装插件。"
+        }
+      ],
+      "iconURL": "https://github.com/Sileo.png"
+    },
+    {
+      "name": "Spotube",
+      "bundleIdentifier": "oss.krtirtho.spotube",
+      "developerName": "Spotube",
+      "subtitle": "开源音乐客户端",
+      "version": "6.1.0",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
+      "localizedDescription": "开源音乐客户端，无需 Spotify 会员即可听歌。",
+      "versions": [
+        {
+          "version": "6.1.0",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
+          "localizedDescription": "开源音乐客户端，无需 Spotify 会员即可听歌。"
+        },
+        {
+          "version": "6.0.0",
+          "date": "2026-11-10",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-ios.ipa",
+          "localizedDescription": "开源音乐客户端，无需 Spotify 会员即可听歌。"
+        },
+        {
+          "version": "6.0.0-beta.0",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0-beta.0/Spotube-ios.ipa",
+          "localizedDescription": "开源音乐客户端，无需 Spotify 会员即可听歌。"
+        },
+        {
+          "version": "5.1.2",
+          "date": "2026-06-05",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v5.1.2/Spotube-iOS.ipa",
+          "localizedDescription": "开源音乐客户端，无需 Spotify 会员即可听歌。"
+        }
+      ],
+      "iconURL": "https://github.com/KRTirtho.png"
+    },
+    {
+      "name": "Spotube 6 Beta",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "team-spotube",
+      "subtitle": "开源音乐客户端（新版测试）",
+      "version": "6.1.0",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
+      "localizedDescription": "开源音乐客户端（新版测试）",
+      "versions": [
+        {
+          "version": "6.1.0",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
+          "localizedDescription": "开源音乐客户端（新版测试）"
+        },
+        {
+          "version": "6.0.0",
+          "date": "2026-11-10",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-ios.ipa",
+          "localizedDescription": "开源音乐客户端（新版测试）"
+        },
+        {
+          "version": "6.0.0-beta.0",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0-beta.0/Spotube-ios.ipa",
+          "localizedDescription": "开源音乐客户端（新版测试）"
+        },
+        {
+          "version": "5.1.2",
+          "date": "2026-06-05",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v5.1.2/Spotube-iOS.ipa",
+          "localizedDescription": "开源音乐客户端（新版测试）"
+        },
+        {
+          "version": "5.1.1",
+          "date": "2026-02-24",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v5.1.1/Spotube-iOS.ipa",
+          "localizedDescription": "开源音乐客户端（新版测试）"
+        }
+      ],
+      "iconURL": "https://github.com/team-spotube.png"
+    },
+    {
+      "name": "StatusMagic",
+      "bundleIdentifier": "online.xccmyvps.ipa.avangelista.statusmagic",
+      "developerName": "Avangelista",
+      "subtitle": "状态栏自定义",
+      "version": "1.0.2",
+      "versionDate": "2023-02-08",
+      "downloadURL": "https://github.com/Avangelista/StatusMagic/releases/download/1.0.2/StatusMagic.ipa",
+      "localizedDescription": "状态栏自定义工具。",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2023-02-08",
+          "downloadURL": "https://github.com/Avangelista/StatusMagic/releases/download/1.0.2/StatusMagic.ipa",
+          "localizedDescription": "状态栏自定义工具。"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2023-02-06",
+          "downloadURL": "https://github.com/Avangelista/StatusMagic/releases/download/1.0.1/StatusMagic.ipa",
+          "localizedDescription": "状态栏自定义工具。"
+        },
+        {
+          "version": "1.0",
+          "date": "2023-02-04",
+          "downloadURL": "https://github.com/Avangelista/StatusMagic/releases/download/1.0/StatusMagic.ipa",
+          "localizedDescription": "状态栏自定义工具。"
+        }
+      ],
+      "iconURL": "https://github.com/Avangelista.png"
+    },
+    {
+      "name": "StikNES",
+      "bundleIdentifier": "com.stik.StikNES",
+      "developerName": "StikEMU",
+      "subtitle": "NES 模拟器",
+      "version": "2.0.2",
+      "versionDate": "2025-02-23",
+      "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+      "localizedDescription": "NES 模拟器",
+      "versions": [
+        {
+          "version": "2.0.2",
+          "date": "2025-02-23",
+          "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+          "localizedDescription": "NES 模拟器"
+        }
+      ],
+      "iconURL": "https://github.com/StikEMU.png"
+    },
+    {
+      "name": "Streamer",
+      "bundleIdentifier": "com.streamerapp.ios",
+      "developerName": "StreamerApp",
+      "subtitle": "影视流媒体应用",
+      "version": "1.3.2",
+      "versionDate": "2026-04-24",
+      "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.3.2/Streamer-iOS-v1.3.2.ipa",
+      "localizedDescription": "影视流媒体应用",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-04-24",
+          "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.3.2/Streamer-iOS-v1.3.2.ipa",
+          "localizedDescription": "影视流媒体应用"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-04-21",
+          "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.3.1/Streamer-iOS-v1.3.1.ipa",
+          "localizedDescription": "影视流媒体应用"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2025-05-18",
+          "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.3.0/Streamer-iOS.ipa",
+          "localizedDescription": "影视流媒体应用"
+        },
+        {
+          "version": "1.2.42",
+          "date": "2025-02-22",
+          "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.2.42/Streamer-iOS.ipa",
+          "localizedDescription": "影视流媒体应用"
+        },
+        {
+          "version": "1.2.41",
+          "date": "2024-06-20",
+          "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.2.41/Streamer-iOS.ipa",
+          "localizedDescription": "影视流媒体应用"
+        }
+      ],
+      "iconURL": "https://github.com/StreamerApp.png"
+    },
+    {
+      "name": "Streamyfin",
+      "bundleIdentifier": "online.xccmyvps.ipa.streamyfin.streamyfin",
+      "developerName": "Streamyfin",
+      "subtitle": "Jellyfin 媒体客户端",
+      "version": "0.55.2",
+      "versionDate": "2026-10-16",
+      "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios-tv.ipa",
+      "localizedDescription": "Jellyfin 媒体客户端",
+      "versions": [
+        {
+          "version": "0.55.2",
+          "date": "2026-10-16",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios-tv.ipa",
+          "localizedDescription": "Jellyfin 媒体客户端"
+        },
+        {
+          "version": "0.55.0",
+          "date": "2026-10-04",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.0/streamyfin-ios-tv.ipa",
+          "localizedDescription": "Jellyfin 媒体客户端"
+        },
+        {
+          "version": "0.54.1",
+          "date": "2026-06-02",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.54.1/streamyfin-ios-tv.ipa",
+          "localizedDescription": "Jellyfin 媒体客户端"
+        },
+        {
+          "version": "0.51.0",
+          "date": "2026-01-06",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.51.0/build-1767730148171.ipa",
+          "localizedDescription": "Jellyfin 媒体客户端"
+        },
+        {
+          "version": "0.47.1",
+          "date": "2025-11-13",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.47.1/build-1762980292059.ipa",
+          "localizedDescription": "Jellyfin 媒体客户端"
+        }
+      ],
+      "iconURL": "https://github.com/Streamyfin.png"
+    },
+    {
+      "name": "Swiftfin",
+      "bundleIdentifier": "online.xccmyvps.ipa.jellyfin.swiftfin",
+      "developerName": "jellyfin",
+      "subtitle": "Jellyfin 媒体客户端",
+      "version": "70",
+      "versionDate": "2022-01-20",
+      "downloadURL": "https://github.com/jellyfin/Swiftfin/releases/download/v70/Swiftfin.iOS.ipa",
+      "localizedDescription": "Jellyfin 媒体客户端",
+      "versions": [
+        {
+          "version": "70",
+          "date": "2022-01-20",
+          "downloadURL": "https://github.com/jellyfin/Swiftfin/releases/download/v70/Swiftfin.iOS.ipa",
+          "localizedDescription": "Jellyfin 媒体客户端"
+        }
+      ],
+      "iconURL": "https://github.com/jellyfin.png"
+    },
+    {
+      "name": "Taurine",
+      "bundleIdentifier": "org.coolstar.taurine",
+      "developerName": "Odyssey Team",
+      "subtitle": "iOS 越狱工具",
+      "version": "1.1.7-3",
+      "versionDate": "2023-09-23",
+      "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-3/Taurine.1.1.7-3.ipa",
+      "localizedDescription": "iOS 越狱工具。",
+      "versions": [
+        {
+          "version": "1.1.7-3",
+          "date": "2023-09-23",
+          "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-3/Taurine.1.1.7-3.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "1.1.7-2",
+          "date": "2023-09-20",
+          "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-2/Taurine.1.1.7-2.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "1.1.7",
+          "date": "2023-09-18",
+          "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7/Taurine_1.1.7.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "1.1.6",
+          "date": "2022-07-17",
+          "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.6/Taurine-1.1.6.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        }
+      ],
+      "iconURL": "https://github.com/Odyssey-Team.png"
+    },
+    {
+      "name": "Tether",
+      "bundleIdentifier": "online.xccmyvps.ipa.viktor-svirsky.tether",
+      "developerName": "viktor-svirsky",
+      "subtitle": "共享网络",
+      "version": "1.14.0",
+      "versionDate": "2026-11-30",
+      "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.14.0/Tether.ipa",
+      "localizedDescription": "共享 iPhone 网络数据到其他设备。",
+      "versions": [
+        {
+          "version": "1.14.0",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.14.0/Tether.ipa",
+          "localizedDescription": "共享 iPhone 网络数据到其他设备。"
+        },
+        {
+          "version": "1.13.0",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.13.0/Tether.ipa",
+          "localizedDescription": "共享 iPhone 网络数据到其他设备。"
+        },
+        {
+          "version": "1.12.0",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.12.0/Tether.ipa",
+          "localizedDescription": "共享 iPhone 网络数据到其他设备。"
+        },
+        {
+          "version": "1.11.0",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.11.0/Tether.ipa",
+          "localizedDescription": "共享 iPhone 网络数据到其他设备。"
+        },
+        {
+          "version": "1.10.1",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.10.1/Tether.ipa",
+          "localizedDescription": "共享 iPhone 网络数据到其他设备。"
+        }
+      ],
+      "iconURL": "https://github.com/viktor-svirsky.png"
+    },
+    {
+      "name": "TrollInstallerX",
+      "bundleIdentifier": "online.xccmyvps.ipa.alfiecg24.trollinstallerx",
+      "developerName": "alfiecg24",
+      "subtitle": "TrollStore 安装器",
+      "version": "1.0.3",
+      "versionDate": "2024-09-12",
+      "downloadURL": "https://github.com/alfiecg24/TrollInstallerX/releases/download/1.0.3/TrollInstallerX-20D50.ipa",
+      "localizedDescription": "TrollStore 安装器",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2024-09-12",
+          "downloadURL": "https://github.com/alfiecg24/TrollInstallerX/releases/download/1.0.3/TrollInstallerX-20D50.ipa",
+          "localizedDescription": "TrollStore 安装器"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2024-04-08",
+          "downloadURL": "https://github.com/alfiecg24/TrollInstallerX/releases/download/1.0.2/TrollInstallerX.ipa",
+          "localizedDescription": "TrollStore 安装器"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2024-04-06",
+          "downloadURL": "https://github.com/alfiecg24/TrollInstallerX/releases/download/1.0.1/TrollInstallerX.ipa",
+          "localizedDescription": "TrollStore 安装器"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2024-04-04",
+          "downloadURL": "https://github.com/alfiecg24/TrollInstallerX/releases/download/1.0.0/TrollInstallerX.ipa",
+          "localizedDescription": "TrollStore 安装器"
+        }
+      ],
+      "iconURL": "https://github.com/alfiecg24.png"
+    },
+    {
+      "name": "TrollStore",
+      "bundleIdentifier": "com.opa334.TrollStore",
+      "developerName": "opa334",
+      "subtitle": "永久签名工具，无需电脑、7天不过期",
+      "version": "1.1.2",
+      "versionDate": "2022-09-30",
+      "downloadURL": "https://github.com/opa334/TrollStore/releases/download/1.1.2/TrollInstaller.ipa",
+      "localizedDescription": "永久签名工具，无需电脑、7天不过期",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2022-09-30",
+          "downloadURL": "https://github.com/opa334/TrollStore/releases/download/1.1.2/TrollInstaller.ipa",
+          "localizedDescription": "永久签名工具，无需电脑、7天不过期"
+        },
+        {
+          "version": "1.1.1",
+          "date": "2022-09-29",
+          "downloadURL": "https://github.com/opa334/TrollStore/releases/download/1.1.1/TrollInstaller.ipa",
+          "localizedDescription": "永久签名工具，无需电脑、7天不过期"
+        },
+        {
+          "version": "1.1",
+          "date": "2022-09-22",
+          "downloadURL": "https://github.com/opa334/TrollStore/releases/download/1.1/TrollInstaller.ipa",
+          "localizedDescription": "永久签名工具，无需电脑、7天不过期"
+        },
+        {
+          "version": "1.0.10",
+          "date": "2022-09-12",
+          "downloadURL": "https://github.com/opa334/TrollStore/releases/download/1.0.10/TrollInstaller.ipa",
+          "localizedDescription": "永久签名工具，无需电脑、7天不过期"
+        },
+        {
+          "version": "1.0.9",
+          "date": "2022-09-12",
+          "downloadURL": "https://github.com/opa334/TrollStore/releases/download/1.0.9/TrollInstaller.ipa",
+          "localizedDescription": "永久签名工具，无需电脑、7天不过期"
+        }
+      ],
+      "iconURL": "https://github.com/opa334.png"
+    },
+    {
+      "name": "TVBox",
+      "bundleIdentifier": "online.xccmyvps.ipa.yuluoos.tvbox-tvs",
+      "developerName": "yuluoos",
+      "subtitle": "电视聚合播放器",
+      "version": "1.2.10",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.10/tvs-selfsign-1.2.10.ipa",
+      "localizedDescription": "电视聚合播放器。",
+      "versions": [
+        {
+          "version": "1.2.10",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.10/tvs-selfsign-1.2.10.ipa",
+          "localizedDescription": "电视聚合播放器。"
+        },
+        {
+          "version": "1.2.9",
+          "date": "2026-11-24",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.9/tvs-selfsign-1.2.9.ipa",
+          "localizedDescription": "电视聚合播放器。"
+        },
+        {
+          "version": "1.2.8",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.8/tvs-selfsign-1.2.8.ipa",
+          "localizedDescription": "电视聚合播放器。"
+        },
+        {
+          "version": "1.2.7",
+          "date": "2026-11-04",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.7/tvs-selfsign-1.2.7.ipa",
+          "localizedDescription": "电视聚合播放器。"
+        },
+        {
+          "version": "1.2.6",
+          "date": "2026-10-27",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.6/tvs-selfsign-1.2.6.ipa",
+          "localizedDescription": "电视聚合播放器。"
+        }
+      ],
+      "iconURL": "https://github.com/yuluoos.png"
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "InukaAsith",
+      "subtitle": "远程桌面工具",
+      "version": "3.3.1",
+      "versionDate": "2026-12-03",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa",
+      "localizedDescription": "远程桌面工具，让电脑与手机像一张桌子协同工作。",
+      "versions": [
+        {
+          "version": "3.3.1",
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa",
+          "localizedDescription": "远程桌面工具，让电脑与手机像一张桌子协同工作。"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
+          "localizedDescription": "远程桌面工具，让电脑与手机像一张桌子协同工作。"
+        },
+        {
+          "version": "3.0.0",
+          "date": "2026-11-09",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.0.0/TwinDesk.ipa",
+          "localizedDescription": "远程桌面工具，让电脑与手机像一张桌子协同工作。"
+        }
+      ],
+      "iconURL": "https://github.com/InukaAsith.png"
+    },
+    {
+      "name": "TwitchMods",
+      "bundleIdentifier": "tv.twitch",
+      "developerName": "gunnerkidBT",
+      "subtitle": "Twitch 去广告版",
+      "version": "32.2-0.1.29",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.2-0.1.29/tv.twitch-32.2-TwitchAdBlock-0.1.29-no-plugins.ipa",
+      "localizedDescription": "Twitch 去广告增强版，带界面与聊天增强功能。",
+      "versions": [
+        {
+          "version": "32.2-0.1.29",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.2-0.1.29/tv.twitch-32.2-TwitchAdBlock-0.1.29-no-plugins.ipa",
+          "localizedDescription": "Twitch 去广告增强版，带界面与聊天增强功能。"
+        },
+        {
+          "version": "32.2-0.1.28",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.2-0.1.28/tv.twitch-32.2-TwitchAdBlock-0.1.28-no-plugins.ipa",
+          "localizedDescription": "Twitch 去广告增强版，带界面与聊天增强功能。"
+        },
+        {
+          "version": "32.2-0.1.27",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.2-0.1.27/tv.twitch-32.2-TwitchAdBlock-0.1.27-no-plugins.ipa",
+          "localizedDescription": "Twitch 去广告增强版，带界面与聊天增强功能。"
+        },
+        {
+          "version": "32.2-0.1.26",
+          "date": "2026-11-27",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.2-0.1.26/tv.twitch-32.2-TwitchAdBlock-0.1.26-no-plugins.ipa",
+          "localizedDescription": "Twitch 去广告增强版，带界面与聊天增强功能。"
+        }
+      ],
+      "iconURL": "https://github.com/gunnerkidBT.png"
+    },
+    {
+      "name": "unc0ver",
+      "bundleIdentifier": "science.xnu.undecimus",
+      "developerName": "pwn20wndstuff",
+      "subtitle": "iOS 越狱工具",
+      "version": "5.2.0",
+      "versionDate": "2020-06-09",
+      "downloadURL": "https://github.com/pwn20wndstuff/Undecimus/releases/download/v5.2.0/unc0ver_5.2.0.ipa",
+      "localizedDescription": "iOS 越狱工具。",
+      "versions": [
+        {
+          "version": "5.2.0",
+          "date": "2020-06-09",
+          "downloadURL": "https://github.com/pwn20wndstuff/Undecimus/releases/download/v5.2.0/unc0ver_5.2.0.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "5.0.1",
+          "date": "2020-05-24",
+          "downloadURL": "https://github.com/pwn20wndstuff/Undecimus/releases/download/v5.0.1/unc0ver-v5.0.1.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "5.0.0",
+          "date": "2020-05-23",
+          "downloadURL": "https://github.com/pwn20wndstuff/Undecimus/releases/download/v5.0.0/unc0ver-v5.0.0.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "4.3.1",
+          "date": "2020-03-08",
+          "downloadURL": "https://github.com/pwn20wndstuff/Undecimus/releases/download/v4.3.1/Undecimus-v4.3.1.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        },
+        {
+          "version": "4.2.1",
+          "date": "2020-02-26",
+          "downloadURL": "https://github.com/pwn20wndstuff/Undecimus/releases/download/v4.2.1/Undecimus-v4.2.1.ipa",
+          "localizedDescription": "iOS 越狱工具。"
+        }
+      ],
+      "iconURL": "https://github.com/pwn20wndstuff.png"
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "UTM Team",
+      "subtitle": "虚拟机（需 JIT）",
+      "version": "5.0.9-2",
+      "versionDate": "2026-11-18",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+      "localizedDescription": "在 iPhone 上运行 Windows/Linux 虚拟机，需要 JIT。",
+      "versions": [
+        {
+          "version": "5.0.9-2",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+          "localizedDescription": "在 iPhone 上运行 Windows/Linux 虚拟机，需要 JIT。"
+        },
+        {
+          "version": "5.0.9",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9/UTM.ipa",
+          "localizedDescription": "在 iPhone 上运行 Windows/Linux 虚拟机，需要 JIT。"
+        },
+        {
+          "version": "5.0.8",
+          "date": "2026-10-17",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM.ipa",
+          "localizedDescription": "在 iPhone 上运行 Windows/Linux 虚拟机，需要 JIT。"
+        }
+      ],
+      "iconURL": "https://github.com/utmapp.png"
+    },
+    {
+      "name": "uYouPlus",
+      "bundleIdentifier": "online.xccmyvps.ipa.qnblackcat.uyouplus",
+      "developerName": "qnblackcat",
+      "subtitle": "YouTube 增强版",
+      "version": "18.01.6-2.3.1",
+      "versionDate": "2023-01-17",
+      "downloadURL": "https://github.com/qnblackcat/uYouPlus/releases/download/v18.01.6-2.3.1/uYouPlus_18.01.6_2.3.1.ipa",
+      "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。（仓库已归档）",
+      "versions": [
+        {
+          "version": "18.01.6-2.3.1",
+          "date": "2023-01-17",
+          "downloadURL": "https://github.com/qnblackcat/uYouPlus/releases/download/v18.01.6-2.3.1/uYouPlus_18.01.6_2.3.1.ipa",
+          "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。（仓库已归档）"
+        },
+        {
+          "version": "17.49.6-2.3(1)",
+          "date": "2023-01-07",
+          "downloadURL": "https://github.com/qnblackcat/uYouPlus/releases/download/v17.49.6-2.3%281%29/uYouPlus_17.49.6_2.3.1.ipa",
+          "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。（仓库已归档）"
+        },
+        {
+          "version": "17.42.7-2.1",
+          "date": "2022-10-28",
+          "downloadURL": "https://github.com/qnblackcat/uYouPlus/releases/download/v17.42.7-2.1/uYouPlus_17.42.7_2.1.ipa",
+          "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。（仓库已归档）"
+        },
+        {
+          "version": "17.41.2-2.1",
+          "date": "2022-10-19",
+          "downloadURL": "https://github.com/qnblackcat/uYouPlus/releases/download/v17.41.2-2.1/uYouPlus_17.41.2_2.1.ipa",
+          "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。（仓库已归档）"
+        },
+        {
+          "version": "17.40.5-2.1",
+          "date": "2022-10-15",
+          "downloadURL": "https://github.com/qnblackcat/uYouPlus/releases/download/v17.40.5-2.1/uYouPlus_17.40.5_2.1.ipa",
+          "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。（仓库已归档）"
+        }
+      ],
+      "iconURL": "https://github.com/qnblackcat.png"
+    },
+    {
+      "name": "VCMI",
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "developerName": "VCMI",
+      "subtitle": "英雄无敌 3 引擎",
+      "version": "1.7.5",
+      "versionDate": "2026-08-15",
+      "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-iOS.ipa",
+      "localizedDescription": "开源英雄无敌 3 引擎。",
+      "versions": [
+        {
+          "version": "1.7.5",
+          "date": "2026-08-15",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-iOS.ipa",
+          "localizedDescription": "开源英雄无敌 3 引擎。"
+        },
+        {
+          "version": "1.7.4",
+          "date": "2026-05-20",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.7.4/VCMI-iOS.ipa",
+          "localizedDescription": "开源英雄无敌 3 引擎。"
+        },
+        {
+          "version": "1.7.3",
+          "date": "2026-03-01",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.7.3/VCMI-iOS.ipa",
+          "localizedDescription": "开源英雄无敌 3 引擎。"
+        },
+        {
+          "version": "1.7.2",
+          "date": "2026-02-13",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.7.2/VCMI-iOS.ipa",
+          "localizedDescription": "开源英雄无敌 3 引擎。"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2025-12-30",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.7.1/VCMI-iOS.ipa",
+          "localizedDescription": "开源英雄无敌 3 引擎。"
+        }
+      ],
+      "iconURL": "https://github.com/vcmi.png"
+    },
+    {
+      "name": "WDBFontOverwrite",
+      "bundleIdentifier": "com.ginsudev.WDBFontOverwrite",
+      "developerName": "ginsudev",
+      "subtitle": "iOS 字体替换",
+      "version": "1.10.8",
+      "versionDate": "2023-02-09",
+      "downloadURL": "https://github.com/ginsudev/WDBFontOverwrite/releases/download/v1.10.8/WDBFontOverwrite.ipa",
+      "localizedDescription": "iOS 字体替换工具。",
+      "versions": [
+        {
+          "version": "1.10.8",
+          "date": "2023-02-09",
+          "downloadURL": "https://github.com/ginsudev/WDBFontOverwrite/releases/download/v1.10.8/WDBFontOverwrite.ipa",
+          "localizedDescription": "iOS 字体替换工具。"
+        },
+        {
+          "version": "1.10.7",
+          "date": "2023-01-30",
+          "downloadURL": "https://github.com/ginsudev/WDBFontOverwrite/releases/download/v1.10.7/WDBFontOverwrite.ipa",
+          "localizedDescription": "iOS 字体替换工具。"
+        },
+        {
+          "version": "1.10.6",
+          "date": "2023-01-29",
+          "downloadURL": "https://github.com/ginsudev/WDBFontOverwrite/releases/download/v1.10.6/WDBFontOverwrite.ipa",
+          "localizedDescription": "iOS 字体替换工具。"
+        },
+        {
+          "version": "1.10.5",
+          "date": "2023-01-22",
+          "downloadURL": "https://github.com/ginsudev/WDBFontOverwrite/releases/download/v1.10.5/WDBFontOverwrite.ipa",
+          "localizedDescription": "iOS 字体替换工具。"
+        },
+        {
+          "version": "1.10.4",
+          "date": "2023-01-22",
+          "downloadURL": "https://github.com/ginsudev/WDBFontOverwrite/releases/download/v1.10.4/WDBFontOverwrite.ipa",
+          "localizedDescription": "iOS 字体替换工具。"
+        }
+      ],
+      "iconURL": "https://github.com/ginsudev.png"
+    },
+    {
+      "name": "WDBRemoveThreeAppLimit",
+      "bundleIdentifier": "com.worthdoingbadly.WDBRemoveThreeAppLimit",
+      "developerName": "zhuowei",
+      "subtitle": "解除 iOS 侧载 3 应用数量限制",
+      "version": "1.0",
+      "versionDate": "2023-02-04",
+      "downloadURL": "https://github.com/zhuowei/WDBRemoveThreeAppLimit/releases/download/v1.0/WDBRemoveThreeAppLimit-v1.0.ipa",
+      "localizedDescription": "解除 iOS 侧载 3 应用数量限制",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2023-02-04",
+          "downloadURL": "https://github.com/zhuowei/WDBRemoveThreeAppLimit/releases/download/v1.0/WDBRemoveThreeAppLimit-v1.0.ipa",
+          "localizedDescription": "解除 iOS 侧载 3 应用数量限制"
+        }
+      ],
+      "iconURL": "https://github.com/zhuowei.png"
+    },
+    {
+      "name": "Xash3D",
+      "bundleIdentifier": "online.xccmyvps.ipa.fwgs.xash3d",
+      "developerName": "FWGS",
+      "subtitle": "Half-Life 引擎",
+      "version": "0.19.2",
+      "versionDate": "2018-07-14",
+      "downloadURL": "https://github.com/FWGS/xash3d/releases/download/v0.19.2/xash3d_fwgs_ios_armv7_0.19.2.ipa",
+      "localizedDescription": "Half-Life 引擎移植版。",
+      "versions": [
+        {
+          "version": "0.19.2",
+          "date": "2018-07-14",
+          "downloadURL": "https://github.com/FWGS/xash3d/releases/download/v0.19.2/xash3d_fwgs_ios_armv7_0.19.2.ipa",
+          "localizedDescription": "Half-Life 引擎移植版。"
+        }
+      ],
+      "iconURL": "https://github.com/FWGS.png"
+    },
+    {
+      "name": "XPatcher",
+      "bundleIdentifier": "com.wh0ba.xpatcher",
+      "developerName": "wh0ba",
+      "subtitle": "应用修补工具",
+      "version": "2.2",
+      "versionDate": "2022-01-07",
+      "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa",
+      "localizedDescription": "应用修补工具",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2022-01-07",
+          "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa",
+          "localizedDescription": "应用修补工具"
+        },
+        {
+          "version": "2.0",
+          "date": "2021-08-13",
+          "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/2.0/XPatcher_2.1.ipa",
+          "localizedDescription": "应用修补工具"
+        },
+        {
+          "version": "1.2",
+          "date": "2021-08-10",
+          "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/1.2/XPatcher_1.2.ipa",
+          "localizedDescription": "应用修补工具"
+        },
+        {
+          "version": "1.1",
+          "date": "2020-08-14",
+          "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v1.1/com.wh0ba.xpatcher_1.1.corrected.internal.version.added.A12.ipa",
+          "localizedDescription": "应用修补工具"
+        },
+        {
+          "version": "1.0",
+          "date": "2020-08-12",
+          "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v1.0/com.wh0ba.xpatcher_1.0.ipa",
+          "localizedDescription": "应用修补工具"
+        }
+      ],
+      "iconURL": "https://github.com/wh0ba.png"
+    },
+    {
+      "name": "Yattee",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "Yattee",
+      "subtitle": "隐私 YouTube 播放器",
+      "version": "1.5.1",
+      "versionDate": "2024-01-28",
+      "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
+      "localizedDescription": "隐私 YouTube 播放器，无广告，支持 Invidious/Piped。",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2024-01-28",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
+          "localizedDescription": "隐私 YouTube 播放器，无广告，支持 Invidious/Piped。"
+        },
+        {
+          "version": "1.5",
+          "date": "2023-10-17",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5/Yattee-1.5-iOS.ipa",
+          "localizedDescription": "隐私 YouTube 播放器，无广告，支持 Invidious/Piped。"
+        },
+        {
+          "version": "1.4.5",
+          "date": "2023-06-13",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.4.5/Yattee-1.4.5-iOS.ipa",
+          "localizedDescription": "隐私 YouTube 播放器，无广告，支持 Invidious/Piped。"
+        },
+        {
+          "version": "1.4.4",
+          "date": "2023-05-20",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.4.4/Yattee-1.4.4-iOS.ipa",
+          "localizedDescription": "隐私 YouTube 播放器，无广告，支持 Invidious/Piped。"
+        },
+        {
+          "version": "1.4.3",
+          "date": "2023-05-07",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.4.3/Yattee-1.4.3-iOS.ipa",
+          "localizedDescription": "隐私 YouTube 播放器，无广告，支持 Invidious/Piped。"
+        }
+      ],
+      "iconURL": "https://github.com/yattee.png"
+    },
+    {
+      "name": "YouProEXTRA",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "mrdrvt99",
+      "subtitle": "YouTube 增强版",
+      "version": "ytl-ipa7",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
+      "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。",
+      "versions": [
+        {
+          "version": "ytl-ipa7",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
+          "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。"
+        },
+        {
+          "version": "ytl-ipa6",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
+          "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。"
+        },
+        {
+          "version": "ytl-ipa5",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa5/YouTubePlus_20.21.6_6.0.1.ipa",
+          "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。"
+        },
+        {
+          "version": "ytl-ipa4",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa4/YouTubePlus_19.20.2_6.0.1.ipa",
+          "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。"
+        },
+        {
+          "version": "ytkace-ipa2",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.47.6_1.2.0.ipa",
+          "localizedDescription": "YouTube 增强版：去广告、后台播放、下载视频。"
+        }
+      ],
+      "iconURL": "https://github.com/mrdrvt99.png"
+    },
+    {
+      "name": "Zebra",
+      "bundleIdentifier": "online.xccmyvps.ipa.zbrateam.zebra",
+      "developerName": "Zebra",
+      "subtitle": "越狱插件商店",
+      "version": "1.1.17",
+      "versionDate": "2021-04-08",
+      "downloadURL": "https://github.com/zbrateam/Zebra/releases/download/v1.1.17/Zebra-1.1.17.ipa",
+      "localizedDescription": "越狱插件商店。",
+      "versions": [
+        {
+          "version": "1.1.17",
+          "date": "2021-04-08",
+          "downloadURL": "https://github.com/zbrateam/Zebra/releases/download/v1.1.17/Zebra-1.1.17.ipa",
+          "localizedDescription": "越狱插件商店。"
+        },
+        {
+          "version": "1.1.16",
+          "date": "2021-04-05",
+          "downloadURL": "https://github.com/zbrateam/Zebra/releases/download/v1.1.16/Zebra-1.1.16.ipa",
+          "localizedDescription": "越狱插件商店。"
+        },
+        {
+          "version": "1.1.15",
+          "date": "2020-11-19",
+          "downloadURL": "https://github.com/zbrateam/Zebra/releases/download/v1.1.15/Zebra-1.1.15.ipa",
+          "localizedDescription": "越狱插件商店。"
+        },
+        {
+          "version": "1.1.14",
+          "date": "2020-11-19",
+          "downloadURL": "https://github.com/zbrateam/Zebra/releases/download/v1.1.14/Zebra-1.1.14.ipa",
+          "localizedDescription": "越狱插件商店。"
+        },
+        {
+          "version": "1.1.13",
+          "date": "2020-09-04",
+          "downloadURL": "https://github.com/zbrateam/Zebra/releases/download/v1.1.13/Zebra-1.1.13.ipa",
+          "localizedDescription": "越狱插件商店。"
+        }
+      ],
+      "iconURL": "https://github.com/zbrateam.png"
+    }
+  ]
+}
