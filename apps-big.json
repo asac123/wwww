@@ -2348,6 +2348,25 @@
       "iconURL": "https://github.com/qnblackcat.png"
     },
     {
+      "name": "Rewound",
+      "bundleIdentifier": "com.louisanslow.record",
+      "developerName": "QuarkSources",
+      "subtitle": "复古 iPod 音乐播放器",
+      "version": "1.0",
+      "versionDate": "2021-01-01",
+      "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Rewound.ipa",
+      "localizedDescription": "复古 iPod 音乐播放器",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2021-01-01",
+          "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Rewound.ipa",
+          "localizedDescription": "复古 iPod 音乐播放器"
+        }
+      ],
+      "iconURL": "https://github.com/QuarkSources.png"
+    },
+    {
       "name": "Roam Control",
       "bundleIdentifier": "com.roamcontrol",
       "developerName": "seanhowarthdev",
