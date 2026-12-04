@@ -452,12 +452,19 @@
       "bundleIdentifier": "com.xccmyvps.vpspanel",
       "developerName": "Monika",
       "subtitle": "VPS 中控面板（全屏壳 App）",
-      "version": "2.0.2",
-      "versionDate": "2026-11-30",
-      "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-2.0.2.ipa",
-      "size": 398089,
+      "version": "2.0.3",
+      "versionDate": "2026-12-04",
+      "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-2.0.3.ipa",
+      "size": 398285,
       "localizedDescription": "全屏打开你的 VPS 中控面板 vps.xccmyvps.online 的原生壳 App（WKWebView），支持左右滑动前进/后退、下拉刷新、深色界面。未签名，需自签安装。",
       "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-04",
+          "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-2.0.3.ipa",
+          "size": 398285,
+          "localizedDescription": "2.0.3：错误页显示时回到前台自动重试，网络恢复后不用再手动点“重新加载”。未签名，需自签安装。"
+        },
         {
           "version": "2.0.2",
           "date": "2026-11-30",
