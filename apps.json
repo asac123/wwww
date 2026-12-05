@@ -527,13 +527,6 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
           "size": 2291693,
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.31\n\nChange permissions in Get Info, Import as Backup works on iOS 27.2.1, and a clearer \"Backup was edited\" warning.\n\n## New\n\n- **Change permissions:** in the file browser, long-press an item → **Get Info** → tap **Permissions**. Turn **Read**, **Write** and **Execute** on or off for **Owner**, **Group** and **Everyone**, "
-        },
-        {
-          "version": "0.9.30",
-          "date": "2026-11-26",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.30/WQFiles.ipa",
-          "size": 2268148,
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.30\n\nShortcuts actions, and a round of fixes after a full review of the code: safer restores and imports, fewer hangs, and faster lists.\n\n## New\n\n- **Shortcuts actions:** WQ Files now adds actions to the Shortcuts app, for shortcuts and automations.\n  - **Files:** List Folder, Get File, Save File, Copy, Move, Rename, New Fo"
         }
       ],
       "iconURL": "https://ipa.xccmyvps.online/icons/online.xccmyvps.ipa.kolbicz.wqfiles.png"
@@ -585,12 +578,26 @@
       "bundleIdentifier": "online.xccmyvps.ipa.jhaizhou-ops.s2arm",
       "developerName": "jhaizhou-ops",
       "subtitle": "",
-      "version": "0.6.13",
-      "versionDate": "2026-12-01",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/S2Arm.ipa",
-      "size": 23448798,
+      "version": "0.7.1",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm.ipa",
+      "size": 23555856,
       "localizedDescription": "S2Arm",
       "versions": [
+        {
+          "version": "0.7.1",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm.ipa",
+          "size": 23555856,
+          "localizedDescription": "# S2Arm v0.7.1\n\n热修：0.7.0 起，iPhone / iPad / Mac 上部分游戏画面出现黑块或整屏黑，这一版修好。更新 S2Arm App 即可，已装好的游戏不用重新出包，也不用在电脑上点「更新这款」。\n*Hotfix: since 0.7.0, some games on iPhone / iPad / Mac showed black blocks or a fully black screen; this release fixes it. Just update the S2Arm app: games you have already installed do not need to be packed again, and you don't need to click \"Update this game\" on the computer.*\n\n## 修复\n\n- **iPhone / iPad / Mac：部分游戏画面黑块 / 黑屏（0.7.0 引入）**：着色器里用来做混合的几个设置没设上，凡是这类画面（常见于 HDR 场景、后处理、部分 2D 精灵和界面）都画成实心黑块或整屏黑，声音和帧率正常。已在 3 款游戏上确认是同一个问题（#2253）；其中 2 款在 iPhone 上用 0.7.0 出的包、只换成这一版的 App 实测，画面恢复正常。Apple TV 同样受影响、同样修好。安卓走另一套图形路径，按代码判断不受影响（安卓上没有专门跑局验证）。\n  *iPhone / iPad / Mac: black blocks or a black screen in some games (introduced in 0.7.0): a few blending settings inside shaders were not appli"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/S2Arm.ipa",
+          "size": 23553682,
+          "localizedDescription": "# S2Arm v0.7.0\n\n这一版首次开放安卓（Beta，见下方「安卓」一节）；其余主要是：即时存档恢复更稳，0.6.13 已知的「同一次打开里第二次恢复失败」和「旧版出的包更新后第一次读档多等十几秒」都已修好；一批 Switch 2 游戏开局即退已修；0.6.11 起可编程混合让部分画面的 GPU 时间多出数倍，已根修；内存紧的设备更不容易被系统结束；Mac 加了游戏内金手指面板。有一部分修复没能在真机上复现或验证，下面逐条写明；遇到问题请发一份诊断。\n*This release opens Android for the first time (Beta, see the Android section below); otherwise it mainly makes save-state restore more reliable: the two 0.6.13 known issues, a second restore in the same session failing and the first save load after updating taking 15–20 seconds longer with older packages, are both fixed. Several Switch 2 games that quit right at launch now start; a problem since 0.6.11 where programmable blending made some passes take several times longer on the GPU has been fixed at the root; devices that are tight on memory are less likely to"
+        },
         {
           "version": "0.6.13",
           "date": "2026-12-01",
@@ -604,20 +611,6 @@
           "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.12/S2Arm.ipa",
           "size": 23412930,
           "localizedDescription": "# S2Arm v0.6.12\n\n这一版主修闪退和卡顿：0.6.11 起部分游戏开局或游玩中因音频处理闪退已修（音频回到 0.6.10 的处理方式）；部分大游戏在手机上因后台预热过多变卡已修；部分游戏全部现场编译时卡在标题前黑屏已修；游戏库文件夹不在时不再清空游戏库。\n*This release mainly fixes crashes and stutter: crashes since 0.6.11 in some games at start or during play caused by audio processing are fixed (audio goes back to how it worked in 0.6.10); some large games on iPhone / iPad stuttering from too much background warm-up are fixed; some games stuck on a black screen before the title when every shader is compiled on the spot are fixed; the game library is no longer cleared when its folder is missing.*\n\n## 修复\n- **修复 0.6.11 起部分游戏开局或游玩中因音频处理闪退**：本版音频回到 0.6.10 的处理方式，0.6.11 里「卡顿后多出来的待播声音能排掉」这项改进也暂时撤回，修好后随后续版本回来。\n  *Fixed crashes since 0.6.11 in some games at start or during play caused by audio processing: audio goes"
-        },
-        {
-          "version": "0.6.11",
-          "date": "2026-11-29",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.11/S2Arm.ipa",
-          "size": 23406909,
-          "localizedDescription": "# S2Arm v0.6.11\n\n这一版主修闪退和画面：iPhone / iPad 上内存地址不够导致的一类中途闪退、即时存档越存越大后的中止、上一局闪退后下一局变得很卡，都已修；部分社区补丁导致的闪退、部分 GL 游戏整屏粉红也已修。新场景首次加载的卡顿和开场闪黑减少；Mac 上 Joy-Con 2 连不上时会提示原因。\n*This release mainly fixes crashes and graphics: on iPhone / iPad, a class of mid-game crashes caused by running out of address space, aborts after the snapshot grows too large, and heavy slowdowns in the session after a crash are fixed; crashes caused by some community patches and the all-pink screen in some GL games are fixed too. Stutter when first loading a new scene and black flashes at the start are reduced; on Mac, a Joy-Con 2 that cannot connect now explains why.*\n\n## 新增\n- **Mac 键位管理**：键位弹窗里可以导入 / 导出键位，设为所有游戏的默认，点保存才生效；默认文件坏了会提示，不再静默退回标准键位（#1987，感谢 ChuBL）。\n  *Mac key mapping management: the key mapping dialog can import /"
-        },
-        {
-          "version": "0.6.10",
-          "date": "2026-11-24",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.10/S2Arm.ipa",
-          "size": 23227816,
-          "localizedDescription": "# S2Arm v0.6.10\n\n这一版主修联机和声音：联机自动模式在 iPhone / iPad 上能发现房间，与 Switch 联机请在联机设置里选「与 Switch 联机」；Mac 插拔耳机、切换输出设备后声音不再一直慢半拍；Switch 2 游戏接上真实麦克风；同一个包里装了 36 位和 39 位地址的两款游戏时都能起。\n*This release mainly fixes local multiplayer and audio: auto mode now finds rooms on iPhone / iPad (to play with a Switch, choose \"Play with Switch\" in the multiplayer settings); on Mac, sound no longer stays behind after plugging or unplugging headphones or switching the output device; Switch 2 games get a real microphone; a package holding two games with 36-bit and 39-bit address spaces can start both.*\n\n## 新增\n- **Switch 2 游戏的麦克风输入**：Mac 与 iOS 接上真实麦克风，开 / 关哼唱识别不再崩（#2151）。\n  *Microphone input for Switch 2 games: Mac and iOS use the real microphone, and turning humming recognition on or off no longer crashes (#2151).*\n- **iOS "
         }
       ],
       "iconURL": "https://ipa.xccmyvps.online/icons/online.xccmyvps.ipa.jhaizhou-ops.s2arm.png"
