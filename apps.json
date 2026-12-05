@@ -574,48 +574,6 @@
       "iconURL": "https://ipa.xccmyvps.online/icons/online.xccmyvps.ipa.rileytestut.delta.png"
     },
     {
-      "name": "S2Arm",
-      "bundleIdentifier": "online.xccmyvps.ipa.jhaizhou-ops.s2arm",
-      "developerName": "jhaizhou-ops",
-      "subtitle": "",
-      "version": "0.7.1",
-      "versionDate": "2026-12-05",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm.ipa",
-      "size": 23555856,
-      "localizedDescription": "S2Arm",
-      "versions": [
-        {
-          "version": "0.7.1",
-          "date": "2026-12-05",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm.ipa",
-          "size": 23555856,
-          "localizedDescription": "# S2Arm v0.7.1\n\n热修：0.7.0 起，iPhone / iPad / Mac 上部分游戏画面出现黑块或整屏黑，这一版修好。更新 S2Arm App 即可，已装好的游戏不用重新出包，也不用在电脑上点「更新这款」。\n*Hotfix: since 0.7.0, some games on iPhone / iPad / Mac showed black blocks or a fully black screen; this release fixes it. Just update the S2Arm app: games you have already installed do not need to be packed again, and you don't need to click \"Update this game\" on the computer.*\n\n## 修复\n\n- **iPhone / iPad / Mac：部分游戏画面黑块 / 黑屏（0.7.0 引入）**：着色器里用来做混合的几个设置没设上，凡是这类画面（常见于 HDR 场景、后处理、部分 2D 精灵和界面）都画成实心黑块或整屏黑，声音和帧率正常。已在 3 款游戏上确认是同一个问题（#2253）；其中 2 款在 iPhone 上用 0.7.0 出的包、只换成这一版的 App 实测，画面恢复正常。Apple TV 同样受影响、同样修好。安卓走另一套图形路径，按代码判断不受影响（安卓上没有专门跑局验证）。\n  *iPhone / iPad / Mac: black blocks or a black screen in some games (introduced in 0.7.0): a few blending settings inside shaders were not appli"
-        },
-        {
-          "version": "0.7.0",
-          "date": "2026-12-05",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/S2Arm.ipa",
-          "size": 23553682,
-          "localizedDescription": "# S2Arm v0.7.0\n\n这一版首次开放安卓（Beta，见下方「安卓」一节）；其余主要是：即时存档恢复更稳，0.6.13 已知的「同一次打开里第二次恢复失败」和「旧版出的包更新后第一次读档多等十几秒」都已修好；一批 Switch 2 游戏开局即退已修；0.6.11 起可编程混合让部分画面的 GPU 时间多出数倍，已根修；内存紧的设备更不容易被系统结束；Mac 加了游戏内金手指面板。有一部分修复没能在真机上复现或验证，下面逐条写明；遇到问题请发一份诊断。\n*This release opens Android for the first time (Beta, see the Android section below); otherwise it mainly makes save-state restore more reliable: the two 0.6.13 known issues, a second restore in the same session failing and the first save load after updating taking 15–20 seconds longer with older packages, are both fixed. Several Switch 2 games that quit right at launch now start; a problem since 0.6.11 where programmable blending made some passes take several times longer on the GPU has been fixed at the root; devices that are tight on memory are less likely to"
-        },
-        {
-          "version": "0.6.13",
-          "date": "2026-12-01",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/S2Arm.ipa",
-          "size": 23448798,
-          "localizedDescription": "# S2Arm v0.6.13\n\n这一版主要改存档和稳定性：放进存档位置的备份或其他文件，不再把当前存档换成旧的；写着色器缓存失败时的闪退已改；开 2 倍内部分辨率时部分游戏内存持续上涨已压住。从旧版更新后，以前玩过的场景第一次进入可能短暂卡顿；更新前存的即时存档，读回后在游戏里保存可能仍会被拒，请正常开始游戏、用游戏里的存档进度，再重新存一次即时存档。部分改动没有在真机上验过，遇到问题请发一份诊断。\n*This release mainly covers saves and stability: backups or other files put in the save folder no longer replace your current save with an older one; a crash when the shader cache could not be written has been changed; memory growth at 2x internal resolution in some games has been held back. After updating, the first visit to places you have played before may stutter briefly; with save states made before updating, saving in the game after loading one may still be refused, so start the game normally, load your in-game save, then make a new save state. Some changes have not been checked on re"
-        },
-        {
-          "version": "0.6.12",
-          "date": "2026-11-30",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.12/S2Arm.ipa",
-          "size": 23412930,
-          "localizedDescription": "# S2Arm v0.6.12\n\n这一版主修闪退和卡顿：0.6.11 起部分游戏开局或游玩中因音频处理闪退已修（音频回到 0.6.10 的处理方式）；部分大游戏在手机上因后台预热过多变卡已修；部分游戏全部现场编译时卡在标题前黑屏已修；游戏库文件夹不在时不再清空游戏库。\n*This release mainly fixes crashes and stutter: crashes since 0.6.11 in some games at start or during play caused by audio processing are fixed (audio goes back to how it worked in 0.6.10); some large games on iPhone / iPad stuttering from too much background warm-up are fixed; some games stuck on a black screen before the title when every shader is compiled on the spot are fixed; the game library is no longer cleared when its folder is missing.*\n\n## 修复\n- **修复 0.6.11 起部分游戏开局或游玩中因音频处理闪退**：本版音频回到 0.6.10 的处理方式，0.6.11 里「卡顿后多出来的待播声音能排掉」这项改进也暂时撤回，修好后随后续版本回来。\n  *Fixed crashes since 0.6.11 in some games at start or during play caused by audio processing: audio goes"
-        }
-      ],
-      "iconURL": "https://ipa.xccmyvps.online/icons/online.xccmyvps.ipa.jhaizhou-ops.s2arm.png"
-    },
-    {
       "name": "DolphiniOS",
       "bundleIdentifier": "online.xccmyvps.ipa.oatmealdome.dolphin-ios",
       "developerName": "OatmealDome",
