@@ -536,7 +536,7 @@
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.31\n\nChange permissions in Get Info, Import as Backup works on iOS 27.2.1, and a clearer \"Backup was edited\" warning.\n\n## New\n\n- **Change permissions:** in the file browser, long-press an item → **Get Info** → tap **Permissions**. Turn **Read**, **Write** and **Execute** on or off for **Owner**, **Group** and **Everyone**, "
         }
       ],
-      "iconURL": "https://ipa.xccmyvps.online/icons/online.xccmyvps.ipa.kolbicz.wqfiles.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/WQFiles.png"
     },
     {
       "name": "Delta",
@@ -578,7 +578,7 @@
           "localizedDescription": "Delta"
         }
       ],
-      "iconURL": "https://ipa.xccmyvps.online/icons/online.xccmyvps.ipa.rileytestut.delta.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/Delta.png"
     },
     {
       "name": "DolphiniOS",
@@ -627,7 +627,7 @@
           "localizedDescription": "**[StikDebug](https://apps.apple.com/us/app/stikdebug/id6744045754) version 2.3.0 or newer is required on iOS 26 devices.** LiveContainer will also require some additional setup.\r\n\r\n* Fixed an issue where some controller options would be incorrectly disabled.\r\n* Fixed an issue where there was a typo in text pertaining to \"memory size\" overrides.\r\n* Added additional alerts to help debug a crash on some devices running iOS 18 and older.\r\n\r\n**Full Changelog**: https://github.com/OatmealDome/dolphin-ios/compare/v5.0.0b1...v5.0.0b2"
         }
       ],
-      "iconURL": "https://ipa.xccmyvps.online/icons/online.xccmyvps.ipa.oatmealdome.dolphin-ios.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/DolphiniOS.png"
     },
     {
       "name": "Roam Control",
@@ -655,18 +655,25 @@
       "bundleIdentifier": "com.broguece.ios-zh",
       "developerName": "Brogue CE 中文版",
       "subtitle": "",
-      "version": "1.15.1",
+      "version": "7.2",
       "versionDate": "2026-12-07",
-      "downloadURL": "https://ipa.xccmyvps.online/files/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
-      "size": 1494472,
-      "localizedDescription": "回合制 Roguelike 地牢探险游戏，全中文版；关键名字中英对照，边玩边学英文。仅 iPhone 横屏，未签名，需自签安装。v7.2 修物品名溢出与触屏。",
+      "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
+      "size": 1501595,
+      "localizedDescription": "回合制 Roguelike 地牢探险游戏，全中文版；关键名字中英对照，边玩边学英文。仅 iPhone 横屏，未签名，需自签安装。",
       "versions": [
         {
-          "version": "1.15.1",
+          "version": "7.2",
           "date": "2026-12-07",
-          "downloadURL": "https://ipa.xccmyvps.online/files/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
-          "size": 1494472,
-          "localizedDescription": "回合制 Roguelike 地牢探险游戏，全中文版；关键名字中英对照，边玩边学英文。仅 iPhone 横屏，未签名，需自签安装。v7.2 修物品名溢出与触屏。"
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
+          "size": 1501595,
+          "localizedDescription": "## v7.2\r\n\r\n### 修复\r\n- 修物品名缓冲区溢出：中文物品名（中英对照 + 符文后缀 + 玩家刻字）很长时，旧代码会把名字写出调用方 79/100 字节的缓冲，可能闪退。现全部写入加界，超长名字截断显示，不再写穿。\r\n- 修符文名相关两处小溢出（怪物类别名前缀、符文名缓冲加大并加界）。\r\n- 修钥匙类物品名被当作格式化串传入的小 bug（名字含 % 时会读错参数）。\r\n\r\n### v7.1 的内容\r\n- 修 iPhone 触屏无反应：触摸改由 SKViewPort 直接接管，不再依赖响应链。\r\n\r\n### 安装\r\n未签名 .ipa，下载后用 SideStore / AltStore 自签安装（免费 Apple ID，7 天有效），方法见 README-自签安装说明.txt。"
+        },
+        {
+          "version": "1.15.1-ios-zh1",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
+          "size": 1502796,
+          "localizedDescription": "Brogue CE 1.15.1 的 iPhone 中文版。\r\n- 全中文，3526 处翻译；关键名字中英对照，边玩边学英文。\r\n- 仅 iPhone、仅横屏，iOS 15.0+。\r\n- 本包是未签名的 .ipa，需要自己签名才能装（免费 Apple ID 自签即可，7 天有效），安装方法见仓库 README 和 README-自签安装说明.txt。\r\n- v6.1：中文正常显示，攻击怪物闪退已修复。"
         }
       ],
       "iconURL": "https://ipa.xccmyvps.online/icons/com.broguece.ios-zh.png"
