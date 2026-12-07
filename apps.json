@@ -1,6 +1,6 @@
 {
-  "name": "Monika 软件源",
-  "identifier": "online.xccmyvps.ipa.source",
+  "name": "Monika 软件源（GitHub）",
+  "identifier": "online.xccmyvps.ipa.source.github",
   "website": "https://ipa.xccmyvps.online",
   "subtitle": "自动同步 Release 的 LiveContainer 软件源",
   "iconURL": "https://ipa.xccmyvps.online/icon.png",
