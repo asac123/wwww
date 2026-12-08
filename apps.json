@@ -985,6 +985,41 @@
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/com.starryskyehk.ramforge.png"
+    },
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.andarium.root",
+      "developerName": "TotallyNotSantaKlaus",
+      "subtitle": "iOS 上运行完整 Root 的 Android 17（LineageOS 24）",
+      "version": "root-andarium-1.2",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/TotallyNotSantaKlaus/Andarium-Root-IPA/releases/download/root-andarium-1.2/Andarium-Root-1.2-19.ipa",
+      "size": 1601671122,
+      "localizedDescription": "在 iOS 上运行完整 Root 的 Android 17（LineageOS 24），保留 GPU 加速、音频与相机，带 StikDebug JIT、预启动设置与 Magisk 工具箱。需侧载安装。",
+      "versions": [
+        {
+          "version": "root-andarium-1.2",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/TotallyNotSantaKlaus/Andarium-Root-IPA/releases/download/root-andarium-1.2/Andarium-Root-1.2-19.ipa",
+          "size": 1601671122,
+          "localizedDescription": "Automated rooted v5.1 builds based on upstream `imxieyi/Kernarium` release `andarium-1.2`.\nIncludes the **Hardened StikDebug JIT Engine** (StikDebug `universal.js` auto-script compatibility, 36-bit `<64 GiB` address shield, soft-`mlock` fallback, automatic `andarium.jit` arming, live JIT Doctor & 1-tap `stikdebug://enable-jit` deep-link), **Native iOS Pre-Boot Studio v2**, Control Panel v5, RE Workbench (`frida-inject`), Device Identity / 120 FPS Spoofer, Per-App Firewall & Transparent MITM Proxy, 6 role presets, and 13 bundled APKs.\nBoth flavors passed full independent multi-layer verification (`verify_rooted_ipa.py`).\n\n- **Ultimate / Mix** (`Andarium-Root-1.2-19.ipa`): `1601671122` bytes — SHA-256 `802633527e26b381bdf37fc9f812d2719f04f1803ba25c26d91e0bf188ca804c`\n- **Lite** (`Andarium-Ro"
+        },
+        {
+          "version": "root-andarium-1.1",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/TotallyNotSantaKlaus/Andarium-Root-IPA/releases/download/root-andarium-1.1/Andarium-Root-1.1-16.ipa",
+          "size": 1581047902,
+          "localizedDescription": "Automated rooted v5.1 builds based on upstream `imxieyi/Kernarium` release `andarium-1.1`.\nIncludes the **Hardened StikDebug JIT Engine** (StikDebug `universal.js` auto-script compatibility, 36-bit `<64 GiB` address shield, soft-`mlock` fallback, automatic `andarium.jit` arming, live JIT Doctor & 1-tap `stikdebug://enable-jit` deep-link), **Native iOS Pre-Boot Studio v2**, Control Panel v5, RE Workbench (`frida-inject`), Device Identity / 120 FPS Spoofer, Per-App Firewall & Transparent MITM Proxy, 6 role presets, and 13 bundled APKs.\nBoth flavors passed full independent multi-layer verification (`verify_rooted_ipa.py`).\n\n- **Ultimate / Mix** (`Andarium-Root-1.1-16.ipa`): `1581047902` bytes — SHA-256 `aa3cd23ffa6b7d15bff101ba7ac48b553ffca49da853a127a3bb7e50e1f26675`\n- **Lite** (`Andarium-Ro"
+        },
+        {
+          "version": "root-1.0b15-release",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/TotallyNotSantaKlaus/Andarium-Root-IPA/releases/download/root-1.0b15-release/Andarium-Root-1.0-15.ipa",
+          "size": 1393552247,
+          "localizedDescription": "Automated rooted v5.1 builds based on upstream `imxieyi/Kernarium` release `1.0b15-release`.\nIncludes the **Hardened StikDebug JIT Engine** (StikDebug `universal.js` auto-script compatibility, 36-bit `<64 GiB` address shield, soft-`mlock` fallback, automatic `andarium.jit` arming, live JIT Doctor & 1-tap `stikdebug://enable-jit` deep-link), **Native iOS Pre-Boot Studio v2**, Control Panel v5, RE Workbench (`frida-inject`), Device Identity / 120 FPS Spoofer, Per-App Firewall & Transparent MITM Proxy, 6 role presets, and 13 bundled APKs.\nBoth flavors passed full independent multi-layer verification (`verify_rooted_ipa.py`).\n\n- **Ultimate / Mix** (`Andarium-Root-1.0-15.ipa`): `1393552247` bytes — SHA-256 `3fc1796e4cb4be7a5dd465f152446b775e2e55f002d2d00670adcad3a19eb933`\n- **Lite** (`Andarium-"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/Andarium.png"
     }
   ]
 }
