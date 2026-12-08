@@ -957,6 +957,34 @@
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/iDesk.png"
+    },
+    {
+      "name": "RAMForge",
+      "bundleIdentifier": "com.starryskyehk.ramforge",
+      "developerName": "StarrySkyehk",
+      "subtitle": "iOS 内存压力测试与 OOM 探测工具",
+      "version": "1.1.0",
+      "versionDate": "2026-12-07",
+      "downloadURL": "https://github.com/StarrySkyehk/RAMForge/releases/download/v1.1.0/RAMForge-iOS27-unsigned.ipa",
+      "size": 1500867,
+      "localizedDescription": "iOS 27 / iPadOS 原生内存压力测试与系统遥测应用：Mach phys_footprint、Jetsam OOM 探测、泄漏回归、Metal GPU 负载、120Hz FPS 监测，支持 PDF/CSV/JSON 报告。",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/StarrySkyehk/RAMForge/releases/download/v1.1.0/RAMForge-iOS27-unsigned.ipa",
+          "size": 1500867,
+          "localizedDescription": "## RAMForge v1.1.0 — iOS 27 IPA & Android 签名 APK\n\n本版本新增 **原生 Android 版本**，并同时提供 iOS 27 IPA。\nThis release adds a **native Android port** alongside the iOS 27 IPA.\n\n### 🤖 Android 签名 APK（新增 / New）\n- **文件 / File**：`RAMForge-Android.apk`（11,326,714 bytes），支持 Android 8.0+（API 26–35）\n- **签名 / Signing**：APK Signature Scheme **v2 + v3**（`apksigner verify --verbose` 通过）\n- **16 KB 页对齐 / 16 KB page alignment**：`zipalign -P 16` + `-Wl,-z,max-page-size=16384`\n- **原生库 / Native ABIs**：`libramforge_native.so` 支持 `arm64-v8a`、`armeabi-v7a`、`x86_64`\n- **SHA-256**（`SHA256SUMS-android.txt`）：\n  ```\n  d9b0d96de91a27f38842725b16594768a3d6bfe9f77a6c0941de694cef95ac82  RAMForge-Android.apk\n  ```\n- **安装 / Install**：在手机上下载 APK 后直接点击安装（需允许“安装未知来源应用”），或通过 USB 调试：\n  ```bash\n  adb install -r RAMForge-Android.apk\n  ```\n- *"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/StarrySkyehk/RAMForge/releases/download/v1.0.0/RAMForge-iOS27-unsigned.ipa",
+          "size": 1500876,
+          "localizedDescription": "# RAMForge v1.0.0 — iOS 27 Memory & System Pressure Laboratory\n\n## 下载与安装 / Download & Install\n\n- **IPA 安装包**: [`RAMForge-iOS27-unsigned.ipa`](https://github.com/StarrySkyehk/RAMForge_Ios/releases/download/v1.0.0/RAMForge-iOS27-unsigned.ipa) (`1.50 MB`, arm64, built with Xcode 27.2 / iOS 27.2 SDK)\n- **SHA-256**: `5839690f7a5d376be843c0b9437e18188b3f002332148c4296d099c916861b7a`\n- **安装方式 (Sideloading)**:\n  - **免费个人 Apple ID**: 使用 **AltStore**、**SideStore** 或 **Sideloadly** 导入 `RAMForge-iOS27-unsigned.ipa` 重签名安装到 iOS 17–27+ 设备。\n  - **TrollStore**: 支持直接安装。\n  - **付费开发者证书**: 可自签名并参考仓库中的 [`RAMForge.entitlements.example`](https://github.com/StarrySkyehk/RAMForge_Ios/blob/main/RAMForge.entitlements.example) 启用 `increased-memory-limit` 探测极限上限。\n\n---\n\n## 核心特性 / Highlights\n\n1. **核心压测模式 (Core Stress)**\n"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/com.starryskyehk.ramforge.png"
     }
   ]
 }
