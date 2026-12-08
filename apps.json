@@ -1,780 +1,780 @@
 {
- "name": "Monika 软件源（GitHub）",
- "identifier": "online.xccmyvps.ipa.source.github",
- "website": "https://ipa.xccmyvps.online",
- "subtitle": "自动同步 Release 的 LiveContainer 软件源",
- "iconURL": "https://ipa.xccmyvps.online/icon.png",
- "headerURL": "https://ipa.xccmyvps.online/icon.png",
- "apps": [
-  {
-   "name": "WQGuard",
-   "bundleIdentifier": "com.wqguard.app",
-   "developerName": "Kianuni",
-   "subtitle": "iOS 沙盒越权检测、侧载 IPA 审查与固件 CVE 防护",
-   "version": "1.3.6",
-   "versionDate": "2026-11-20",
-   "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
-   "size": 2788591,
-   "localizedDescription": "面向 iOS 的只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具。",
-   "versions": [
+  "name": "Monika 软件源（GitHub）",
+  "identifier": "online.xccmyvps.ipa.source.github",
+  "website": "https://ipa.xccmyvps.online",
+  "subtitle": "自动同步 Release 的 LiveContainer 软件源",
+  "iconURL": "https://ipa.xccmyvps.online/icon.png",
+  "headerURL": "https://ipa.xccmyvps.online/icon.png",
+  "apps": [
     {
-     "version": "1.3.6",
-     "date": "2026-11-20",
-     "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
-     "size": 2788591,
-     "localizedDescription": "## WQGuard v1.3.6 (Build 27)\n\n### Highlights / 更新摘要\n\n#### 1. Engine 2 Real-World IPA ZIP Compatibility Fix (Issue #2)\nResolved two real-world IPA scanning failures reported in [Issue #2](https://github.com/Kianuni/WQGuard/issues/2) while keeping strict archive integrity and anti-tampering checks enforced:\n- **Streaming `GPFlag` bit-3 (`0x0008`) without trailing Data Descriptor**: App Store / IPA repackagers frequently keep bit 3 set in Local File Headers even after populating Central Directory sizes and CRCs without emitting a trailing Data Descriptor (`descLen == 0`). `NativeZIPArchiveReader` now supports `descLen == 0` alongside 12/16/20/24-byte descriptors while continuing to reject contradictory non-zero Local Header bit-3 fields (`corruptHeader`).\n- **Deflated empty directories & NUL "
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "subtitle": "iOS 沙盒越权检测、侧载 IPA 审查与固件 CVE 防护",
+      "version": "1.3.6",
+      "versionDate": "2026-11-20",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+      "size": 2788591,
+      "localizedDescription": "面向 iOS 的只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具。",
+      "versions": [
+        {
+          "version": "1.3.6",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+          "size": 2788591,
+          "localizedDescription": "## WQGuard v1.3.6 (Build 27)\n\n### Highlights / 更新摘要\n\n#### 1. Engine 2 Real-World IPA ZIP Compatibility Fix (Issue #2)\nResolved two real-world IPA scanning failures reported in [Issue #2](https://github.com/Kianuni/WQGuard/issues/2) while keeping strict archive integrity and anti-tampering checks enforced:\n- **Streaming `GPFlag` bit-3 (`0x0008`) without trailing Data Descriptor**: App Store / IPA repackagers frequently keep bit 3 set in Local File Headers even after populating Central Directory sizes and CRCs without emitting a trailing Data Descriptor (`descLen == 0`). `NativeZIPArchiveReader` now supports `descLen == 0` alongside 12/16/20/24-byte descriptors while continuing to reject contradictory non-zero Local Header bit-3 fields (`corruptHeader`).\n- **Deflated empty directories & NUL "
+        },
+        {
+          "version": "1.3.5",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.5/WQGuard_v1.3.5.ipa",
+          "size": 2773064,
+          "localizedDescription": "## WQGuard v1.3.5 (Build 26)\n\n全面推进 **CMS 签名链 / 双槽权限 / Mach-O / ZIP64 / 代理防 Brotli 护盾全链路安全加固**，并针对 **iOS 26 / iOS 27 真机系统注册表特性与内部服务容器组** 完成零误报精细校准；全量 **50 个 XCTest 测试套件（1,019 项测试）**在 Swift 严格并发模式下 100% 通过，且完成 `WQGuard_v1.3.5.ipa` 真机实测验证。\n\n---\n\n### 中文更新说明\n\n* **全栈密码学签名与双槽权限防伪加固（`CSBlobParser` / `ChannelClassifier` / `IPAPackageScanner`）**：\n  * 升级 CMS PKCS#7 证书链时间窗口、叶子扩展（EKU / BasicConstraints）与签名属性绑定校验，强化 `CodeResources` 哈希密封与 Mach-O 全切片一致性核验，封堵双槽 XML/DER 权限遮蔽、离线伪造 TestFlight 与嵌套 `.appex` / `.xpc` / 版本化 `.framework` 越权跳板。\n* **Mach-O / ZIP64 / 容器取证深度防绕过与 DoS 防护（`MachOParser` / `MachOScanner` / `ContainerScanner` / `LockdownInstProxyClient`）**：\n  * 完善跨页边界符号扫描、`LC_DYLD_CHAINED_FIXUPS` / `LC_DYLD_INFO_ONLY` 动态导入还原、多段 `LC_ENCRYPTION_INFO_64` 与自定义 RX 段 `svc #0x80` 精确识别；加固 ZIP64 伪造长度流式解压上限、容器非递归 `O_"
+        },
+        {
+          "version": "1.3.4",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.4/WQGuard_v1.3.4.ipa",
+          "size": 2376779,
+          "localizedDescription": "## WQGuard v1.3.4 (Build 25)\n\n全面消除 iOS 26 / iOS 27 真机预装系统应用、团队自域钥匙串通配符、TestFlight 测试版应用及 `/private/var` 临时路径解包误报，打通企业签 / 侧载重签后的 `WQGuard` 宿主自白名单闭环，并保留全套密码学签名链验真、Mach-O / ZIP64 全链路防绕过解析、2026 最新漏洞特征库、ARM64 `svc #0x80` 直接系统调用扫描与 13 项固件 CVE 暴露雷达。\n\n---\n\n### 中文更新说明\n\n- **iOS 26 / 27 官方预装与第一方应用零误报加固（`InstalledAppRegistryScanner`）**：\n  - 完整覆盖驻留于 `/private/var/containers/Bundle/Application/<UUID>/` 且在 CoreTrust 静态缓存中省略 `SignerIdentity` 的 120+ 款 Apple 原厂预装可卸载应用与系统 UI 服务（如设置、Siri、信息、健康、App Store、快捷指令、文件、时钟、日历、备忘录、提醒事项、翻译、遥控器、聚焦、库乐队、Swift Playgrounds 等）及官方非 `com.apple.*` 应用（如 App Store 签名的 `Shazam`）。\n  - 完善 Apple 官方内部共享容器命名空间识别（如 `group.tvappservices.*`、`group.is.workflow.*`、`<TeamID>.groups.com.apple.*` 等）与原厂系统级 `no-sandbox` 预装应用边界校验；同时保持对 TrollStore 伪装系统注册、`/var/jb/` 无根越狱路径、`Ad Hoc` / 第三方 `Team ID` /"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.wqguard.app.png"
     },
     {
-     "version": "1.3.5",
-     "date": "2026-11-20",
-     "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.5/WQGuard_v1.3.5.ipa",
-     "size": 2773064,
-     "localizedDescription": "## WQGuard v1.3.5 (Build 26)\n\n全面推进 **CMS 签名链 / 双槽权限 / Mach-O / ZIP64 / 代理防 Brotli 护盾全链路安全加固**，并针对 **iOS 26 / iOS 27 真机系统注册表特性与内部服务容器组** 完成零误报精细校准；全量 **50 个 XCTest 测试套件（1,019 项测试）**在 Swift 严格并发模式下 100% 通过，且完成 `WQGuard_v1.3.5.ipa` 真机实测验证。\n\n---\n\n### 中文更新说明\n\n* **全栈密码学签名与双槽权限防伪加固（`CSBlobParser` / `ChannelClassifier` / `IPAPackageScanner`）**：\n  * 升级 CMS PKCS#7 证书链时间窗口、叶子扩展（EKU / BasicConstraints）与签名属性绑定校验，强化 `CodeResources` 哈希密封与 Mach-O 全切片一致性核验，封堵双槽 XML/DER 权限遮蔽、离线伪造 TestFlight 与嵌套 `.appex` / `.xpc` / 版本化 `.framework` 越权跳板。\n* **Mach-O / ZIP64 / 容器取证深度防绕过与 DoS 防护（`MachOParser` / `MachOScanner` / `ContainerScanner` / `LockdownInstProxyClient`）**：\n  * 完善跨页边界符号扫描、`LC_DYLD_CHAINED_FIXUPS` / `LC_DYLD_INFO_ONLY` 动态导入还原、多段 `LC_ENCRYPTION_INFO_64` 与自定义 RX 段 `svc #0x80` 精确识别；加固 ZIP64 伪造长度流式解压上限、容器非递归 `O_"
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "Erosion 中文双语版",
+      "version": "1.0.8",
+      "versionDate": "2026-11-28",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+      "size": 7081576,
+      "localizedDescription": "Erosion 中文双语版。",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+          "size": 7081576,
+          "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with"
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-11-25",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
+          "size": 6948364,
+          "localizedDescription": "## Erosion-CN v1.0.7 (Build 32)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Expanded Built-In Splash Ad Blocker Paths (`AdCacheBlockerView`) / 扩充主流应用内置开屏广告路径识别** *(Thanks to [@oooasis](https://github.com/oooasis) and [@itmubai](https://github.com/itmubai) for testing and sharing in [#58](https://github.com/Kianuni/Erosion-CN/issues/58) / 感谢 [@oooasis](https://github.com/oooasis) 与 [@itmubai](https://github.com/itmubai) 在 [#58](https://github.com/Kianuni/Erosion-CN/issues/58) 实测分享)*\n   - Added curated"
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.6/Erosion_v1.0.6_Bilingual.ipa",
+          "size": 6948787,
+          "localizedDescription": "## Erosion-CN v1.0.6 (Build 31)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **General Splash Ad Blocker Whitelist & Manual Manager (`AdWhitelistStore` / `AdWhitelistManagerSheet`) / 去广告应用与路径通用白名单及手动管理面板** *(Thanks to [@appleoner](https://github.com/appleoner) for suggesting [#56](https://github.com/Kianuni/Erosion-CN/issues/56) / 感谢 [@appleoner](https://github.com/appleoner) 在 [#56](https://github.com/Kianuni/Erosion-CN/issues/56) 提出建议)*\n   - **Dedicated Whitelist Manager (`白名单`)**：Added top-bar & Over"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.5/Erosion_v1.0.5_Bilingual.ipa",
+          "size": 6875541,
+          "localizedDescription": "## Erosion-CN v1.0.5 (Build 30)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Unresponsive \"Clean Selected\" in Container Cache Cleaner (`CacheCleanerView`) / 修复容器缓存「一键清理已选」不生效** *(Thanks to [@KindLin99](https://github.com/KindLin99) for reporting [#53](https://github.com/Kianuni/Erosion-CN/issues/53) / 感谢 [@KindLin99](https://github.com/KindLin99) 反馈 [#53](https://github.com/Kianuni/Erosion-CN/issues/53))*\n   - **Separated Button Styles in Overview Card**：Assigned `.borderless` to **Rescan** (`重新"
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.4/Erosion_v1.0.4_Bilingual.ipa",
+          "size": 6857330,
+          "localizedDescription": "## Erosion-CN v1.0.4 (Build 29)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Non-Blocking Cold Start in Custom Lock Screen Wallpapers + `Camlo · 开幕` Guide (`PosterBoardView`) / 「自定义锁屏壁纸」零阻塞秒开与 Camlo 动态壁纸引导** *(Special thanks to [@iiichika](https://github.com/iiichika) for the thorough root-cause report in [#51](https://github.com/Kianuni/Erosion-CN/issues/51) / 特别感谢 [@iiichika](https://github.com/iiichika) 在 [#51](https://github.com/Kianuni/Erosion-CN/issues/51) 的详细根因排查)*\n   - **Instant UI & Import Re"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.jbdotparty.Erosion.png"
     },
     {
-     "version": "1.3.4",
-     "date": "2026-11-19",
-     "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.4/WQGuard_v1.3.4.ipa",
-     "size": 2376779,
-     "localizedDescription": "## WQGuard v1.3.4 (Build 25)\n\n全面消除 iOS 26 / iOS 27 真机预装系统应用、团队自域钥匙串通配符、TestFlight 测试版应用及 `/private/var` 临时路径解包误报，打通企业签 / 侧载重签后的 `WQGuard` 宿主自白名单闭环，并保留全套密码学签名链验真、Mach-O / ZIP64 全链路防绕过解析、2026 最新漏洞特征库、ARM64 `svc #0x80` 直接系统调用扫描与 13 项固件 CVE 暴露雷达。\n\n---\n\n### 中文更新说明\n\n- **iOS 26 / 27 官方预装与第一方应用零误报加固（`InstalledAppRegistryScanner`）**：\n  - 完整覆盖驻留于 `/private/var/containers/Bundle/Application/<UUID>/` 且在 CoreTrust 静态缓存中省略 `SignerIdentity` 的 120+ 款 Apple 原厂预装可卸载应用与系统 UI 服务（如设置、Siri、信息、健康、App Store、快捷指令、文件、时钟、日历、备忘录、提醒事项、翻译、遥控器、聚焦、库乐队、Swift Playgrounds 等）及官方非 `com.apple.*` 应用（如 App Store 签名的 `Shazam`）。\n  - 完善 Apple 官方内部共享容器命名空间识别（如 `group.tvappservices.*`、`group.is.workflow.*`、`<TeamID>.groups.com.apple.*` 等）与原厂系统级 `no-sandbox` 预装应用边界校验；同时保持对 TrollStore 伪装系统注册、`/var/jb/` 无根越狱路径、`Ad Hoc` / 第三方 `Team ID` /"
+      "name": "Apps Manager",
+      "bundleIdentifier": "com.jbjf.appsmanager",
+      "developerName": "jbjflab",
+      "subtitle": "iOS 应用数据备份与管理工具",
+      "version": "1.8.4-ios27",
+      "versionDate": "2026-11-23",
+      "downloadURL": "https://git.jbjflab.top/admin/AppsManager27/releases/download/v1.8.4-ios27/AppsManager_iOS27.ipa",
+      "size": 3428367,
+      "localizedDescription": "Apps Manager（iOS 应用数据备份与管理）。",
+      "versions": [
+        {
+          "version": "1.8.4-ios27",
+          "date": "2026-11-23",
+          "downloadURL": "https://git.jbjflab.top/admin/AppsManager27/releases/download/v1.8.4-ios27/AppsManager_iOS27.ipa",
+          "size": 3428367,
+          "localizedDescription": "Unofficial iOS 27 fork of Apps Manager. 应用名保持 AppsManager，仓库名为 AppsManager27。\n\nAppsManager 1.8.4 iOS 27 modified build.\n\n- App list is built by traversing app containers through worse_query; LaunchServices is optional.\n- App names come from LaunchServices, app bundle Info.plist, or bundle ID fallback.\n- Backup / restore / wipe with automatic size recalculation.\n- Built-in file browser and native media player.\n- Hook is packaged as Frameworks/AppsManagerHook.framework for re-signing.\n- Re-signing requires a provisioning profile with an App Group.\n\nTested on iPhone 18 Pro Max, iOS 27.0.1 (24A446).\nActivation remains trial; Keychain cannot be wiped.\n\nSource code / 源码: `source/`\n\nSHA256: f33f847a203fde8cb30e659406e2d72e65eb12aaab0de2fb6665350d68e60275\n"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.jbjf.appsmanager.png"
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "subtitle": "GestaltX iOS 工具",
+      "version": "1.1.1",
+      "versionDate": "2026-11-13",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "size": 6774794,
+      "localizedDescription": "GestaltX。",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "size": 6774794,
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Trav"
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-11-12",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.7/GestaltX_1.0.7.ipa",
+          "size": 3563948,
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.0.7/CHANGELOG_ZH-CN.md)\r\n\r\nBuild `11130112`.\r\n\r\n### Fixed\r\n\r\n- Fix container discovery on iOS 27.3 so wallpaper and App Launch Images can locate their containers again.\r\n\r\n"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-11-11",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.5/GestaltX_1.0.5.ipa",
+          "size": 2942882,
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/144c0c44a762db616089faddfbc0581929ae1a0a/CHANGELOG_ZH-CN.md#105---2026-11-11)\n\nBuild `11111140`.\n\n### Added\n\n- Spanish localization, bringing the app to nine supported locales ([#97](https://github.com/huamidev/GestaltX/pull/97)).\n- iPhone Air model presets ([#92](https://github.com/huamidev/GestaltX/pull/92)) and a Japanese README ([#83](https://github.com/huamidev/GestaltX/pull/83)).\n\n### Changed\n\n- About now lists the supported OS as iOS / iPadOS 27.x. Installation remains\n  available on 26.x, where on-device MobileGestalt access is marked unsupported.\n- Updated Korean translations ([#84](https://github.com/huamidev/GestaltX/pull/84)) and corrected mixed-language text in\n  Traditional Chinese and other locales ([#61](https://git"
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-11-10",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.4/GestaltX_1.0.4.ipa",
+          "size": 2865180,
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.0.4/CHANGELOG_ZH-CN.md)\n\nBuild `11101436`.\n\n### Added\n\n- WAPI preset under **Device → Presets**: disable the WAPI regulatory flag or\n  restore the recorded original value. The cached Boolean is resolved from the\n  device's own MobileGestalt image instead of a hard-coded slot (#30).\n- Per-device originals for the WAPI flag. The value survives edits, app\n  restarts, journal migration, and is restored together with the other cached\n  options (#30).\n- New display presets: high-luminance Always-On Display, AOD flipbook and its\n  entry count, HDR photo display, wallpaper parallax control, and experimental\n  PWM and DisplayPort capability flags.\n- New device presets: Collision SOS, Audio Mix, and Spatial FaceTime audio.\n- New intellige"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.huami.gestultx.png"
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "subtitle": "iOS 设备端 JIT 调试启用工具",
+      "version": "3.2.2",
+      "versionDate": "2026-11-08",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+      "size": 16924687,
+      "localizedDescription": "StikDebug（iOS 设备端 JIT 启用与调试工具）。",
+      "versions": [
+        {
+          "version": "3.2.2",
+          "date": "2026-11-08",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "size": 16924687,
+          "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-11-07",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
+          "size": 16924629,
+          "localizedDescription": "- More error cleanup\r\n- Chinese (Simplified) localization\r\n- Kill processes via name via url scheme\r\n- FYI- StikDebug now requires Xcode 27+\n\n## What's Changed\n* Added Chinese localization by @jlj1102 in https://github.com/StikDebug/StikDebug/pull/494\n\n## New Contributors\n* @jlj1102 made their first contribution in https://github.com/StikDebug/StikDebug/pull/494\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.0...3.2.1"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.0/StikDebug-3.2.0.ipa",
+          "size": 16818331,
+          "localizedDescription": "## What's Changed\r\n* Adds on-device pairing file creation and management for the local device, as well as external devices (Apple TV included)\r\n* Error cleanup\r\n* Fixes some connection issues\r\n* Prevent stale legacy pairing files overriding fresh imports by @mvanhorn in https://github.com/StikDebug/StikDebug/pull/479\r\n* Revert \"Prevent stale legacy pairing files overriding fresh imports\" by @CelloSerenity in https://github.com/StikDebug/StikDebug/pull/486\r\n* fix: release the route when playback finishes so a new spot can be set by @OpenUmar in https://github.com/StikDebug/StikDebug/pull/490\r\n* more prob\r\n\r\n## New Contributors\r\n* @mvanhorn made their first contribution in https://github.com/StikDebug/StikDebug/pull/479\r\n* @OpenUmar made their first contribution in https://github.com/StikDeb"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.stik.stikdebug.png"
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "claration",
+      "subtitle": "设备端 IPA 签名与安装工具，支持软件源",
+      "version": "2.9.0",
+      "versionDate": "2026-07-05",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+      "size": 14241853,
+      "localizedDescription": "免费开源的设备端 IPA 签名与安装工具，支持 AltStore 软件源。",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-07-05",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "size": 14241853,
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added tweak options in default signing options.\r\n* Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\r\n* Fixed issue in the file enumeration logic, by using the path property instead of method.\r\n* Fixed credit links.\r\n* Fixed duplicate repository in recommended repositories.\r\n\r\n## New Contributors\r\n* @xiangfeidexiaohuo made their first contribution in https://github.com/claration/Feather/pull/634\r\n* @osageling made their first contribution in https://github.com/clar"
+        },
+        {
+          "version": "2.8.2",
+          "date": "2026-04-22",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
+          "size": 14242031,
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for Catalyst targets.\r\n* Added ability to rename existing certificates.\r\n* Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\r\n\r\n## New Contributors\r\n* @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624\r\n\r\n**Full Changelog**: https://github.com/CLARATION/Feather/compare/v2.7.0...v2.8.2"
+        },
+        {
+          "version": "2.7.0",
+          "date": "2026-04-05",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.7.0/Feather.ipa",
+          "size": 14154834,
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for using remote pairing on 17.4+, for 17.3 and below, use a standard pairing file.\r\n* Added more recommended sources by @CelloSerenity in https://github.com/CLARATION/Feather/pull/585\r\n* Added option to inject into all available extensions within an app by @waruhachi in https://github.com/CLARATION/Feather/pull/592\r\n\r\n## New Contributors\r\n* @waruhachi made their first contribution in https://github.com/CLARATION/Feather/pull/592\r\n\r\n**Full Changelog**: https://github.com/CLARATION/Feather/compare/v2.6.0...v2.7.0"
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-02-04",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.6.0/Feather.ipa",
+          "size": 14118478,
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Migrated codebase to use the *OS 26 SDK with help from @Nyasami.\r\n* Added Liquid Glass icon.\r\n* Added iOS 26 BackgroundTasks API for background downloads.\r\n* Added appearance options for changing library icon appearance (Light/Dark) on iOS 18.0+ with help from @hugeBlack.\r\n  * Tinting options are available on iOS 18.2+.\r\n* Added appearance options for custom tint color.\r\n* Added success alert when updating SSL certificates by @planeklm.\r\n* Fixed issue where bundle was using outdated SSL certificates, causing common issues "
+        },
+        {
+          "version": "2.5.0",
+          "date": "2025-12-23",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.5.0/Feather.ipa",
+          "size": 12720470,
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added the ability to choose when to stay active in the background by @Nyasami in https://github.com/khcrysalis/Feather/pull/502\r\n  - It will keep itself active when content is being downloaded or being installed.\r\n* Added ability for signing services to bundle default certificates inside of Feather, by following a set scheme: \r\n  - References in code to how it imports signing-assets can be found [here](https://github.com/khcrysalis/Feather/blob/main/Feather/FeatherApp.swift#L196-L245).\r\n  ```\r\n  Feather.app\r\n   |__ signing"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/thewonderofyou.Feather.png"
+    },
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "developerName": "hrydgard",
+      "subtitle": "官方开源 PSP 模拟器",
+      "version": "1.20.4",
+      "versionDate": "2026-05-16",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
+      "size": 31124277,
+      "localizedDescription": "官方开源 PSP 模拟器。",
+      "versions": [
+        {
+          "version": "1.20.4",
+          "date": "2026-05-16",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
+          "size": 31124277,
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
+        },
+        {
+          "version": "1.20.3",
+          "date": "2026-03-15",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.3/PPSSPP-iOS-v1.20.3.ipa",
+          "size": 30981742,
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
+        },
+        {
+          "version": "1.20.2",
+          "date": "2026-03-10",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.2/PPSSPP-iOS-v1.20.2.ipa",
+          "size": 30962097,
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
+        },
+        {
+          "version": "1.20.1",
+          "date": "2026-03-03",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.1/PPSSPP-iOS-v1.20.1.ipa",
+          "size": 30928281,
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
+        },
+        {
+          "version": "1.20",
+          "date": "2026-03-03",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20/PPSSPP-iOS-v1.20.ipa",
+          "size": 30929357,
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/org.ppsspp.ppsspp.png"
+    },
+    {
+      "name": "Streamyfin",
+      "bundleIdentifier": "com.fredrikburmester.streamyfin",
+      "developerName": "streamyfin",
+      "subtitle": "开源 Jellyfin 客户端，串流自己的影音库",
+      "version": "0.55.2",
+      "versionDate": "2026-10-16",
+      "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios.ipa",
+      "size": 73761532,
+      "localizedDescription": "开源 Jellyfin 客户端，用来串流自己的影音库。",
+      "versions": [
+        {
+          "version": "0.55.2",
+          "date": "2026-10-16",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios.ipa",
+          "size": 73761532,
+          "localizedDescription": "## What's Changed\r\n\r\n0.55.2 is another bug fix release. One thing does change: a TV is now signed in from your phone with Quick Connect, so Quick Connect has to be on in your server's dashboard (it is by default) and both devices need this version. The rest again comes out of the crash and error reports, plus a round of fixes to accounts and the Seerr sign-in\r\n\r\nThanks to everyone who reported a problem, and to @Gauvino for the Quick Connect and Seerr fixes!\r\n\r\n### ✨ Highlights\r\n- **Signing a TV in from your phone uses Quick Connect**, with a code or a QR code, and no longer sends your password over the local network (#2240) by @Gauvino\r\n- **Freezes of a few seconds when playback starts or resumes** on iOS and tvOS are fixed (#2205) by @fredrikburmester\r\n- **Access tokens are kept out of t"
+        },
+        {
+          "version": "0.55.0",
+          "date": "2026-10-04",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.0/streamyfin-ios.ipa",
+          "size": 73400511,
+          "localizedDescription": "## What's Changed\r\n\r\nThis is the biggest Streamyfin release so far. The headline is a fully native video player on every platform: SwiftUI on iPhone, iPad and Apple TV, Jetpack Compose on Android and Android TV. It brings new gestures, a sleep timer, dialogue boost and in-player subtitle search, and it is the default on iPhone, iPad and Apple TV (tvOS 26+). On Android and Android TV it is opt-in for now\r\n\r\nAround the player, subtitles got a full overhaul, media segments can be skipped everywhere, transcoded downloads finally play offline with multiple subtitles, and the home screen has a new hero carousel and redesigned cards. Android TV gains an ExoPlayer engine with real HDR output, Dolby Vision and Atmos passthrough, plus a proper TV menu\r\n\r\nAs usual, thanks to everyone filing issues, t"
+        },
+        {
+          "version": "0.54.1",
+          "date": "2026-06-02",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.54.1/streamyfin-ios.ipa",
+          "size": 53931137,
+          "localizedDescription": "## What's Changed\r\n\r\nThis is a fairly substantial release, bringing major improvements to playback, TV support, mobile stability, and build infrastructure. Playback received the most attention, with MPV support on Android and iOS, hardware decoding, improved PiP and subtitle handling, chapter markers, and more reliable watch progress reporting\r\n\r\nTV support has also moved forward significantly. Streamyfin is now live on the App Store for tvOS and available for anyone to download, alongside a refreshed TV interface, better focus and navigation handling, Android TV recommendations, tvOS TopShelf support, native Apple controls, and enabled iOS / Apple TV builds\r\n\r\nAs usual, thanks to everyone filing issues, testing builds, translating strings, and helping move the project forward!\r\n\r\n\r\n### ✨ "
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.fredrikburmester.streamyfin.png"
+    },
+    {
+      "name": "UTM SE",
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "developerName": "utmapp",
+      "subtitle": "开源虚拟机，无需 JIT 即可在 iPhone 上运行",
+      "version": "5.0.9-2",
+      "versionDate": "2026-11-18",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+      "size": 237418770,
+      "localizedDescription": "开源虚拟机，无需 JIT 即可在 iPhone 上运行虚拟系统。",
+      "versions": [
+        {
+          "version": "5.0.9-2",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+          "size": 237418770,
+          "localizedDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n* (macOS) **Apple Virtualization on macOS 27**: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to e"
+        },
+        {
+          "version": "5.0.9",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9/UTM-SE.ipa",
+          "size": 237418773,
+          "localizedDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n* (macOS) **Apple Virtualization on macOS 27**: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to e"
+        },
+        {
+          "version": "5.0.8",
+          "date": "2026-10-17",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM-SE.ipa",
+          "size": 237108214,
+          "localizedDescription": "## Highlights\r\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\r\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\r\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\r\n* (macOS) **Apple Virtualization on macOS 27**: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk "
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.utmapp.UTM-SE.png"
+    },
+    {
+      "name": "Manic EMU",
+      "bundleIdentifier": "com.aoshuang.manicemu",
+      "developerName": "Manic-EMU",
+      "subtitle": "开源多机种模拟器（Sideload JIT 版，可配合 StikDebug）",
+      "version": "2.0.2",
+      "versionDate": "2026-11-02",
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
+      "size": 293317769,
+      "localizedDescription": "开源多机种模拟器的 Sideload JIT 版，可配合 StikDebug 使用。",
+      "versions": [
+        {
+          "version": "2.0.2",
+          "date": "2026-11-02",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
+          "size": 293317769,
+          "localizedDescription": "- Improved 3DS performance\r\n- Nimbus in Artic Base now supports the latest Pretendo\r\n- Improved Home Menu performance on the Azahar core\r\n- Fixed Wii pointer behavior for affected users\r\n- Added MeloCafe Link support\r\n- iPad now supports windowed apps\r\n- Redesigned the SNES skin\r\n- Added skin fallback: iPad can use iPhone skins\r\n- Support for iPhone Duo\r\n- Fixed AirPlay not working on iOS 27 or later\r\n- Added BitBop, a new sister app to Manic EMU for retro game music\r\n- Other bug fixes and improvements"
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-09-18",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.1/ManicEMU.v2.0.1.SideloadJIT.ipa",
+          "size": 288525117,
+          "localizedDescription": "- Added WonderSwan support\r\n- Added NAOMI, Atomiswave, and System SP arcade support\r\n- Added Flash support\r\n  · Skin button binding\r\n  · Hardware keyboard input\r\n  · Software keyboard input\r\n  · Touch input\r\n- Built-in, self-contained JIT — no external debugger required\r\n- Added Slow Motion\r\n- Improved GameCube and Wii performance\r\n- GameCube now supports multi-disc games\r\n- Improved Wii motion controls\r\n- Simulate the Wii IR pointer by touch\r\n- Add games from other emulators via a link\r\n- Fixed some arcade systems that wouldn’t run\r\n- Fixed Dreamcast games running too fast\r\n- Fixed PSP crashes\r\n- Added NDS lid open/close\r\n- Improved rotation: with orientation lock on in Control Center, the app no longer snaps back to portrait\r\n- In-game shortcut tips can now be turned off\r\n- Landscape lib"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-09-03",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.0/ManicEMU.v2.0.0.SideloadJIT.ipa",
+          "size": 273393210,
+          "localizedDescription": "> [!NOTE]\r\n> Starting from version 2.0.0, we no longer provide builds of TrollStore JIT. You can package it yourself by following the [guide](https://github.com/Rednick16/TrollStoreJITEnabler).\r\n\r\nThis is a major release focused on a redesigned interface, expanded platform support, and advanced features. Landscape browsing, library management, and external controller navigation have been rebuilt. It also adds several new systems and brings Netplay to eligible Libretro cores.\r\n\r\n\r\n### Before You Update\r\n\r\n- Dreamcast (Flycast): Existing save states will no longer work as of 2.0.0. Convert important save states to in-game saves before updating, or back up the `Flycast/dc` folder yourself.\r\n- Wii: A BootMii-format `keys.bin` is required.\r\n- Symbian: Install firmware in Settings first (`.ROM`;"
+        },
+        {
+          "version": "1.9.2",
+          "date": "2026-04-16",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v1.9.2/ManicEMU.v1.9.2.SideloadJIT.ipa",
+          "size": 227390683,
+          "localizedDescription": "Urgent fix for J2ME (J2meJS) save file loading error\r\nFixed the issue where Artic Base couldn't select the Australia region\r\n3DS (Azahar) adds HLE and LLE emulation accuracy options.\r\nFixed NDS crash when using Flex Skin"
+        },
+        {
+          "version": "1.9.1",
+          "date": "2026-04-15",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v1.9.1/ManicEMU.v1.9.1.SideloadJIT.ipa",
+          "size": 227362235,
+          "localizedDescription": "Heads up: v1.9.1 will corrupt save files in J2ME (J2meJS core), and we’re really sorry about that. As a temporary workaround, we suggest backing up the save file \"XXX.j2mejs.srm\" in the \"Manic EMU - Datas\" folder. We'll look into whether we can recover the save data.\r\n\r\n### JIT (iOS 26 & Earlier)\r\n\r\n- Implemented broad JIT support compatible with iOS 26 and earlier versions\r\n- Integrated support for StikDebug’s universal.js launcher (Special thanks to @Stossy11)\r\n- Added JIT support for:\r\n    - 3DS (Citra)\r\n    - Dreamcast (Flycast)\r\n    - Nintendo DS (melonDS)\r\n    - Nintendo 64 (GLideN64 RDP / mupen64plus.next  Special thanks to  @Fareblyat)\r\n    - DOS (dosbox-pure)\r\n    - PlayStation 1 (beetle-psx)\r\n    - Added setting to enable/re-enable JIT directly from the app\r\n    - Improved JIT ha"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.aoshuang.manicemu.png"
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "在一个 App 内运行未安装的 iOS 应用",
+      "version": "3.8.15",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+      "size": 3073442,
+      "localizedDescription": "在一个 App 内运行未安装的 iOS 应用（独立版）。",
+      "versions": [
+        {
+          "version": "3.8.15",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "size": 3073442,
+          "localizedDescription": "**Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1)."
+        },
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271,
+          "localizedDescription": "# ⚠️This build is OUTDATED. Please use [nightly version](https://github.com/LiveContainer/LiveContainer/releases/tag/nightly) instead.\r\n\r\n# LiveContainer 3.8.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (`LiveContainer+SideStore.ipa`), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n# New Features\r\n\r\n## Storage Management\r\n\r\n- Added a new storage management view with a breakdown of app bundles, containers, temporary files, app group data, tweaks, and other files. (Hidden apps' size is included in \"oth"
+        },
+        {
+          "version": "3.7.2",
+          "date": "2026-02-27",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
+          "size": 4523860,
+          "localizedDescription": "> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see [3.7.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.7.0).\r\n\r\n## Bug Fixes\r\n\r\n- Fix an issue where built-in SideStore may freeze on launch (#1158)\r\n- Fix the ipa of another LiveContainer not generating in Liv"
+        },
+        {
+          "version": "3.7.0",
+          "date": "2026-02-19",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa",
+          "size": 4521039,
+          "localizedDescription": "# LiveContainer 3.7.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> We recommend installing LiveContainer + SideStore using [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\nHappy Spring Festival / Lunar New Year! After six months of development, we’re excited to release **LiveContainer 3.7.0**. This update introduces several powerful new features, including the Launch App Shortcut, iOS 26 JIT script support, external containers, native icon generation, and more.\r\n\r\n\r\n# New Features\r\n\r\n## Launch App Shortcut\r\n\r\n> [!Note]\r\n> This feature requires LiveContainer to be"
+        },
+        {
+          "version": "3.6.1",
+          "date": "2025-08-19",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer.ipa",
+          "size": 4232092,
+          "localizedDescription": "# ⚠️This version ⚠️REQUIRES⚠️ SideStore 0.6.2+ / AltStore 2.2.1+ to install.\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.6.0 and adds the following features. For more information, please see [3.6.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.6.0).\r\n\r\n- Fixed an issue where symbol offset caches were not reset after an iOS update, causing crashes. Fixes #765 #757 #760  \r\n- Fixed a bug where window controls could appear behind the status bar if the app was terminated while in full-screen mode with the dock hidden. Fixes #742  \r\n- Fixed an issue preventing the built-in SideStore from deactivating apps. Fixes #725  \r\n- Fixed a problem where LiveContainer failed to locate certain symbols in dyld on iPad 7 running iOS 18.6. Fixes"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.kdt.livecontainer.png"
+    },
+    {
+      "name": "VPS面板",
+      "bundleIdentifier": "com.xccmyvps.vpspanel",
+      "developerName": "Monika",
+      "subtitle": "VPS 中控面板（全屏壳 App）",
+      "version": "2.0.4",
+      "versionDate": "2026-12-08",
+      "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-2.0.4.ipa",
+      "size": 400268,
+      "localizedDescription": "全屏打开你的 VPS 中控面板 vps.xccmyvps.online 的原生壳 App（WKWebView），支持左右滑动前进/后退、下拉刷新、深色界面。未签名，需自签安装。",
+      "versions": [
+        {
+          "version": "2.0.4",
+          "date": "2026-12-08",
+          "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-2.0.4.ipa",
+          "size": 400268,
+          "localizedDescription": "2.0.4：启动速度——共享 WKProcessPool，App 启动时预热 WebContent 进程，首屏加载更快。未签名，需自签安装。"
+        },
+        {
+          "version": "2.0.3",
+          "date": "2026-12-04",
+          "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-2.0.3.ipa",
+          "size": 398285,
+          "localizedDescription": "2.0.3：错误页显示时回到前台自动重试，网络恢复后不用再手动点“重新加载”。未签名，需自签安装。"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-11-30",
+          "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-2.0.2.ipa",
+          "size": 398089,
+          "localizedDescription": "2.0.2：下拉刷新改为从服务器重新加载。未签名，需自签安装。"
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-11-25",
+          "downloadURL": "https://raw.githubusercontent.com/asac123/VPSPanel-Releases/main/VPSPanel-2.0.1.ipa",
+          "size": 384258,
+          "localizedDescription": "2.0.1：顶部加载进度条加载完成后淡出（不再突然消失），并重置进度。未签名，需自签安装。"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-22",
+          "downloadURL": "https://raw.githubusercontent.com/asac123/VPSPanel-Releases/main/VPSPanel-2.0.0.ipa",
+          "size": 383516,
+          "localizedDescription": "2.0.0：下拉刷新、顶部加载进度条、离线/隧道中断时显示中文错误页并可重试、系统级返回手势、Cookie 持久化（Cloudflare Access 登录保持）。未签名，需自签安装。"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-14",
+          "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-1.0.0.ipa",
+          "size": 146249,
+          "localizedDescription": "首个版本：全屏打开 vps.xccmyvps.online 的 VPS 中控面板（WKWebView 壳），支持左右滑动前进/后退、下拉刷新、深色背景。未签名，需在 AltStore/SideStore/LiveContainer 中自签安装。"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.xccmyvps.vpspanel.png"
+    },
+    {
+      "name": "WQFiles",
+      "bundleIdentifier": "online.xccmyvps.ipa.kolbicz.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "",
+      "version": "0.9.50",
+      "versionDate": "2026-12-07",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+      "size": 3618141,
+      "localizedDescription": "WQFiles",
+      "versions": [
+        {
+          "version": "0.9.50",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "size": 3618141,
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Bac"
+        },
+        {
+          "version": "0.9.40",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+          "size": 2411848,
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\n## New\n\n- **Compare a backup with the current data:** the **Restore …?** question has a new button"
+        },
+        {
+          "version": "0.9.32",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+          "size": 2368670,
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\n## New\n\n- **Back up App Groups:** many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see [#78](https://github.c"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/WQFiles.png"
+    },
+    {
+      "name": "Delta",
+      "bundleIdentifier": "online.xccmyvps.ipa.rileytestut.delta",
+      "developerName": "RileyTestut",
+      "subtitle": "",
+      "version": "1.6",
+      "versionDate": "2024-07-11",
+      "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
+      "size": 87734964,
+      "localizedDescription": "Delta",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2024-07-11",
+          "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
+          "size": 87734964,
+          "localizedDescription": "## New\r\n\r\nApp Icon\r\n* Brand new legally-compliant app icon (thanks Caroline Moore!)\r\n* Includes alternative app icons designed by community members:\r\n* \"Halogenide\" by Sebastiaan de With\r\n* \"Ketchup\" by Ben McCarthy\r\n* \"Microchip\" by Sean Fletcher\r\n\r\niPad Support\r\n* Play games full screen on iPad's beautiful display\r\n* Brand new controller skins designed specifically for iPad (thanks Caroline Moore!)\r\n* Supports multiple windows in Stage Manager and Split View\r\n* Automatically pauses games when switching windows (optional)\r\n\r\nHandoff\r\n* Seamlessly switch between iPhone and iPad\r\n* Continues playing exactly where you left off\r\n* Also supports Delta on Apple Silicon Macs via Mac App Store\r\n\r\nmelonDS 0.9.5\r\n* Improves DS game compatibility & performance\r\n* BIOS files are now optional!\r\n* Supp"
+        },
+        {
+          "version": "1.4",
+          "date": "2023-02-28",
+          "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.4/Delta_1_4.ipa",
+          "size": 46299474,
+          "localizedDescription": "**Full Changelog**: https://github.com/rileytestut/Delta/compare/1.3.1...v1.4"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2022-10-18",
+          "downloadURL": "https://github.com/rileytestut/Delta/releases/download/1.3.2/Delta_1_3_2.ipa",
+          "size": 19742740,
+          "localizedDescription": "**Full Changelog**: https://github.com/rileytestut/Delta/compare/1.3.1...1.3.2"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2021-12-02",
+          "downloadURL": "https://github.com/rileytestut/Delta/releases/download/1.3.1/Delta_1_3_1.ipa",
+          "size": 19739373,
+          "localizedDescription": "Delta"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/Delta.png"
+    },
+    {
+      "name": "DolphiniOS",
+      "bundleIdentifier": "online.xccmyvps.ipa.oatmealdome.dolphin-ios",
+      "developerName": "OatmealDome",
+      "subtitle": "",
+      "version": "5.0.0b6",
+      "versionDate": "2026-06-20",
+      "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+      "size": 17963367,
+      "localizedDescription": "DolphiniOS",
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "date": "2026-06-20",
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+          "size": 17963367,
+          "localizedDescription": "* Fixed JIT support on A13/A14/M1 devices running iOS 27 beta. (@CelloSerenity)\r\n* Fixed wrong app version number introduced in 5.0.0b5. (@CelloSerenity)\r\n\r\nThe next update will be sometime after the next official Dolphin release. It will include a core update.\r\n\r\n**Full Changelog**: https://github.com/OatmealDome/dolphin-ios/compare/v5.0.0b5...v5.0.0b6"
+        },
+        {
+          "version": "5.0.0b5",
+          "date": "2026-06-16",
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b5/Non-Jailbroken.ipa",
+          "size": 17963147,
+          "localizedDescription": "* Fixed TXM check for non-jailbroken devices running iOS 26.6 or newer. (thanks @StephenDev0)\r\n  * iOS 27 is still broken and requires additional work.\r\n\r\nThe next update will be sometime after the next official Dolphin release. It will include a core update.\r\n\r\n**Full Changelog**: https://github.com/OatmealDome/dolphin-ios/compare/v5.0.0b4...v5.0.0b5"
+        },
+        {
+          "version": "5.0.0b4",
+          "date": "2025-10-23",
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b4/Non-Jailbroken.ipa",
+          "size": 17963622,
+          "localizedDescription": "**[StikDebug](https://apps.apple.com/us/app/stikdebug/id6744045754) version 2.3.0 or newer is required on iOS 26 devices.** LiveContainer will also require some additional setup.\r\n\r\n* Fixed a crash when using JIT on devices running iOS 26 with an A12, A13, A14, or M1 chip.\r\n* Added additional JIT information to the Debug menu to assist in debugging problems.\r\n\r\n**Full Changelog**: https://github.com/OatmealDome/dolphin-ios/compare/v5.0.0b3...v5.0.0b4"
+        },
+        {
+          "version": "5.0.0b3",
+          "date": "2025-10-18",
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b3/Non-Jailbroken.ipa",
+          "size": 17963458,
+          "localizedDescription": "**[StikDebug](https://apps.apple.com/us/app/stikdebug/id6744045754) version 2.3.0 or newer is required on iOS 26 devices.** LiveContainer will also require some additional setup.\r\n\r\n* Added support for the Skylanders Portal of Power in Skylanders games for the Wii, courtesy of @deReeperJosh.\r\n  * Enable \"Emulate Skylander Portal\" in Settings -> Config -> Wii and select \"Skylanders Portal\" in the in-game menu to load a figure.\r\n* Fixed an issue where devices with an A15+ or M2+ chip running iOS 17 or 18 would crash when starting a game in JIT mode.\r\n* Fixed an issue where \"vm_map\" errors would randomly occur.\r\n\r\n**Full Changelog**: https://github.com/OatmealDome/dolphin-ios/compare/v5.0.0b2...v5.0.0b3"
+        },
+        {
+          "version": "5.0.0b2",
+          "date": "2025-10-13",
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b2/Non-Jailbroken.ipa",
+          "size": 17958160,
+          "localizedDescription": "**[StikDebug](https://apps.apple.com/us/app/stikdebug/id6744045754) version 2.3.0 or newer is required on iOS 26 devices.** LiveContainer will also require some additional setup.\r\n\r\n* Fixed an issue where some controller options would be incorrectly disabled.\r\n* Fixed an issue where there was a typo in text pertaining to \"memory size\" overrides.\r\n* Added additional alerts to help debug a crash on some devices running iOS 18 and older.\r\n\r\n**Full Changelog**: https://github.com/OatmealDome/dolphin-ios/compare/v5.0.0b1...v5.0.0b2"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/DolphiniOS.png"
+    },
+    {
+      "name": "Roam Control",
+      "bundleIdentifier": "online.xccmyvps.ipa.seanhowarthdev.roam-control",
+      "developerName": "seanhowarthdev",
+      "subtitle": "自定义 iPhone 上报位置，支持独立侧载",
+      "version": "0.9.9",
+      "versionDate": "2026-10-20",
+      "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
+      "size": 4627321,
+      "localizedDescription": "Roam Control 0.9.9（Build 105）——自选、测试并移动 iPhone 上报的位置。需 iOS 27+ 与开发者模式，本地配对需 LocalDevVPN；未签名 IPA，用 SideStore 等工具签名安装，LiveContainer 内首次启动前开启 Fix Local Notifications。",
+      "versions": [
+        {
+          "version": "0.9.9",
+          "date": "2026-10-20",
+          "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
+          "size": 4627321,
+          "localizedDescription": "<!-- roam-control-distribution-update -->\n\n> [!IMPORTANT]\n> **Distribution update - 25 November 2026**\n>\n> Roam Control was released on the App Store on 24 November 2026. Following a subsequent re-evaluation by Apple, App Store and TestFlight availability have been disabled.\n>\n> The original [Roam Control 0.9.9 (Build 105)](https://github.com/seanhowarthdev/Roam-Control/releases/tag/v0.9.9) IPA is available again for independent sideloading. This is an existing release, not a new update.\n>\n> Apple has been contacted and clarification is pending.\n>\n> **Do not unnecessarily delete or uninstall your existing Roam Control installation.** Migration to the App Store remains suspended.\n>\n> Existing users are encouraged to create a backup through **Settings > Backup & Restore**, where supported, a"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/online.xccmyvps.ipa.seanhowarthdev.roam-control.png"
+    },
+    {
+      "name": "Brogue CE 中文版",
+      "bundleIdentifier": "com.broguece.ios-zh",
+      "developerName": "Brogue CE 中文版",
+      "subtitle": "",
+      "version": "7.2",
+      "versionDate": "2026-12-07",
+      "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
+      "size": 1501595,
+      "localizedDescription": "回合制 Roguelike 地牢探险游戏，全中文版；关键名字中英对照，边玩边学英文。仅 iPhone 横屏，未签名，需自签安装。",
+      "versions": [
+        {
+          "version": "7.2",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
+          "size": 1501595,
+          "localizedDescription": "## v7.2\r\n\r\n### 修复\r\n- 修物品名缓冲区溢出：中文物品名（中英对照 + 符文后缀 + 玩家刻字）很长时，旧代码会把名字写出调用方 79/100 字节的缓冲，可能闪退。现全部写入加界，超长名字截断显示，不再写穿。\r\n- 修符文名相关两处小溢出（怪物类别名前缀、符文名缓冲加大并加界）。\r\n- 修钥匙类物品名被当作格式化串传入的小 bug（名字含 % 时会读错参数）。\r\n\r\n### v7.1 的内容\r\n- 修 iPhone 触屏无反应：触摸改由 SKViewPort 直接接管，不再依赖响应链。\r\n\r\n### 安装\r\n未签名 .ipa，下载后用 SideStore / AltStore 自签安装（免费 Apple ID，7 天有效），方法见 README-自签安装说明.txt。"
+        },
+        {
+          "version": "1.15.1-ios-zh1",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
+          "size": 1502796,
+          "localizedDescription": "Brogue CE 1.15.1 的 iPhone 中文版。\r\n- 全中文，3526 处翻译；关键名字中英对照，边玩边学英文。\r\n- 仅 iPhone、仅横屏，iOS 15.0+。\r\n- 本包是未签名的 .ipa，需要自己签名才能装（免费 Apple ID 自签即可，7 天有效），安装方法见仓库 README 和 README-自签安装说明.txt。\r\n- v6.1：中文正常显示，攻击怪物闪退已修复。"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.broguece.ios-zh.png"
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "微信实验室：开关微信灰度实验",
+      "version": "1.0.4",
+      "versionDate": "2026-12-07",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+      "size": 993354,
+      "localizedDescription": "在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱。",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+          "size": 993354,
+          "localizedDescription": "- 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n- 优化：换启动图时可以从相册或「文件」选图\n- 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮\n\n"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.3/WCLab_1.0.3.ipa",
+          "size": 835208,
+          "localizedDescription": "- 新增：首页加号菜单排序，拖动调整顺序，可以隐藏不用的项，也可以加入我的二维码、我的收藏、朋友圈、我的相册、支付、表情商店、写笔记、群发助手、面对面建群、雷达加朋友、摇一摇、附近的人、游戏\n- 新增：巨魔版 .tipa，直接读写微信容器、不受系统版本限制，最低 iOS 16\n- 新增：通知铃声替换，列出微信铃声，可试听、换成自选音频、一键还原\n- 新增：启动图替换，预览当前启动图，可换成自选图片、一键还原\n- 新增：首次启动的安装与兼容引导，按安装方式说明支持哪些系统\n\n"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.2/WCLab_1.0.2.ipa",
+          "size": 575001,
+          "localizedDescription": "- 修复：重装或更新过微信后定位不到账号\n\n"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.0/WCLab_1.0.0.ipa",
+          "size": 561265,
+          "localizedDescription": "WCLab v1.0.0"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/WCLab.png"
+    },
+    {
+      "name": "WCDuoGlass",
+      "bundleIdentifier": "com.example.wcduoglass",
+      "developerName": "PIE-xu",
+      "subtitle": "微信液态玻璃开关（非 Duo 直板机）",
+      "version": "1.0.2",
+      "versionDate": "2026-12-07",
+      "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.2/WCDuoGlass-1.0.2.ipa",
+      "size": 677731,
+      "localizedDescription": "在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃界面。不注入、不重签、不越狱。",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.2/WCDuoGlass-1.0.2.ipa",
+          "size": 677731,
+          "localizedDescription": "> [!CAUTION]\n> **只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。**\n> 其他机型、iOS 版本、微信版本**均未测试**。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。\n> **使用造成的任何后果由使用者自行承担，作者不承担任何责任。**\n\n## 这是什么\n\n在**非 iPhone Duo 的直板机**上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。\n**不注入 dylib、不重签微信、不越狱** —— 只改微信自己留在本地的实验缓存文件。\n\n往 `<微信 Data 容器>/Library/WechatPrivate/<MD5(用户名)>/mmexpt/` 下的\n`exptappkey.cache` / `exptappitem.cache` 各插入一条 `clicfg_ios26_redesign_enabled` 条目，\n让微信读到自己「被下发」了这个实验。\n\n## 下载\n\n| 文件 | 说明 |\n|---|---|\n| `WCDuoGlass-1.0.2.ipa` | 662 KB，arm64，ad-hoc 签名，**已内嵌 App Group entitlement** |\n\nSHA256：`0dbbe0cf193bdc55a9edf3eafed46b0a6fb2eec04bf9b979c263b193f754a999`\n\n## 安装\n\n1. 用 **AltStore / SideStore / Sideloadly** 侧载 `WCDuoGlass-1.0.2.ipa`。\n2. 签名时**必须保留 App Groups 能力**。AltStore / SideStore 自动处理；Sideloadly 需勾选保留 entitlements。\n\n## 使用\n\n"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.0/WCDuoGlass-1.0.1.ipa",
+          "size": 186576,
+          "localizedDescription": "> [!CAUTION]\n> **只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。**\n> 其他机型、iOS 版本、微信版本**均未测试**。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。\n> **使用造成的任何后果由使用者自行承担，作者不承担任何责任。**\n\n## 这是什么\n\n在**非 iPhone Duo 的直板机**上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。\n**不注入 dylib、不重签微信、不越狱** —— 只改微信自己留在本地的实验缓存文件。\n\n往 `<微信 Data 容器>/Library/Caches/<MD5(用户名)>/mmexpt/` 下的\n`exptappkey.cache` / `exptappitem.cache` 各插入一条 `clicfg_ios26_redesign_enabled` 条目，\n让微信读到自己「被下发」了这个实验。\n\n## 下载\n\n| 文件 | 说明 |\n|---|---|\n| `WCDuoGlass-1.0.1.ipa` | 182 KB，arm64，ad-hoc 签名，**已内嵌 App Group entitlement** |\n\n## 安装\n\n1. 用 **AltStore / SideStore / Sideloadly** 侧载 `WCDuoGlass-1.0.1.ipa`。\n2. 签名时**必须保留 App Groups 能力**。AltStore / SideStore 自动处理；Sideloadly 需勾选保留 entitlements。\n\n## 使用\n\n1. **完全退出微信**（上滑清掉后台）—— 微信运行时会把内存里的实验表写回磁盘，覆盖你的修改。\n2. 「诊断」页 →「检测沙盒能力」，确认返回 handle "
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/WCDuoGlass.png"
+    },
+    {
+      "name": "XMGO",
+      "bundleIdentifier": "com.xmgo.player",
+      "developerName": "juzinailao",
+      "subtitle": "第三方喜马拉雅免费听书，跳过广告直接听",
+      "version": "0.1.0",
+      "versionDate": "2026-12-08",
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
+      "size": 27988910,
+      "localizedDescription": "独立的 iOS 音频客户端，基于 XMPlus 开源源码。内容发现、搜索、书架、收听历史和离线下载。跳过广告过程，直接听书。",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
+          "size": 27988910,
+          "localizedDescription": "# XMGO 0.1.0（Build 7）\n\nXMGO 是一个独立的 iOS 音频客户端，基于 XMPlus 开源源码。提供内容发现、搜索、书架、收听历史和离线下载。\n\n- iOS 26 支持原生 Liquid Glass，较早系统使用兼容材质。支持亮色、暗色及跟随系统。\n- 底部导航保留首页、搜索和书架。点击首页头像可打开个人侧栏，页面随横向拖动联动。\n- 统一榜单、分类、播放器、下载、偏好设置和弹层的视觉样式。\n\n## 下载与安装\n\n下载 **XMGO.ipa**。此为 arm64 真机版，最低支持 iOS 15.0。IPA 未包含开发者签名，安装时请使用支持 IPA 自签的工具及你自己的签名。**XMGO.ipa.sha256** 用于核对下载完整性。\n\n源码采用 AGPL-3.0-or-later，第三方内容保留各自的许可。应用内可通过「关于 → 开源许可证」查看署名。\n"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/XMGO.png"
     }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/com.wqguard.app.png"
-  },
-  {
-   "name": "Erosion",
-   "bundleIdentifier": "com.jbdotparty.Erosion",
-   "developerName": "Kianuni",
-   "subtitle": "Erosion 中文双语版",
-   "version": "1.0.8",
-   "versionDate": "2026-11-28",
-   "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-   "size": 7081576,
-   "localizedDescription": "Erosion 中文双语版。",
-   "versions": [
-    {
-     "version": "1.0.8",
-     "date": "2026-11-28",
-     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-     "size": 7081576,
-     "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with"
-    },
-    {
-     "version": "1.0.7",
-     "date": "2026-11-25",
-     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
-     "size": 6948364,
-     "localizedDescription": "## Erosion-CN v1.0.7 (Build 32)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Expanded Built-In Splash Ad Blocker Paths (`AdCacheBlockerView`) / 扩充主流应用内置开屏广告路径识别** *(Thanks to [@oooasis](https://github.com/oooasis) and [@itmubai](https://github.com/itmubai) for testing and sharing in [#58](https://github.com/Kianuni/Erosion-CN/issues/58) / 感谢 [@oooasis](https://github.com/oooasis) 与 [@itmubai](https://github.com/itmubai) 在 [#58](https://github.com/Kianuni/Erosion-CN/issues/58) 实测分享)*\n   - Added curated"
-    },
-    {
-     "version": "1.0.6",
-     "date": "2026-11-19",
-     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.6/Erosion_v1.0.6_Bilingual.ipa",
-     "size": 6948787,
-     "localizedDescription": "## Erosion-CN v1.0.6 (Build 31)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **General Splash Ad Blocker Whitelist & Manual Manager (`AdWhitelistStore` / `AdWhitelistManagerSheet`) / 去广告应用与路径通用白名单及手动管理面板** *(Thanks to [@appleoner](https://github.com/appleoner) for suggesting [#56](https://github.com/Kianuni/Erosion-CN/issues/56) / 感谢 [@appleoner](https://github.com/appleoner) 在 [#56](https://github.com/Kianuni/Erosion-CN/issues/56) 提出建议)*\n   - **Dedicated Whitelist Manager (`白名单`)**：Added top-bar & Over"
-    },
-    {
-     "version": "1.0.5",
-     "date": "2026-11-17",
-     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.5/Erosion_v1.0.5_Bilingual.ipa",
-     "size": 6875541,
-     "localizedDescription": "## Erosion-CN v1.0.5 (Build 30)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Unresponsive \"Clean Selected\" in Container Cache Cleaner (`CacheCleanerView`) / 修复容器缓存「一键清理已选」不生效** *(Thanks to [@KindLin99](https://github.com/KindLin99) for reporting [#53](https://github.com/Kianuni/Erosion-CN/issues/53) / 感谢 [@KindLin99](https://github.com/KindLin99) 反馈 [#53](https://github.com/Kianuni/Erosion-CN/issues/53))*\n   - **Separated Button Styles in Overview Card**：Assigned `.borderless` to **Rescan** (`重新"
-    },
-    {
-     "version": "1.0.4",
-     "date": "2026-11-17",
-     "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.4/Erosion_v1.0.4_Bilingual.ipa",
-     "size": 6857330,
-     "localizedDescription": "## Erosion-CN v1.0.4 (Build 29)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Non-Blocking Cold Start in Custom Lock Screen Wallpapers + `Camlo · 开幕` Guide (`PosterBoardView`) / 「自定义锁屏壁纸」零阻塞秒开与 Camlo 动态壁纸引导** *(Special thanks to [@iiichika](https://github.com/iiichika) for the thorough root-cause report in [#51](https://github.com/Kianuni/Erosion-CN/issues/51) / 特别感谢 [@iiichika](https://github.com/iiichika) 在 [#51](https://github.com/Kianuni/Erosion-CN/issues/51) 的详细根因排查)*\n   - **Instant UI & Import Re"
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/com.jbdotparty.Erosion.png"
-  },
-  {
-   "name": "Apps Manager",
-   "bundleIdentifier": "com.jbjf.appsmanager",
-   "developerName": "jbjflab",
-   "subtitle": "iOS 应用数据备份与管理工具",
-   "version": "1.8.4-ios27",
-   "versionDate": "2026-11-23",
-   "downloadURL": "https://git.jbjflab.top/admin/AppsManager27/releases/download/v1.8.4-ios27/AppsManager_iOS27.ipa",
-   "size": 3428367,
-   "localizedDescription": "Apps Manager（iOS 应用数据备份与管理）。",
-   "versions": [
-    {
-     "version": "1.8.4-ios27",
-     "date": "2026-11-23",
-     "downloadURL": "https://git.jbjflab.top/admin/AppsManager27/releases/download/v1.8.4-ios27/AppsManager_iOS27.ipa",
-     "size": 3428367,
-     "localizedDescription": "Unofficial iOS 27 fork of Apps Manager. 应用名保持 AppsManager，仓库名为 AppsManager27。\n\nAppsManager 1.8.4 iOS 27 modified build.\n\n- App list is built by traversing app containers through worse_query; LaunchServices is optional.\n- App names come from LaunchServices, app bundle Info.plist, or bundle ID fallback.\n- Backup / restore / wipe with automatic size recalculation.\n- Built-in file browser and native media player.\n- Hook is packaged as Frameworks/AppsManagerHook.framework for re-signing.\n- Re-signing requires a provisioning profile with an App Group.\n\nTested on iPhone 18 Pro Max, iOS 27.0.1 (24A446).\nActivation remains trial; Keychain cannot be wiped.\n\nSource code / 源码: `source/`\n\nSHA256: f33f847a203fde8cb30e659406e2d72e65eb12aaab0de2fb6665350d68e60275\n"
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/com.jbjf.appsmanager.png"
-  },
-  {
-   "name": "GestaltX",
-   "bundleIdentifier": "com.huami.gestultx",
-   "developerName": "huamidev",
-   "subtitle": "GestaltX iOS 工具",
-   "version": "1.1.1",
-   "versionDate": "2026-11-13",
-   "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-   "size": 6774794,
-   "localizedDescription": "GestaltX。",
-   "versions": [
-    {
-     "version": "1.1.1",
-     "date": "2026-11-13",
-     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-     "size": 6774794,
-     "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Trav"
-    },
-    {
-     "version": "1.0.7",
-     "date": "2026-11-12",
-     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.7/GestaltX_1.0.7.ipa",
-     "size": 3563948,
-     "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.0.7/CHANGELOG_ZH-CN.md)\r\n\r\nBuild `11130112`.\r\n\r\n### Fixed\r\n\r\n- Fix container discovery on iOS 27.3 so wallpaper and App Launch Images can locate their containers again.\r\n\r\n"
-    },
-    {
-     "version": "1.0.5",
-     "date": "2026-11-11",
-     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.5/GestaltX_1.0.5.ipa",
-     "size": 2942882,
-     "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/144c0c44a762db616089faddfbc0581929ae1a0a/CHANGELOG_ZH-CN.md#105---2026-11-11)\n\nBuild `11111140`.\n\n### Added\n\n- Spanish localization, bringing the app to nine supported locales ([#97](https://github.com/huamidev/GestaltX/pull/97)).\n- iPhone Air model presets ([#92](https://github.com/huamidev/GestaltX/pull/92)) and a Japanese README ([#83](https://github.com/huamidev/GestaltX/pull/83)).\n\n### Changed\n\n- About now lists the supported OS as iOS / iPadOS 27.x. Installation remains\n  available on 26.x, where on-device MobileGestalt access is marked unsupported.\n- Updated Korean translations ([#84](https://github.com/huamidev/GestaltX/pull/84)) and corrected mixed-language text in\n  Traditional Chinese and other locales ([#61](https://git"
-    },
-    {
-     "version": "1.0.4",
-     "date": "2026-11-10",
-     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.4/GestaltX_1.0.4.ipa",
-     "size": 2865180,
-     "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.0.4/CHANGELOG_ZH-CN.md)\n\nBuild `11101436`.\n\n### Added\n\n- WAPI preset under **Device → Presets**: disable the WAPI regulatory flag or\n  restore the recorded original value. The cached Boolean is resolved from the\n  device's own MobileGestalt image instead of a hard-coded slot (#30).\n- Per-device originals for the WAPI flag. The value survives edits, app\n  restarts, journal migration, and is restored together with the other cached\n  options (#30).\n- New display presets: high-luminance Always-On Display, AOD flipbook and its\n  entry count, HDR photo display, wallpaper parallax control, and experimental\n  PWM and DisplayPort capability flags.\n- New device presets: Collision SOS, Audio Mix, and Spatial FaceTime audio.\n- New intellige"
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/com.huami.gestultx.png"
-  },
-  {
-   "name": "StikDebug",
-   "bundleIdentifier": "com.stik.stikdebug",
-   "developerName": "StikDebug",
-   "subtitle": "iOS 设备端 JIT 调试启用工具",
-   "version": "3.2.2",
-   "versionDate": "2026-11-08",
-   "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-   "size": 16924687,
-   "localizedDescription": "StikDebug（iOS 设备端 JIT 启用与调试工具）。",
-   "versions": [
-    {
-     "version": "3.2.2",
-     "date": "2026-11-08",
-     "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-     "size": 16924687,
-     "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2"
-    },
-    {
-     "version": "3.2.1",
-     "date": "2026-11-07",
-     "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
-     "size": 16924629,
-     "localizedDescription": "- More error cleanup\r\n- Chinese (Simplified) localization\r\n- Kill processes via name via url scheme\r\n- FYI- StikDebug now requires Xcode 27+\n\n## What's Changed\n* Added Chinese localization by @jlj1102 in https://github.com/StikDebug/StikDebug/pull/494\n\n## New Contributors\n* @jlj1102 made their first contribution in https://github.com/StikDebug/StikDebug/pull/494\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.0...3.2.1"
-    },
-    {
-     "version": "3.2.0",
-     "date": "2026-10-30",
-     "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.0/StikDebug-3.2.0.ipa",
-     "size": 16818331,
-     "localizedDescription": "## What's Changed\r\n* Adds on-device pairing file creation and management for the local device, as well as external devices (Apple TV included)\r\n* Error cleanup\r\n* Fixes some connection issues\r\n* Prevent stale legacy pairing files overriding fresh imports by @mvanhorn in https://github.com/StikDebug/StikDebug/pull/479\r\n* Revert \"Prevent stale legacy pairing files overriding fresh imports\" by @CelloSerenity in https://github.com/StikDebug/StikDebug/pull/486\r\n* fix: release the route when playback finishes so a new spot can be set by @OpenUmar in https://github.com/StikDebug/StikDebug/pull/490\r\n* more prob\r\n\r\n## New Contributors\r\n* @mvanhorn made their first contribution in https://github.com/StikDebug/StikDebug/pull/479\r\n* @OpenUmar made their first contribution in https://github.com/StikDeb"
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/com.stik.stikdebug.png"
-  },
-  {
-   "name": "Feather",
-   "bundleIdentifier": "thewonderofyou.Feather",
-   "developerName": "claration",
-   "subtitle": "设备端 IPA 签名与安装工具，支持软件源",
-   "version": "2.9.0",
-   "versionDate": "2026-07-05",
-   "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
-   "size": 14241853,
-   "localizedDescription": "免费开源的设备端 IPA 签名与安装工具，支持 AltStore 软件源。",
-   "versions": [
-    {
-     "version": "2.9.0",
-     "date": "2026-07-05",
-     "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
-     "size": 14241853,
-     "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added tweak options in default signing options.\r\n* Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\r\n* Fixed issue in the file enumeration logic, by using the path property instead of method.\r\n* Fixed credit links.\r\n* Fixed duplicate repository in recommended repositories.\r\n\r\n## New Contributors\r\n* @xiangfeidexiaohuo made their first contribution in https://github.com/claration/Feather/pull/634\r\n* @osageling made their first contribution in https://github.com/clar"
-    },
-    {
-     "version": "2.8.2",
-     "date": "2026-04-22",
-     "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
-     "size": 14242031,
-     "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for Catalyst targets.\r\n* Added ability to rename existing certificates.\r\n* Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\r\n\r\n## New Contributors\r\n* @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624\r\n\r\n**Full Changelog**: https://github.com/CLARATION/Feather/compare/v2.7.0...v2.8.2"
-    },
-    {
-     "version": "2.7.0",
-     "date": "2026-04-05",
-     "downloadURL": "https://github.com/claration/feather/releases/download/v2.7.0/Feather.ipa",
-     "size": 14154834,
-     "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for using remote pairing on 17.4+, for 17.3 and below, use a standard pairing file.\r\n* Added more recommended sources by @CelloSerenity in https://github.com/CLARATION/Feather/pull/585\r\n* Added option to inject into all available extensions within an app by @waruhachi in https://github.com/CLARATION/Feather/pull/592\r\n\r\n## New Contributors\r\n* @waruhachi made their first contribution in https://github.com/CLARATION/Feather/pull/592\r\n\r\n**Full Changelog**: https://github.com/CLARATION/Feather/compare/v2.6.0...v2.7.0"
-    },
-    {
-     "version": "2.6.0",
-     "date": "2026-02-04",
-     "downloadURL": "https://github.com/claration/feather/releases/download/v2.6.0/Feather.ipa",
-     "size": 14118478,
-     "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Migrated codebase to use the *OS 26 SDK with help from @Nyasami.\r\n* Added Liquid Glass icon.\r\n* Added iOS 26 BackgroundTasks API for background downloads.\r\n* Added appearance options for changing library icon appearance (Light/Dark) on iOS 18.0+ with help from @hugeBlack.\r\n  * Tinting options are available on iOS 18.2+.\r\n* Added appearance options for custom tint color.\r\n* Added success alert when updating SSL certificates by @planeklm.\r\n* Fixed issue where bundle was using outdated SSL certificates, causing common issues "
-    },
-    {
-     "version": "2.5.0",
-     "date": "2025-12-23",
-     "downloadURL": "https://github.com/claration/feather/releases/download/v2.5.0/Feather.ipa",
-     "size": 12720470,
-     "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added the ability to choose when to stay active in the background by @Nyasami in https://github.com/khcrysalis/Feather/pull/502\r\n  - It will keep itself active when content is being downloaded or being installed.\r\n* Added ability for signing services to bundle default certificates inside of Feather, by following a set scheme: \r\n  - References in code to how it imports signing-assets can be found [here](https://github.com/khcrysalis/Feather/blob/main/Feather/FeatherApp.swift#L196-L245).\r\n  ```\r\n  Feather.app\r\n   |__ signing"
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/thewonderofyou.Feather.png"
-  },
-  {
-   "name": "PPSSPP",
-   "bundleIdentifier": "org.ppsspp.ppsspp",
-   "developerName": "hrydgard",
-   "subtitle": "官方开源 PSP 模拟器",
-   "version": "1.20.4",
-   "versionDate": "2026-05-16",
-   "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-   "size": 31124277,
-   "localizedDescription": "官方开源 PSP 模拟器。",
-   "versions": [
-    {
-     "version": "1.20.4",
-     "date": "2026-05-16",
-     "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-     "size": 31124277,
-     "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
-    },
-    {
-     "version": "1.20.3",
-     "date": "2026-03-15",
-     "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.3/PPSSPP-iOS-v1.20.3.ipa",
-     "size": 30981742,
-     "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
-    },
-    {
-     "version": "1.20.2",
-     "date": "2026-03-10",
-     "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.2/PPSSPP-iOS-v1.20.2.ipa",
-     "size": 30962097,
-     "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
-    },
-    {
-     "version": "1.20.1",
-     "date": "2026-03-03",
-     "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.1/PPSSPP-iOS-v1.20.1.ipa",
-     "size": 30928281,
-     "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
-    },
-    {
-     "version": "1.20",
-     "date": "2026-03-03",
-     "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20/PPSSPP-iOS-v1.20.ipa",
-     "size": 30929357,
-     "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/org.ppsspp.ppsspp.png"
-  },
-  {
-   "name": "Streamyfin",
-   "bundleIdentifier": "com.fredrikburmester.streamyfin",
-   "developerName": "streamyfin",
-   "subtitle": "开源 Jellyfin 客户端，串流自己的影音库",
-   "version": "0.55.2",
-   "versionDate": "2026-10-16",
-   "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios.ipa",
-   "size": 73761532,
-   "localizedDescription": "开源 Jellyfin 客户端，用来串流自己的影音库。",
-   "versions": [
-    {
-     "version": "0.55.2",
-     "date": "2026-10-16",
-     "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios.ipa",
-     "size": 73761532,
-     "localizedDescription": "## What's Changed\r\n\r\n0.55.2 is another bug fix release. One thing does change: a TV is now signed in from your phone with Quick Connect, so Quick Connect has to be on in your server's dashboard (it is by default) and both devices need this version. The rest again comes out of the crash and error reports, plus a round of fixes to accounts and the Seerr sign-in\r\n\r\nThanks to everyone who reported a problem, and to @Gauvino for the Quick Connect and Seerr fixes!\r\n\r\n### ✨ Highlights\r\n- **Signing a TV in from your phone uses Quick Connect**, with a code or a QR code, and no longer sends your password over the local network (#2240) by @Gauvino\r\n- **Freezes of a few seconds when playback starts or resumes** on iOS and tvOS are fixed (#2205) by @fredrikburmester\r\n- **Access tokens are kept out of t"
-    },
-    {
-     "version": "0.55.0",
-     "date": "2026-10-04",
-     "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.0/streamyfin-ios.ipa",
-     "size": 73400511,
-     "localizedDescription": "## What's Changed\r\n\r\nThis is the biggest Streamyfin release so far. The headline is a fully native video player on every platform: SwiftUI on iPhone, iPad and Apple TV, Jetpack Compose on Android and Android TV. It brings new gestures, a sleep timer, dialogue boost and in-player subtitle search, and it is the default on iPhone, iPad and Apple TV (tvOS 26+). On Android and Android TV it is opt-in for now\r\n\r\nAround the player, subtitles got a full overhaul, media segments can be skipped everywhere, transcoded downloads finally play offline with multiple subtitles, and the home screen has a new hero carousel and redesigned cards. Android TV gains an ExoPlayer engine with real HDR output, Dolby Vision and Atmos passthrough, plus a proper TV menu\r\n\r\nAs usual, thanks to everyone filing issues, t"
-    },
-    {
-     "version": "0.54.1",
-     "date": "2026-06-02",
-     "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.54.1/streamyfin-ios.ipa",
-     "size": 53931137,
-     "localizedDescription": "## What's Changed\r\n\r\nThis is a fairly substantial release, bringing major improvements to playback, TV support, mobile stability, and build infrastructure. Playback received the most attention, with MPV support on Android and iOS, hardware decoding, improved PiP and subtitle handling, chapter markers, and more reliable watch progress reporting\r\n\r\nTV support has also moved forward significantly. Streamyfin is now live on the App Store for tvOS and available for anyone to download, alongside a refreshed TV interface, better focus and navigation handling, Android TV recommendations, tvOS TopShelf support, native Apple controls, and enabled iOS / Apple TV builds\r\n\r\nAs usual, thanks to everyone filing issues, testing builds, translating strings, and helping move the project forward!\r\n\r\n\r\n### ✨ "
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/com.fredrikburmester.streamyfin.png"
-  },
-  {
-   "name": "UTM SE",
-   "bundleIdentifier": "com.utmapp.UTM-SE",
-   "developerName": "utmapp",
-   "subtitle": "开源虚拟机，无需 JIT 即可在 iPhone 上运行",
-   "version": "5.0.9-2",
-   "versionDate": "2026-11-18",
-   "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
-   "size": 237418770,
-   "localizedDescription": "开源虚拟机，无需 JIT 即可在 iPhone 上运行虚拟系统。",
-   "versions": [
-    {
-     "version": "5.0.9-2",
-     "date": "2026-11-18",
-     "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
-     "size": 237418770,
-     "localizedDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n* (macOS) **Apple Virtualization on macOS 27**: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to e"
-    },
-    {
-     "version": "5.0.9",
-     "date": "2026-11-16",
-     "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9/UTM-SE.ipa",
-     "size": 237418773,
-     "localizedDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n* (macOS) **Apple Virtualization on macOS 27**: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to e"
-    },
-    {
-     "version": "5.0.8",
-     "date": "2026-10-17",
-     "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM-SE.ipa",
-     "size": 237108214,
-     "localizedDescription": "## Highlights\r\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\r\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\r\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\r\n* (macOS) **Apple Virtualization on macOS 27**: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk "
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/com.utmapp.UTM-SE.png"
-  },
-  {
-   "name": "Manic EMU",
-   "bundleIdentifier": "com.aoshuang.manicemu",
-   "developerName": "Manic-EMU",
-   "subtitle": "开源多机种模拟器（Sideload JIT 版，可配合 StikDebug）",
-   "version": "2.0.2",
-   "versionDate": "2026-11-02",
-   "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
-   "size": 293317769,
-   "localizedDescription": "开源多机种模拟器的 Sideload JIT 版，可配合 StikDebug 使用。",
-   "versions": [
-    {
-     "version": "2.0.2",
-     "date": "2026-11-02",
-     "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
-     "size": 293317769,
-     "localizedDescription": "- Improved 3DS performance\r\n- Nimbus in Artic Base now supports the latest Pretendo\r\n- Improved Home Menu performance on the Azahar core\r\n- Fixed Wii pointer behavior for affected users\r\n- Added MeloCafe Link support\r\n- iPad now supports windowed apps\r\n- Redesigned the SNES skin\r\n- Added skin fallback: iPad can use iPhone skins\r\n- Support for iPhone Duo\r\n- Fixed AirPlay not working on iOS 27 or later\r\n- Added BitBop, a new sister app to Manic EMU for retro game music\r\n- Other bug fixes and improvements"
-    },
-    {
-     "version": "2.0.1",
-     "date": "2026-09-18",
-     "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.1/ManicEMU.v2.0.1.SideloadJIT.ipa",
-     "size": 288525117,
-     "localizedDescription": "- Added WonderSwan support\r\n- Added NAOMI, Atomiswave, and System SP arcade support\r\n- Added Flash support\r\n  · Skin button binding\r\n  · Hardware keyboard input\r\n  · Software keyboard input\r\n  · Touch input\r\n- Built-in, self-contained JIT — no external debugger required\r\n- Added Slow Motion\r\n- Improved GameCube and Wii performance\r\n- GameCube now supports multi-disc games\r\n- Improved Wii motion controls\r\n- Simulate the Wii IR pointer by touch\r\n- Add games from other emulators via a link\r\n- Fixed some arcade systems that wouldn’t run\r\n- Fixed Dreamcast games running too fast\r\n- Fixed PSP crashes\r\n- Added NDS lid open/close\r\n- Improved rotation: with orientation lock on in Control Center, the app no longer snaps back to portrait\r\n- In-game shortcut tips can now be turned off\r\n- Landscape lib"
-    },
-    {
-     "version": "2.0.0",
-     "date": "2026-09-03",
-     "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.0/ManicEMU.v2.0.0.SideloadJIT.ipa",
-     "size": 273393210,
-     "localizedDescription": "> [!NOTE]\r\n> Starting from version 2.0.0, we no longer provide builds of TrollStore JIT. You can package it yourself by following the [guide](https://github.com/Rednick16/TrollStoreJITEnabler).\r\n\r\nThis is a major release focused on a redesigned interface, expanded platform support, and advanced features. Landscape browsing, library management, and external controller navigation have been rebuilt. It also adds several new systems and brings Netplay to eligible Libretro cores.\r\n\r\n\r\n### Before You Update\r\n\r\n- Dreamcast (Flycast): Existing save states will no longer work as of 2.0.0. Convert important save states to in-game saves before updating, or back up the `Flycast/dc` folder yourself.\r\n- Wii: A BootMii-format `keys.bin` is required.\r\n- Symbian: Install firmware in Settings first (`.ROM`;"
-    },
-    {
-     "version": "1.9.2",
-     "date": "2026-04-16",
-     "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v1.9.2/ManicEMU.v1.9.2.SideloadJIT.ipa",
-     "size": 227390683,
-     "localizedDescription": "Urgent fix for J2ME (J2meJS) save file loading error\r\nFixed the issue where Artic Base couldn't select the Australia region\r\n3DS (Azahar) adds HLE and LLE emulation accuracy options.\r\nFixed NDS crash when using Flex Skin"
-    },
-    {
-     "version": "1.9.1",
-     "date": "2026-04-15",
-     "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v1.9.1/ManicEMU.v1.9.1.SideloadJIT.ipa",
-     "size": 227362235,
-     "localizedDescription": "Heads up: v1.9.1 will corrupt save files in J2ME (J2meJS core), and we’re really sorry about that. As a temporary workaround, we suggest backing up the save file \"XXX.j2mejs.srm\" in the \"Manic EMU - Datas\" folder. We'll look into whether we can recover the save data.\r\n\r\n### JIT (iOS 26 & Earlier)\r\n\r\n- Implemented broad JIT support compatible with iOS 26 and earlier versions\r\n- Integrated support for StikDebug’s universal.js launcher (Special thanks to @Stossy11)\r\n- Added JIT support for:\r\n    - 3DS (Citra)\r\n    - Dreamcast (Flycast)\r\n    - Nintendo DS (melonDS)\r\n    - Nintendo 64 (GLideN64 RDP / mupen64plus.next  Special thanks to  @Fareblyat)\r\n    - DOS (dosbox-pure)\r\n    - PlayStation 1 (beetle-psx)\r\n    - Added setting to enable/re-enable JIT directly from the app\r\n    - Improved JIT ha"
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/com.aoshuang.manicemu.png"
-  },
-  {
-   "name": "LiveContainer",
-   "bundleIdentifier": "com.kdt.livecontainer",
-   "developerName": "LiveContainer",
-   "subtitle": "在一个 App 内运行未安装的 iOS 应用",
-   "version": "3.8.15",
-   "versionDate": "2026-12-05",
-   "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-   "size": 3073442,
-   "localizedDescription": "在一个 App 内运行未安装的 iOS 应用（独立版）。",
-   "versions": [
-    {
-     "version": "3.8.15",
-     "date": "2026-12-05",
-     "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-     "size": 3073442,
-     "localizedDescription": "**Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1)."
-    },
-    {
-     "version": "3.8.0",
-     "date": "2026-07-17",
-     "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
-     "size": 4707271,
-     "localizedDescription": "# ⚠️This build is OUTDATED. Please use [nightly version](https://github.com/LiveContainer/LiveContainer/releases/tag/nightly) instead.\r\n\r\n# LiveContainer 3.8.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (`LiveContainer+SideStore.ipa`), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n# New Features\r\n\r\n## Storage Management\r\n\r\n- Added a new storage management view with a breakdown of app bundles, containers, temporary files, app group data, tweaks, and other files. (Hidden apps' size is included in \"oth"
-    },
-    {
-     "version": "3.7.2",
-     "date": "2026-02-27",
-     "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
-     "size": 4523860,
-     "localizedDescription": "> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see [3.7.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.7.0).\r\n\r\n## Bug Fixes\r\n\r\n- Fix an issue where built-in SideStore may freeze on launch (#1158)\r\n- Fix the ipa of another LiveContainer not generating in Liv"
-    },
-    {
-     "version": "3.7.0",
-     "date": "2026-02-19",
-     "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa",
-     "size": 4521039,
-     "localizedDescription": "# LiveContainer 3.7.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> We recommend installing LiveContainer + SideStore using [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\nHappy Spring Festival / Lunar New Year! After six months of development, we’re excited to release **LiveContainer 3.7.0**. This update introduces several powerful new features, including the Launch App Shortcut, iOS 26 JIT script support, external containers, native icon generation, and more.\r\n\r\n\r\n# New Features\r\n\r\n## Launch App Shortcut\r\n\r\n> [!Note]\r\n> This feature requires LiveContainer to be"
-    },
-    {
-     "version": "3.6.1",
-     "date": "2025-08-19",
-     "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer.ipa",
-     "size": 4232092,
-     "localizedDescription": "# ⚠️This version ⚠️REQUIRES⚠️ SideStore 0.6.2+ / AltStore 2.2.1+ to install.\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.6.0 and adds the following features. For more information, please see [3.6.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.6.0).\r\n\r\n- Fixed an issue where symbol offset caches were not reset after an iOS update, causing crashes. Fixes #765 #757 #760  \r\n- Fixed a bug where window controls could appear behind the status bar if the app was terminated while in full-screen mode with the dock hidden. Fixes #742  \r\n- Fixed an issue preventing the built-in SideStore from deactivating apps. Fixes #725  \r\n- Fixed a problem where LiveContainer failed to locate certain symbols in dyld on iPad 7 running iOS 18.6. Fixes"
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/com.kdt.livecontainer.png"
-  },
-  {
-   "name": "VPS面板",
-   "bundleIdentifier": "com.xccmyvps.vpspanel",
-   "developerName": "Monika",
-   "subtitle": "VPS 中控面板（全屏壳 App）",
-   "version": "2.0.4",
-   "versionDate": "2026-12-08",
-   "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-2.0.4.ipa",
-   "size": 400268,
-   "localizedDescription": "全屏打开你的 VPS 中控面板 vps.xccmyvps.online 的原生壳 App（WKWebView），支持左右滑动前进/后退、下拉刷新、深色界面。未签名，需自签安装。",
-   "versions": [
-    {
-     "version": "2.0.4",
-     "date": "2026-12-08",
-     "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-2.0.4.ipa",
-     "size": 400268,
-     "localizedDescription": "2.0.4：启动速度——共享 WKProcessPool，App 启动时预热 WebContent 进程，首屏加载更快。未签名，需自签安装。"
-    },
-    {
-     "version": "2.0.3",
-     "date": "2026-12-04",
-     "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-2.0.3.ipa",
-     "size": 398285,
-     "localizedDescription": "2.0.3：错误页显示时回到前台自动重试，网络恢复后不用再手动点“重新加载”。未签名，需自签安装。"
-    },
-    {
-     "version": "2.0.2",
-     "date": "2026-11-30",
-     "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-2.0.2.ipa",
-     "size": 398089,
-     "localizedDescription": "2.0.2：下拉刷新改为从服务器重新加载。未签名，需自签安装。"
-    },
-    {
-     "version": "2.0.1",
-     "date": "2026-11-25",
-     "downloadURL": "https://raw.githubusercontent.com/asac123/VPSPanel-Releases/main/VPSPanel-2.0.1.ipa",
-     "size": 384258,
-     "localizedDescription": "2.0.1：顶部加载进度条加载完成后淡出（不再突然消失），并重置进度。未签名，需自签安装。"
-    },
-    {
-     "version": "2.0.0",
-     "date": "2026-11-22",
-     "downloadURL": "https://raw.githubusercontent.com/asac123/VPSPanel-Releases/main/VPSPanel-2.0.0.ipa",
-     "size": 383516,
-     "localizedDescription": "2.0.0：下拉刷新、顶部加载进度条、离线/隧道中断时显示中文错误页并可重试、系统级返回手势、Cookie 持久化（Cloudflare Access 登录保持）。未签名，需自签安装。"
-    },
-    {
-     "version": "1.0.0",
-     "date": "2026-11-14",
-     "downloadURL": "https://ipa.xccmyvps.online/files/VPSPanel-1.0.0.ipa",
-     "size": 146249,
-     "localizedDescription": "首个版本：全屏打开 vps.xccmyvps.online 的 VPS 中控面板（WKWebView 壳），支持左右滑动前进/后退、下拉刷新、深色背景。未签名，需在 AltStore/SideStore/LiveContainer 中自签安装。"
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/com.xccmyvps.vpspanel.png"
-  },
-  {
-   "name": "WQFiles",
-   "bundleIdentifier": "online.xccmyvps.ipa.kolbicz.wqfiles",
-   "developerName": "kolbicz",
-   "subtitle": "",
-   "version": "0.9.50",
-   "versionDate": "2026-12-07",
-   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
-   "size": 3618141,
-   "localizedDescription": "WQFiles",
-   "versions": [
-    {
-     "version": "0.9.50",
-     "date": "2026-12-07",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
-     "size": 3618141,
-     "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Bac"
-    },
-    {
-     "version": "0.9.40",
-     "date": "2026-12-04",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
-     "size": 2411848,
-     "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\n## New\n\n- **Compare a backup with the current data:** the **Restore …?** question has a new button"
-    },
-    {
-     "version": "0.9.32",
-     "date": "2026-11-30",
-     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-     "size": 2368670,
-     "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\n## New\n\n- **Back up App Groups:** many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see [#78](https://github.c"
-    }
-   ],
-   "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/WQFiles.png"
-  },
-  {
-   "name": "Delta",
-   "bundleIdentifier": "online.xccmyvps.ipa.rileytestut.delta",
-   "developerName": "RileyTestut",
-   "subtitle": "",
-   "version": "1.6",
-   "versionDate": "2024-07-11",
-   "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
-   "size": 87734964,
-   "localizedDescription": "Delta",
-   "versions": [
-    {
-     "version": "1.6",
-     "date": "2024-07-11",
-     "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
-     "size": 87734964,
-     "localizedDescription": "## New\r\n\r\nApp Icon\r\n* Brand new legally-compliant app icon (thanks Caroline Moore!)\r\n* Includes alternative app icons designed by community members:\r\n* \"Halogenide\" by Sebastiaan de With\r\n* \"Ketchup\" by Ben McCarthy\r\n* \"Microchip\" by Sean Fletcher\r\n\r\niPad Support\r\n* Play games full screen on iPad's beautiful display\r\n* Brand new controller skins designed specifically for iPad (thanks Caroline Moore!)\r\n* Supports multiple windows in Stage Manager and Split View\r\n* Automatically pauses games when switching windows (optional)\r\n\r\nHandoff\r\n* Seamlessly switch between iPhone and iPad\r\n* Continues playing exactly where you left off\r\n* Also supports Delta on Apple Silicon Macs via Mac App Store\r\n\r\nmelonDS 0.9.5\r\n* Improves DS game compatibility & performance\r\n* BIOS files are now optional!\r\n* Supp"
-    },
-    {
-     "version": "1.4",
-     "date": "2023-02-28",
-     "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.4/Delta_1_4.ipa",
-     "size": 46299474,
-     "localizedDescription": "**Full Changelog**: https://github.com/rileytestut/Delta/compare/1.3.1...v1.4"
-    },
-    {
-     "version": "1.3.2",
-     "date": "2022-10-18",
-     "downloadURL": "https://github.com/rileytestut/Delta/releases/download/1.3.2/Delta_1_3_2.ipa",
-     "size": 19742740,
-     "localizedDescription": "**Full Changelog**: https://github.com/rileytestut/Delta/compare/1.3.1...1.3.2"
-    },
-    {
-     "version": "1.3.1",
-     "date": "2021-12-02",
-     "downloadURL": "https://github.com/rileytestut/Delta/releases/download/1.3.1/Delta_1_3_1.ipa",
-     "size": 19739373,
-     "localizedDescription": "Delta"
-    }
-   ],
-   "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/Delta.png"
-  },
-  {
-   "name": "DolphiniOS",
-   "bundleIdentifier": "online.xccmyvps.ipa.oatmealdome.dolphin-ios",
-   "developerName": "OatmealDome",
-   "subtitle": "",
-   "version": "5.0.0b6",
-   "versionDate": "2026-06-20",
-   "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
-   "size": 17963367,
-   "localizedDescription": "DolphiniOS",
-   "versions": [
-    {
-     "version": "5.0.0b6",
-     "date": "2026-06-20",
-     "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
-     "size": 17963367,
-     "localizedDescription": "* Fixed JIT support on A13/A14/M1 devices running iOS 27 beta. (@CelloSerenity)\r\n* Fixed wrong app version number introduced in 5.0.0b5. (@CelloSerenity)\r\n\r\nThe next update will be sometime after the next official Dolphin release. It will include a core update.\r\n\r\n**Full Changelog**: https://github.com/OatmealDome/dolphin-ios/compare/v5.0.0b5...v5.0.0b6"
-    },
-    {
-     "version": "5.0.0b5",
-     "date": "2026-06-16",
-     "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b5/Non-Jailbroken.ipa",
-     "size": 17963147,
-     "localizedDescription": "* Fixed TXM check for non-jailbroken devices running iOS 26.6 or newer. (thanks @StephenDev0)\r\n  * iOS 27 is still broken and requires additional work.\r\n\r\nThe next update will be sometime after the next official Dolphin release. It will include a core update.\r\n\r\n**Full Changelog**: https://github.com/OatmealDome/dolphin-ios/compare/v5.0.0b4...v5.0.0b5"
-    },
-    {
-     "version": "5.0.0b4",
-     "date": "2025-10-23",
-     "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b4/Non-Jailbroken.ipa",
-     "size": 17963622,
-     "localizedDescription": "**[StikDebug](https://apps.apple.com/us/app/stikdebug/id6744045754) version 2.3.0 or newer is required on iOS 26 devices.** LiveContainer will also require some additional setup.\r\n\r\n* Fixed a crash when using JIT on devices running iOS 26 with an A12, A13, A14, or M1 chip.\r\n* Added additional JIT information to the Debug menu to assist in debugging problems.\r\n\r\n**Full Changelog**: https://github.com/OatmealDome/dolphin-ios/compare/v5.0.0b3...v5.0.0b4"
-    },
-    {
-     "version": "5.0.0b3",
-     "date": "2025-10-18",
-     "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b3/Non-Jailbroken.ipa",
-     "size": 17963458,
-     "localizedDescription": "**[StikDebug](https://apps.apple.com/us/app/stikdebug/id6744045754) version 2.3.0 or newer is required on iOS 26 devices.** LiveContainer will also require some additional setup.\r\n\r\n* Added support for the Skylanders Portal of Power in Skylanders games for the Wii, courtesy of @deReeperJosh.\r\n  * Enable \"Emulate Skylander Portal\" in Settings -> Config -> Wii and select \"Skylanders Portal\" in the in-game menu to load a figure.\r\n* Fixed an issue where devices with an A15+ or M2+ chip running iOS 17 or 18 would crash when starting a game in JIT mode.\r\n* Fixed an issue where \"vm_map\" errors would randomly occur.\r\n\r\n**Full Changelog**: https://github.com/OatmealDome/dolphin-ios/compare/v5.0.0b2...v5.0.0b3"
-    },
-    {
-     "version": "5.0.0b2",
-     "date": "2025-10-13",
-     "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b2/Non-Jailbroken.ipa",
-     "size": 17958160,
-     "localizedDescription": "**[StikDebug](https://apps.apple.com/us/app/stikdebug/id6744045754) version 2.3.0 or newer is required on iOS 26 devices.** LiveContainer will also require some additional setup.\r\n\r\n* Fixed an issue where some controller options would be incorrectly disabled.\r\n* Fixed an issue where there was a typo in text pertaining to \"memory size\" overrides.\r\n* Added additional alerts to help debug a crash on some devices running iOS 18 and older.\r\n\r\n**Full Changelog**: https://github.com/OatmealDome/dolphin-ios/compare/v5.0.0b1...v5.0.0b2"
-    }
-   ],
-   "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/DolphiniOS.png"
-  },
-  {
-   "name": "Roam Control",
-   "bundleIdentifier": "online.xccmyvps.ipa.seanhowarthdev.roam-control",
-   "developerName": "seanhowarthdev",
-   "subtitle": "自定义 iPhone 上报位置，支持独立侧载",
-   "version": "0.9.9",
-   "versionDate": "2026-10-20",
-   "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
-   "size": 4627321,
-   "localizedDescription": "Roam Control 0.9.9（Build 105）——自选、测试并移动 iPhone 上报的位置。需 iOS 27+ 与开发者模式，本地配对需 LocalDevVPN；未签名 IPA，用 SideStore 等工具签名安装，LiveContainer 内首次启动前开启 Fix Local Notifications。",
-   "versions": [
-    {
-     "version": "0.9.9",
-     "date": "2026-10-20",
-     "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
-     "size": 4627321,
-     "localizedDescription": "<!-- roam-control-distribution-update -->\n\n> [!IMPORTANT]\n> **Distribution update - 25 November 2026**\n>\n> Roam Control was released on the App Store on 24 November 2026. Following a subsequent re-evaluation by Apple, App Store and TestFlight availability have been disabled.\n>\n> The original [Roam Control 0.9.9 (Build 105)](https://github.com/seanhowarthdev/Roam-Control/releases/tag/v0.9.9) IPA is available again for independent sideloading. This is an existing release, not a new update.\n>\n> Apple has been contacted and clarification is pending.\n>\n> **Do not unnecessarily delete or uninstall your existing Roam Control installation.** Migration to the App Store remains suspended.\n>\n> Existing users are encouraged to create a backup through **Settings > Backup & Restore**, where supported, a"
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/online.xccmyvps.ipa.seanhowarthdev.roam-control.png"
-  },
-  {
-   "name": "Brogue CE 中文版",
-   "bundleIdentifier": "com.broguece.ios-zh",
-   "developerName": "Brogue CE 中文版",
-   "subtitle": "",
-   "version": "7.2",
-   "versionDate": "2026-12-07",
-   "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
-   "size": 1501595,
-   "localizedDescription": "回合制 Roguelike 地牢探险游戏，全中文版；关键名字中英对照，边玩边学英文。仅 iPhone 横屏，未签名，需自签安装。",
-   "versions": [
-    {
-     "version": "7.2",
-     "date": "2026-12-07",
-     "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
-     "size": 1501595,
-     "localizedDescription": "## v7.2\r\n\r\n### 修复\r\n- 修物品名缓冲区溢出：中文物品名（中英对照 + 符文后缀 + 玩家刻字）很长时，旧代码会把名字写出调用方 79/100 字节的缓冲，可能闪退。现全部写入加界，超长名字截断显示，不再写穿。\r\n- 修符文名相关两处小溢出（怪物类别名前缀、符文名缓冲加大并加界）。\r\n- 修钥匙类物品名被当作格式化串传入的小 bug（名字含 % 时会读错参数）。\r\n\r\n### v7.1 的内容\r\n- 修 iPhone 触屏无反应：触摸改由 SKViewPort 直接接管，不再依赖响应链。\r\n\r\n### 安装\r\n未签名 .ipa，下载后用 SideStore / AltStore 自签安装（免费 Apple ID，7 天有效），方法见 README-自签安装说明.txt。"
-    },
-    {
-     "version": "1.15.1-ios-zh1",
-     "date": "2026-12-01",
-     "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
-     "size": 1502796,
-     "localizedDescription": "Brogue CE 1.15.1 的 iPhone 中文版。\r\n- 全中文，3526 处翻译；关键名字中英对照，边玩边学英文。\r\n- 仅 iPhone、仅横屏，iOS 15.0+。\r\n- 本包是未签名的 .ipa，需要自己签名才能装（免费 Apple ID 自签即可，7 天有效），安装方法见仓库 README 和 README-自签安装说明.txt。\r\n- v6.1：中文正常显示，攻击怪物闪退已修复。"
-    }
-   ],
-   "iconURL": "https://ipa.xccmyvps.online/icons/com.broguece.ios-zh.png"
-  },
-  {
-   "name": "WCLab",
-   "bundleIdentifier": "com.huami.wclab",
-   "developerName": "huami1314",
-   "subtitle": "微信实验室：开关微信灰度实验",
-   "version": "1.0.4",
-   "versionDate": "2026-12-07",
-   "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
-   "size": 993354,
-   "localizedDescription": "在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱。",
-   "versions": [
-    {
-     "version": "1.0.4",
-     "date": "2026-12-07",
-     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
-     "size": 993354,
-     "localizedDescription": "- 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n- 优化：换启动图时可以从相册或「文件」选图\n- 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮\n\n"
-    },
-    {
-     "version": "1.0.3",
-     "date": "2026-12-06",
-     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.3/WCLab_1.0.3.ipa",
-     "size": 835208,
-     "localizedDescription": "- 新增：首页加号菜单排序，拖动调整顺序，可以隐藏不用的项，也可以加入我的二维码、我的收藏、朋友圈、我的相册、支付、表情商店、写笔记、群发助手、面对面建群、雷达加朋友、摇一摇、附近的人、游戏\n- 新增：巨魔版 .tipa，直接读写微信容器、不受系统版本限制，最低 iOS 16\n- 新增：通知铃声替换，列出微信铃声，可试听、换成自选音频、一键还原\n- 新增：启动图替换，预览当前启动图，可换成自选图片、一键还原\n- 新增：首次启动的安装与兼容引导，按安装方式说明支持哪些系统\n\n"
-    },
-    {
-     "version": "1.0.2",
-     "date": "2026-12-06",
-     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.2/WCLab_1.0.2.ipa",
-     "size": 575001,
-     "localizedDescription": "- 修复：重装或更新过微信后定位不到账号\n\n"
-    },
-    {
-     "version": "1.0.0",
-     "date": "2026-12-06",
-     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.0/WCLab_1.0.0.ipa",
-     "size": 561265,
-     "localizedDescription": "WCLab v1.0.0"
-    }
-   ],
-   "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/WCLab.png"
-  },
-  {
-   "name": "WCDuoGlass",
-   "bundleIdentifier": "com.example.wcduoglass",
-   "developerName": "PIE-xu",
-   "subtitle": "微信液态玻璃开关（非 Duo 直板机）",
-   "version": "1.0.2",
-   "versionDate": "2026-12-07",
-   "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.2/WCDuoGlass-1.0.2.ipa",
-   "size": 677731,
-   "localizedDescription": "在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃界面。不注入、不重签、不越狱。",
-   "versions": [
-    {
-     "version": "1.0.2",
-     "date": "2026-12-07",
-     "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.2/WCDuoGlass-1.0.2.ipa",
-     "size": 677731,
-     "localizedDescription": "> [!CAUTION]\n> **只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。**\n> 其他机型、iOS 版本、微信版本**均未测试**。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。\n> **使用造成的任何后果由使用者自行承担，作者不承担任何责任。**\n\n## 这是什么\n\n在**非 iPhone Duo 的直板机**上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。\n**不注入 dylib、不重签微信、不越狱** —— 只改微信自己留在本地的实验缓存文件。\n\n往 `<微信 Data 容器>/Library/WechatPrivate/<MD5(用户名)>/mmexpt/` 下的\n`exptappkey.cache` / `exptappitem.cache` 各插入一条 `clicfg_ios26_redesign_enabled` 条目，\n让微信读到自己「被下发」了这个实验。\n\n## 下载\n\n| 文件 | 说明 |\n|---|---|\n| `WCDuoGlass-1.0.2.ipa` | 662 KB，arm64，ad-hoc 签名，**已内嵌 App Group entitlement** |\n\nSHA256：`0dbbe0cf193bdc55a9edf3eafed46b0a6fb2eec04bf9b979c263b193f754a999`\n\n## 安装\n\n1. 用 **AltStore / SideStore / Sideloadly** 侧载 `WCDuoGlass-1.0.2.ipa`。\n2. 签名时**必须保留 App Groups 能力**。AltStore / SideStore 自动处理；Sideloadly 需勾选保留 entitlements。\n\n## 使用\n\n"
-    },
-    {
-     "version": "1.0.0",
-     "date": "2026-12-05",
-     "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.0/WCDuoGlass-1.0.1.ipa",
-     "size": 186576,
-     "localizedDescription": "> [!CAUTION]\n> **只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。**\n> 其他机型、iOS 版本、微信版本**均未测试**。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。\n> **使用造成的任何后果由使用者自行承担，作者不承担任何责任。**\n\n## 这是什么\n\n在**非 iPhone Duo 的直板机**上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。\n**不注入 dylib、不重签微信、不越狱** —— 只改微信自己留在本地的实验缓存文件。\n\n往 `<微信 Data 容器>/Library/Caches/<MD5(用户名)>/mmexpt/` 下的\n`exptappkey.cache` / `exptappitem.cache` 各插入一条 `clicfg_ios26_redesign_enabled` 条目，\n让微信读到自己「被下发」了这个实验。\n\n## 下载\n\n| 文件 | 说明 |\n|---|---|\n| `WCDuoGlass-1.0.1.ipa` | 182 KB，arm64，ad-hoc 签名，**已内嵌 App Group entitlement** |\n\n## 安装\n\n1. 用 **AltStore / SideStore / Sideloadly** 侧载 `WCDuoGlass-1.0.1.ipa`。\n2. 签名时**必须保留 App Groups 能力**。AltStore / SideStore 自动处理；Sideloadly 需勾选保留 entitlements。\n\n## 使用\n\n1. **完全退出微信**（上滑清掉后台）—— 微信运行时会把内存里的实验表写回磁盘，覆盖你的修改。\n2. 「诊断」页 →「检测沙盒能力」，确认返回 handle "
-    }
-   ],
-   "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/WCDuoGlass.png"
-  },
-  {
-   "name": "XMGO",
-   "bundleIdentifier": "com.xmgo.player",
-   "developerName": "juzinailao",
-   "subtitle": "第三方喜马拉雅免费听书，跳过广告直接听",
-   "version": "0.1.0",
-   "versionDate": "2026-12-08",
-   "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
-   "size": 27988910,
-   "localizedDescription": "独立的 iOS 音频客户端，基于 XMPlus 开源源码。内容发现、搜索、书架、收听历史和离线下载。跳过广告过程，直接听书。",
-   "versions": [
-    {
-     "version": "0.1.0",
-     "date": "2026-12-08",
-     "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
-     "size": 27988910,
-     "localizedDescription": "# XMGO 0.1.0（Build 7）\n\nXMGO 是一个独立的 iOS 音频客户端，基于 XMPlus 开源源码。提供内容发现、搜索、书架、收听历史和离线下载。\n\n- iOS 26 支持原生 Liquid Glass，较早系统使用兼容材质。支持亮色、暗色及跟随系统。\n- 底部导航保留首页、搜索和书架。点击首页头像可打开个人侧栏，页面随横向拖动联动。\n- 统一榜单、分类、播放器、下载、偏好设置和弹层的视觉样式。\n\n## 下载与安装\n\n下载 **XMGO.ipa**。此为 arm64 真机版，最低支持 iOS 15.0。IPA 未包含开发者签名，安装时请使用支持 IPA 自签的工具及你自己的签名。**XMGO.ipa.sha256** 用于核对下载完整性。\n\n源码采用 AGPL-3.0-or-later，第三方内容保留各自的许可。应用内可通过「关于 → 开源许可证」查看署名。\n"
-    }
-   ],
-   "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/XMGO.png"
-  }
- ]
+  ]
 }
