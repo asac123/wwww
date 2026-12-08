@@ -775,6 +775,188 @@
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/XMGO.png"
+    },
+    {
+      "name": "Pocketfin",
+      "bundleIdentifier": "com.shotnine.pocketfin",
+      "developerName": "shotnine",
+      "subtitle": "在 iPhone 上跑 Jellyfin 兼容媒体服务器",
+      "version": "1.0.2",
+      "versionDate": "2026-12-08",
+      "downloadURL": "https://github.com/shotnine/pocketfin/releases/download/v1.0.2/Pocketfin-1.0.2.ipa",
+      "size": 3477244,
+      "localizedDescription": "在 iPhone 上运行的 Jellyfin 兼容媒体服务器（需侧载），手机里的影片可直接在 Jellyfin 客户端上播放。",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/shotnine/pocketfin/releases/download/v1.0.2/Pocketfin-1.0.2.ipa",
+          "size": 3477244,
+          "localizedDescription": "- New per-device option to fit vertical videos on TVs that stretch them (e.g. Samsung Tizen). Devices with it on get a 16:9 H.264 copy of portrait and square videos, with black bars at the sides. The copy is made once on the phone and cached.\n"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/shotnine/pocketfin/releases/download/v1.0.1/Pocketfin-1.0.1.ipa",
+          "size": 3389260,
+          "localizedDescription": "**Fixed in 1.0.1**\n\n- Vertical videos recorded on a phone are no longer stretched. Pocketfin now reports them at the size they're shown (for example 1080×1920, 9:16) instead of the landscape size they're stored at. Their thumbnails keep the portrait shape too.\n- Pocketfin re-reads your files once after updating so existing videos are fixed. On a big library the first scan takes a little longer.\n"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/shotnine/pocketfin/releases/download/v1.0.0/Pocketfin-1.0.0.ipa",
+          "size": 3384700,
+          "localizedDescription": "**First release**\n\n- Runs a Jellyfin-compatible server on your iPhone. Add it in a Jellyfin app with the address shown in Pocketfin (port 8096).\n- Copy media with the Files app → On My iPhone → Pocketfin, into the Movies, Shows, Music or Videos folders.\n- Direct play only (no transcoding). External subtitles, resume points, watched status, favourites, Next Up.\n- Turn on \"Keep running in background\" to keep serving with the screen off (uses more battery).\n- Default sign-in is `admin` with no password. Set a password in the app.\n\nNot yet tested with every Jellyfin client. If an app can't connect or play, open an issue with the client name and what the Activity list in Pocketfin shows.\n"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/Pocketfin.png"
+    },
+    {
+      "name": "SteveCFDNS",
+      "bundleIdentifier": "com.surgeee.stevecfdns",
+      "developerName": "zxfccmm4",
+      "subtitle": "原生 iOS Cloudflare 管理客户端：DNS、SSL、规则、流量分析",
+      "version": "1.1.1",
+      "versionDate": "2026-12-08",
+      "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.1/SteveCFDNS_v1.1.1_b8.ipa",
+      "size": 20049755,
+      "localizedDescription": "原生 iOS / iPadOS Cloudflare 管理客户端：DNS 记录、SSL/TLS、规则、流量分析、Workers / Pages / D1 / KV / R2 与小组件、AI 助手。未签名，需自签安装。",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.1/SteveCFDNS_v1.1.1_b8.ipa",
+          "size": 20049755,
+          "localizedDescription": "## SteveCFDNS v1.1.1 (Build 8)\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.2.0`**：macOS 输入框切换为原生 AppKit `NSTextView` 多行编辑器，彻底修复中文 IME 组合态误提交、发送后草稿残留与 `⌘ + Return` 换行问题，支持自定义 `Return` / `⌘ + Return` 发送快捷键、剪贴板图片/文件粘贴与长文本自动转附件；新增 4 套 Cloudflare 运维对话模板、双端原生 `Speech` 语音输入（含 5 语种麦克风与语音识别权限说明）、macOS 助手偏好设置内置 HTTP/SSE MCP 客户端、ImageIO 图片归一化与 EXIF/GPS 隐私脱敏、PDF 导入、iOS `PhotosPicker`、按会话持久化草稿附件、非视觉模型发图护栏、15 分钟长推理流式超时、单条回复与整段对话 PNG 图片导出、macOS 快捷操作（`⌘N` / `⌘K` / `⌘.` / `⌘⇧C`），并修复 macOS Private Cloud Compute 权限检测。\n- **全项目 5 语种完整本地化（简体中文 · 繁體中文 · English · 日本語 · 한국어）**：将 iOS、macOS、桌面小组件、快捷指令、云平台工作区、告警中心、跨账户总览、配置快照备份、本地 MCP 设置及 AI 审批卡片中的全部硬编码中文重构为现代 `String(localized:)` / `LocalizedStringResource` 规范英文 Key，补全并校验主工程 `Localizable.xcstrings` 全部 838 条活跃词条及账户免费额度小组件 6 条词条的 5 语种翻译。\n\n---\n\n- **Upgraded to `As"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.0/SteveCFDNS_v1.1.0_b7.ipa",
+          "size": 19769294,
+          "localizedDescription": "## SteveCFDNS v1.1.0 (Build 7)\n\n### 更新内容 / What's New\n- **Cloudflare 开发者平台工作区（iOS & macOS）**：双端新增「云平台」入口，覆盖账户免费额度仪表盘（Workers / D1 / Durable Objects 20:1 WebSocket 计费核算）、Workers 完整详情管理（Bindings / Cron / Custom Domains / Routes / 部署历史 / 实时 Tail / 删除）、D1 SQL 控制台、Workers KV 前缀搜索与键值编辑、R2 存储桶、Durable Objects、Cloudflare Pages（重试与回滚）、WAE SQL 控制台、Turnstile 与 Zero Trust Access。\n- **AI 运维助手升级**：工具扩展至 14 个只读工具 + 11 个内联审批写工具、3 个端侧 `FoundationModels` 工具及第 9 套内置 Skill（账户免费额度与平台资源巡检）；新增实时工作区上下文感知、作用域优先跨会话记忆、输入栏 `+` 一键附带域名快照/最近错误日志分析、1 小时免审批实时徽章与收回、Cloudflare 专属改写动作及 Markdown 代码块直达操作（`wirefilter` / `sql` / `wae`）。\n- **macOS 26 Tahoe 界面优化**：侧边栏重构为可折叠的「观测与全局」「计算与边缘存储」「安全与零信任」分组并显示 AI 状态点与本地 MCP 指示；`⌘K` 升级为涵盖域名、云平台与快捷动作的统一命令面板；补齐 AI 与平台上下文检查器、Liquid Glass 平台顶栏（含 `⌘R` 刷新与一键 AI 巡检）、D1/KV 原生双栏 `HSplitView` 工作台，并"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.5/SteveCFDNS_v1.0.5_b6.ipa",
+          "size": 18916441,
+          "localizedDescription": "## SteveCFDNS v1.0.5 (Build 6)\n\n### 更新内容 / What's New\n- **iOS AI 助手底部交互优化**：在 iOS 紧凑宽度下切换到 AI 助手标签页时保持启用 `.assistantBottomAccessory` 悬浮胶囊输入框，并将快捷技能条置顶显示；点击胶囊或待审批卡片时按需展开完整输入面板。\n\n### 安装包 / Packages\n| 平台 | 文件 | 大小 |\n| :--- | :--- | :--- |\n| iOS / iPadOS | SteveCFDNS_v1.0.5_b6.ipa | 18.0 MB |\n| macOS | SteveCFDNS_v1.0.5_b6.dmg | 21.7 MB |\n\n- iOS: 未签名 IPA（`arm64`），需 TrollStore / AltStore / SideStore / Sideloadly 安装\n- macOS: macOS 应用 DMG，未公证，首次打开需右键 → 打开\n\n### SHA-256\n```\n12de36565ca526d749b7ce9a90cd40c9e3c5582162d53259b1c468eea5552849  SteveCFDNS_v1.0.5_b6.ipa\n050b5c26e112ac563c7e4c2df920aa3e75cadf703367414b259abd8f12c63c70  SteveCFDNS_v1.0.5_b6.dmg\n```\n"
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.4/SteveCFDNS_v1.0.4_b5.ipa",
+          "size": 21369191,
+          "localizedDescription": "## SteveCFDNS v1.0.4 (Build 5)\n\n### 更新内容 / What's New\n- **升级至 `AssistantKit v0.1.0`**：将 AI 助手引擎与 SwiftUI 工作区依赖锁定至正式版 [`AssistantKit v0.1.0`](https://github.com/zxfccmm4/AssistantKit/releases/tag/v0.1.0)，完整集成双端原生助手界面（包括 `AssistantIOSCopilotSheet`、`AssistantMacSidebar`、`AssistantMacProvidersSheet`、`AssistantMacSkillsSheet`、`AssistantTranscriptView` 与 `UnifiedComposerView`）\n- **Magpie 与本地服务商交互优化**：为 Magpie 与本地 Ollama 服务商提供可选 API Key 输入框及显隐切换按钮，同时保留免配置默认回退体验\n- **完整 5 语种本地化**：内置 `AssistantKit` 与 `AssistantUI` 完整的简体中文、繁體中文、English、日本語、한국어 本地化词条\n\n### 安装包 / Packages\n| 平台 | 文件 | 大小 |\n| :--- | :--- | :--- |\n| iOS / iPadOS | SteveCFDNS_v1.0.4_b5.ipa | 20.4 MB |\n| macOS | SteveCFDNS_v1.0.4_b5.dmg | 29.2 MB |\n\n- iOS: 未签名 IPA（`arm64`），需 TrollStore / AltStore / SideStore / Sideloadly 安装\n- macOS: Ad-hoc 签"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.0.3/SteveCFDNS_v1.0.3_b4.ipa",
+          "size": 20846238,
+          "localizedDescription": "## SteveCFDNS v1.0.3 (Build 4)\n\n### 更新内容 / What's New\n- **全面切换至 AssistantKit AI 工作区**：使用 [`AssistantKit`](https://github.com/zxfccmm4/AssistantKit)（`AssistantKit` + `AssistantUI`）替换 macOS 与 iOS/iPadOS 原有自研 AI 助手引擎与界面，带来更平滑的流式输出、滚动上下文压缩、Ask / Agent 双模式切换、调用链 Trace 视图、多类型附件以及粒子消散动效\n- **Cloudflare 工具集与分级风险审批**：全部 14 个 Cloudflare 运维工具（8 个只读查询 + 6 个写操作）迁移至 `AssistantTool` 协议，支持结构化风险评级（修改 / 高风险破坏性）、输入框内联审批卡片与会话级 1 小时临时信任授权\n- **完整保留 Skills、域名范围与端侧智能**：保留全部 8 套内置 Cloudflare Skills（支持 `SKILL.md` 导入与渐进加载）、按对话隔离的域名/账户范围筛选胶囊、Apple 智能端侧与私有云计算工具以及独立的 AI 日志摘要功能\n- **统一设置页与底部悬浮入口**：iOS 设置页与 macOS AI 设置页切换至 `AssistantUI` 服务商与 Skills 管理界面，iOS 26.1+ 适配 `.assistantBottomAccessory` 悬浮快捷输入条\n\n### 安装包 / Packages\n| 平台 | 文件 | 大小 |\n| :--- | :--- | :--- |\n| iOS / iPadOS | SteveCFDNS_v1.0.3_b4.ipa | 19.9 MB |\n| macOS |"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/SteveCFDNS.png"
+    },
+    {
+      "name": "EmuPC",
+      "bundleIdentifier": "io.github.emupc.EmuPC",
+      "developerName": "yabdelsa2862-lab",
+      "subtitle": "在 iPhone/iPad 上玩你拥有的 Windows 游戏",
+      "version": "2.0.9",
+      "versionDate": "2026-12-08",
+      "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
+      "size": 181372560,
+      "localizedDescription": "免费开源的 PC/Windows 模拟器，在 iPhone 和 iPad 上运行 Steam、GOG、Epic 等平台的 Windows 游戏，DirectX 9-12 经 Metal 渲染，无需越狱，自签安装。需要 JIT（可用 StikDebug 或内置助手开启）。",
+      "versions": [
+        {
+          "version": "2.0.9",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
+          "size": 181372560,
+          "localizedDescription": "## New in 2.0.9\n\n- **Mods:** a new **Mods** tab finds mods for the games in your library on Thunderstore, the Hollow Knight community's mod list and Steam Workshop. **Get** adds a mod and everything it needs, such as BepInEx. Turn mods on and off or remove them, and the game's own files come back. Adult and outdated mods are hidden, and Hollow Knight files are checked against the list's checksums.\n- **Your own mod files:** add a .zip, .7z, .dll or folder to any game (Game details › Mods, or the Mods tab). EmuPC puts it in the right folder and keeps any file it replaces.\n- **Play with friends:** import a profile code from r2modman or the Thunderstore Mod Manager (Export profile as code) to get the same mods, versions and settings as your friend.\n- **With a controller:** Mods is on the Home "
+        },
+        {
+          "version": "2.0.8",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.8/EmuPC-2.0.8.ipa",
+          "size": 180713213,
+          "localizedDescription": "## New in 2.0.8\n\n- **Amazon Games (Prime Gaming):** sign in with your Amazon account in Settings › Amazon Games, then download, update, repair and start your Amazon games, including Prime Gaming claims. EmuPC gives each game what the Amazon Games app normally would, so there's no Amazon launcher to install. This is new: if a game doesn't download or start, please open an issue with the log.\n- **Controllers in SDL games (such as Hades):** SDL2 and SDL3 games now see your controller. SDL's raw-input mode was skipping EmuPC's pads (#3). If a game needs the old behaviour, add `env.SDL_JOYSTICK_RAWINPUT = 1` to its settings.\n- **Player reports:** a game's details page shows how it runs for other players. **Report how it runs** opens a short GitHub form with the game, your result, your device mo"
+        },
+        {
+          "version": "2.0.7",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.7/EmuPC-2.0.7.ipa",
+          "size": 180406763,
+          "localizedDescription": "32-bit controller fix and Steam Families labels.\n\n### New\n- **Steam Families labels** in **Download games**: games lent by a family member show a **Family** badge on their card, and their page explains Steam's family rules (one person plays a shared game at a time).\n\n### Fixed\n- **Controllers missing in 32-bit `XInput1_4` games such as Hades (#3)**: rebuilt the 32-bit `XInput` DLLs (`xinput1_4.dll`, `xinput1_1.dll`, `xinput1_2.dll`, `xinputuap.dll`) and `arm64ec` `xinputuap.dll` with EmuPC's iOS controller bridge. 32-bit games that load `XInput1_4.dll` now detect controllers out of the box without needing a `WINEDLLOVERRIDES` config line.\n\nAlready on an earlier EmuPC 2.0 build? Install **2.0.7** over it, or update from the AltStore / SideStore source (`https://yabdelsa2862-lab.github.io/Em"
+        },
+        {
+          "version": "2.0.6",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.6/EmuPC-2.0.6.ipa",
+          "size": 180394704,
+          "localizedDescription": "A fix for JIT inside LiveContainer.\n\n**Fixed**\n- **StikDebug showed as \"Not detected\" inside LiveContainer** (#12), which left no way to enable JIT there (2.0.4 and 2.0.5). Inside LiveContainer, iOS can't tell EmuPC whether StikDebug is installed, so EmuPC now offers StikDebug there again, and Settings › JIT shows **Can't check in LiveContainer**. If StikDebug isn't installed, EmuPC still says so when you tap it.\n\nAlready on EmuPC 2.0.5? Install 2.0.6 over it, or update from the AltStore / SideStore source. Your games and settings stay.\n"
+        },
+        {
+          "version": "2.0.5",
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.5/EmuPC-2.0.5.ipa",
+          "size": 180394770,
+          "localizedDescription": "Controller and memory fixes reported by players.\n\n**New**\n- **PlayStation controller (HID)** in a game's **Controls › Controller** (#9): a PlayStation pad reaches the game as a DualSense it reads directly. Use it for games that miss the pad as an Xbox controller, like many Unity games. Other pads stay on XInput.\n\n**Fixed**\n- Older builds could repeat the same line in a game's settings several times. EmuPC now removes the repeats.\n- Programs with their own code generator (Xbyak, asmjit) that stop with \"can't protect\" (#11): add `env.MADEIRA_X64_RWX_PLAIN = 1` to the game's config (**Game details › Advanced › This game's config**).\n- When a game's large fixed memory reservation fails (#10), the log now says why and what is in the way.\n\nAlready on EmuPC 2.0.4? Install 2.0.5 over it, or update"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/EmuPC.png"
+    },
+    {
+      "name": "iDesk",
+      "bundleIdentifier": "dev.kryvanta.idesk",
+      "developerName": "Kryvanta",
+      "subtitle": "iPhone/iPad 桌面模式：外接显示器上用窗口、浏览器和文件",
+      "version": "0.7.3",
+      "versionDate": "2026-12-08",
+      "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.3/iDesk-0.7.3.ipa",
+      "size": 10960270,
+      "localizedDescription": "iPhone 和 iPad 的桌面模式：在外接显示器或浏览器里使用可移动窗口、浏览器、文件和小组件，还能直接运行 IPA 应用，无需越狱。",
+      "versions": [
+        {
+          "version": "0.7.3",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.3/iDesk-0.7.3.ipa",
+          "size": 10960270,
+          "localizedDescription": "## What's Changed\n\n- feat(input): add auto-keyboard trigger, taskbar toggle, and clean codebase\n\n## Install\n\n1. Download **iDesk-0.7.3.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.3.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sang HDMI/DisplayPort, hoặc bấm **Laptop** để mở trong trình duyệt qua Wi-Fi.\n\nChạy app iOS bên trong iDesk: xem [Chạy IPA App](https://github.com/Kryvanta/iDesk/blob/main/README.vi.md#chạy-ipa-app).\n\n## 安装\n\n1. 下载下"
+        },
+        {
+          "version": "0.7.2",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.2/iDesk-0.7.2.ipa",
+          "size": 10950713,
+          "localizedDescription": "## What's Changed\n\n- refactor: remove test artifacts, deduplicate shared helpers, and harden guest runtime\n- feat(i18n): add Simplified Chinese (zh-Hans) localization\n\n## Install\n\n1. Download **iDesk-0.7.2.ipa** below. It is unsigned.\n2. Open it in a signing app (ESign, Feather, Scarlet, etc.), sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [iOS apps from IPA files](https://github.com/Kryvanta/iDesk#ios-apps-from-ipa-files).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.2.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký (ESign, Feather, Scarlet...), ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sang HDMI/DisplayPort, hoặc bấm **Laptop** để mở trong trình duyệt "
+        },
+        {
+          "version": "0.7.1",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.1/iDesk-0.7.1.ipa",
+          "size": 10920889,
+          "localizedDescription": "## What's Changed\n\n- chore: optimize codebase, remove dead files, and bump to 0.7.1\n\n## Install\n\n1. Download **iDesk-0.7.1.ipa** below. It is unsigned.\n2. Open it in a signing app (ESign, Feather, Scarlet, etc.), sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [iOS apps from IPA files](https://github.com/Kryvanta/iDesk#ios-apps-from-ipa-files).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.1.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký (ESign, Feather, Scarlet...), ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sang HDMI/DisplayPort, hoặc bấm **Laptop** để mở trong trình duyệt qua Wi-Fi.\n\nChạy app iOS bên trong iDesk: xem [App iOS từ file IPA](https://github."
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.0/iDesk-0.7.0.ipa",
+          "size": 10913389,
+          "localizedDescription": "## What's Changed\n\n- feat(desktop): add H.264 60fps Laptop Mode, SFTP manager, and saved workspaces\n\n## Install\n\n1. Download **iDesk-0.7.0.ipa** below. It is unsigned.\n2. Open it in a signing app (ESign, Feather, Scarlet, etc.), sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [iOS apps from IPA files](https://github.com/Kryvanta/iDesk#ios-apps-from-ipa-files).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.0.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký (ESign, Feather, Scarlet...), ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sang HDMI/DisplayPort, hoặc bấm **Laptop** để mở trong trình duyệt qua Wi-Fi.\n\nChạy app iOS bên trong iDesk: xem [App iOS từ file IPA]"
+        },
+        {
+          "version": "0.6.11",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.6.11/iDesk-0.6.11.ipa",
+          "size": 10804817,
+          "localizedDescription": "## What's Changed\n\n- docs: align README structure, bug report template, and release note links\n- fix(i18n): add Vietnamese translation for Calendar\n- ci(release): include commit changelog in unified release notes\n\n## Install\n\n1. Download **iDesk-0.6.11.ipa** below. It is unsigned.\n2. Open it in a signing app (ESign, Feather, Scarlet, etc.), sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [iOS apps from IPA files](https://github.com/Kryvanta/iDesk#ios-apps-from-ipa-files).\n\n## Cài đặt\n\n1. Tải **iDesk-0.6.11.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký (ESign, Feather, Scarlet...), ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sang HDMI/DisplayPo"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/iDesk.png"
     }
   ]
 }
