@@ -193,12 +193,19 @@
       "bundleIdentifier": "thewonderofyou.Feather",
       "developerName": "claration",
       "subtitle": "设备端 IPA 签名与安装工具，支持软件源",
-      "version": "2.9.0",
-      "versionDate": "2026-07-05",
-      "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
-      "size": 14241853,
+      "version": "2.10.1",
+      "versionDate": "2026-12-09",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "size": 14207944,
       "localizedDescription": "免费开源的设备端 IPA 签名与安装工具，支持 AltStore 软件源。",
       "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iOS information within app details by @Am1nCmd in #721\r\n* Added MikeBuildsApps as a default source.\r\n* Fixed Mac Catalyst importing issues by @Nyasami in #763\r\n* Fixed crash when checking certificate re"
+        },
         {
           "version": "2.9.0",
           "date": "2026-07-05",
@@ -226,13 +233,6 @@
           "downloadURL": "https://github.com/claration/feather/releases/download/v2.6.0/Feather.ipa",
           "size": 14118478,
           "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Migrated codebase to use the *OS 26 SDK with help from @Nyasami.\r\n* Added Liquid Glass icon.\r\n* Added iOS 26 BackgroundTasks API for background downloads.\r\n* Added appearance options for changing library icon appearance (Light/Dark) on iOS 18.0+ with help from @hugeBlack.\r\n  * Tinting options are available on iOS 18.2+.\r\n* Added appearance options for custom tint color.\r\n* Added success alert when updating SSL certificates by @planeklm.\r\n* Fixed issue where bundle was using outdated SSL certificates, causing common issues "
-        },
-        {
-          "version": "2.5.0",
-          "date": "2025-12-23",
-          "downloadURL": "https://github.com/claration/feather/releases/download/v2.5.0/Feather.ipa",
-          "size": 12720470,
-          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added the ability to choose when to stay active in the background by @Nyasami in https://github.com/khcrysalis/Feather/pull/502\r\n  - It will keep itself active when content is being downloaded or being installed.\r\n* Added ability for signing services to bundle default certificates inside of Feather, by following a set scheme: \r\n  - References in code to how it imports signing-assets can be found [here](https://github.com/khcrysalis/Feather/blob/main/Feather/FeatherApp.swift#L196-L245).\r\n  ```\r\n  Feather.app\r\n   |__ signing"
         }
       ],
       "iconURL": "https://ipa.xccmyvps.online/icons/thewonderofyou.Feather.png"
