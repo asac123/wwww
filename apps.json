@@ -242,12 +242,19 @@
       "bundleIdentifier": "org.ppsspp.ppsspp",
       "developerName": "hrydgard",
       "subtitle": "官方开源 PSP 模拟器",
-      "version": "1.20.4",
-      "versionDate": "2026-05-16",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-      "size": 31124277,
+      "version": "2.0",
+      "versionDate": "2026-12-09",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+      "size": 20422762,
       "localizedDescription": "官方开源 PSP 模拟器。",
       "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+          "size": 20422762,
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.\n"
+        },
         {
           "version": "1.20.4",
           "date": "2026-05-16",
@@ -274,13 +281,6 @@
           "date": "2026-03-03",
           "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.1/PPSSPP-iOS-v1.20.1.ipa",
           "size": 30928281,
-          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
-        },
-        {
-          "version": "1.20",
-          "date": "2026-03-03",
-          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20/PPSSPP-iOS-v1.20.ipa",
-          "size": 30929357,
           "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.\n"
         }
       ],
