@@ -1029,14 +1029,14 @@
       "version": "4.0.0-zh1",
       "versionDate": "2026-12-09",
       "downloadURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
-      "size": 19236571,
+      "size": 19244933,
       "localizedDescription": "Hacker News 客户端中文翻译版。标题和评论自动翻译成中文，显示在原文下方，不用一个个点。基于 Livinglist 开源 Hacki，加了内置中文翻译（免 key 免费接口）。",
       "versions": [
         {
           "version": "4.0.0-zh1",
           "date": "2026-12-09",
           "downloadURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
-          "size": 19236571,
+          "size": 19244933,
           "localizedDescription": "Hacki 中文翻译版 v4.0.0-zh1：内置中文翻译（帖子标题与评论），未签名 IPA，适用于 LiveContainer / SideStore / AltStore 等侧载安装。"
         }
       ],
