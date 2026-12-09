@@ -914,12 +914,19 @@
       "bundleIdentifier": "dev.kryvanta.idesk",
       "developerName": "Kryvanta",
       "subtitle": "iPhone/iPad 桌面模式：外接显示器上用窗口、浏览器和文件",
-      "version": "0.7.3",
-      "versionDate": "2026-12-08",
-      "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.3/iDesk-0.7.3.ipa",
-      "size": 10960270,
+      "version": "0.7.4",
+      "versionDate": "2026-12-09",
+      "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.4/iDesk-0.7.4.ipa",
+      "size": 13019308,
       "localizedDescription": "iPhone 和 iPad 的桌面模式：在外接显示器或浏览器里使用可移动窗口、浏览器、文件和小组件，还能直接运行 IPA 应用，无需越狱。",
       "versions": [
+        {
+          "version": "0.7.4",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.4/iDesk-0.7.4.ipa",
+          "size": 13019308,
+          "localizedDescription": "## What's Changed\n\n- feat(desktop): add built-in desktop apps, wallpapers, icons, and display updates\n- refactor(desktop): deduplicate cached zip extraction and regex helpers\n- chore(l10n): remove unused xcstrings keys and normalize ASCII punctuation\n- chore: update gitignore, bug report version, and MachOImage comment\n\n## Install\n\n1. Download **iDesk-0.7.4.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.4.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng"
+        },
         {
           "version": "0.7.3",
           "date": "2026-12-08",
@@ -947,13 +954,6 @@
           "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.0/iDesk-0.7.0.ipa",
           "size": 10913389,
           "localizedDescription": "## What's Changed\n\n- feat(desktop): add H.264 60fps Laptop Mode, SFTP manager, and saved workspaces\n\n## Install\n\n1. Download **iDesk-0.7.0.ipa** below. It is unsigned.\n2. Open it in a signing app (ESign, Feather, Scarlet, etc.), sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [iOS apps from IPA files](https://github.com/Kryvanta/iDesk#ios-apps-from-ipa-files).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.0.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký (ESign, Feather, Scarlet...), ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sang HDMI/DisplayPort, hoặc bấm **Laptop** để mở trong trình duyệt qua Wi-Fi.\n\nChạy app iOS bên trong iDesk: xem [App iOS từ file IPA]"
-        },
-        {
-          "version": "0.6.11",
-          "date": "2026-12-06",
-          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.6.11/iDesk-0.6.11.ipa",
-          "size": 10804817,
-          "localizedDescription": "## What's Changed\n\n- docs: align README structure, bug report template, and release note links\n- fix(i18n): add Vietnamese translation for Calendar\n- ci(release): include commit changelog in unified release notes\n\n## Install\n\n1. Download **iDesk-0.6.11.ipa** below. It is unsigned.\n2. Open it in a signing app (ESign, Feather, Scarlet, etc.), sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [iOS apps from IPA files](https://github.com/Kryvanta/iDesk#ios-apps-from-ipa-files).\n\n## Cài đặt\n\n1. Tải **iDesk-0.6.11.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký (ESign, Feather, Scarlet...), ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sang HDMI/DisplayPo"
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/iDesk.png"
@@ -1020,6 +1020,27 @@
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/Andarium.png"
+    },
+    {
+      "name": "Hacki",
+      "bundleIdentifier": "com.jiaqi.hacki",
+      "developerName": "Livinglist",
+      "subtitle": "Hacker News 中文翻译版：标题评论自动翻中文",
+      "version": "4.0.0-zh1",
+      "versionDate": "2026-12-09",
+      "downloadURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
+      "size": 19236571,
+      "localizedDescription": "Hacker News 客户端中文翻译版。标题和评论自动翻译成中文，显示在原文下方，不用一个个点。基于 Livinglist 开源 Hacki，加了内置中文翻译（免 key 免费接口）。",
+      "versions": [
+        {
+          "version": "4.0.0-zh1",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
+          "size": 19236571,
+          "localizedDescription": "Hacki 中文翻译版 v4.0.0-zh1：内置中文翻译（帖子标题与评论），未签名 IPA，适用于 LiveContainer / SideStore / AltStore 等侧载安装。"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/Hacki.png"
     }
   ]
 }
