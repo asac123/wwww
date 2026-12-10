@@ -522,12 +522,19 @@
       "bundleIdentifier": "online.xccmyvps.ipa.kolbicz.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "",
-      "version": "0.9.50",
-      "versionDate": "2026-12-07",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
-      "size": 3618141,
+      "version": "0.9.51",
+      "versionDate": "2026-12-10",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+      "size": 3678660,
       "localizedDescription": "WQFiles",
       "versions": [
+        {
+          "version": "0.9.51",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+          "size": 3678660,
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, and a round of fixes for SQLite databases, Wi-Fi Sharing and unsaved edits.\n\n## New\n\n- **Choose Icon:** long-press an app in **Apps** → **Choose Icon…**, search the App Store and pick the app whose ico"
+        },
         {
           "version": "0.9.50",
           "date": "2026-12-07",
