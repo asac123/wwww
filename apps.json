@@ -1055,6 +1055,27 @@
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/Hacki.png"
+    },
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "subtitle": "本机虚拟外设定位模拟：改定位不用电脑不用配对文件",
+      "version": "1.1.0",
+      "versionDate": "2026-12-10",
+      "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+      "size": 6845016,
+      "localizedDescription": "iPhone/iPad 本机外设级定位模拟。通过系统虚拟外设通道注入坐标，无需实体外设、电脑、配对文件、VPN 或 Wi-Fi，蜂窝网络下也能单机改定位。支持地图选点、轨迹模拟（贴路规划/手绘/GPX 导入）、虚拟摇杆、GCJ-02 纠偏、快捷指令与后台保活。iOS 16+。",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "size": 6845016,
+          "localizedDescription": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.\r\n- **Fixed Plaintext MFi-v3 Credential Exposure in IPA**: Removed plaintext `MFi/` files from the `.ipa` bundle and switched to encrypted embedded credential protection.\r\n- **Comprehensive AI-Assisted UI & UX Polish**: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\r\n- **Anti-Snapback & Background Keep-Alive Enhancements**: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, `CLBackgroundActivitySession` authorization guards, and expanded `gs-loc` anti-snapback rules.\r\n- **Copy & Localization Refinements**: Polished user-facing co"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/com.ireloc.ios.png"
     }
   ]
 }
