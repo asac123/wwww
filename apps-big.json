@@ -4064,12 +4064,33 @@
       "bundleIdentifier": "com.hongson117.sicontainer",
       "developerName": "hongson117",
       "subtitle": "机上签名与自动续签",
-      "version": "0.1.0-b1094",
-      "versionDate": "2026-12-08",
-      "downloadURL": "https://github.com/hongson117/InfinitySideload-releases/releases/download/v0.1.0-b1094/Sideload.ipa",
-      "size": 19519959,
+      "version": "0.1.0-b1097",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://github.com/hongson117/InfinitySideload-releases/releases/download/v0.1.0-b1097/Sideload.ipa",
+      "size": 19553888,
       "localizedDescription": "机上签名、自动续签、多容器一体的新工具。",
       "versions": [
+        {
+          "version": "0.1.0-b1097",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/hongson117/InfinitySideload-releases/releases/download/v0.1.0-b1097/Sideload.ipa",
+          "size": 19553888,
+          "localizedDescription": "∞Sideload 0.1.0 · Build 1097 (Adaptive 2–3 Containers Zero-Config · VI/EN)\n\n- Hỗ trợ đầy đủ song ngữ Tiếng Việt & Tiếng Anh (VI/EN) cho cả ứng dụng, Widget và bộ cài USB Windows/macOS.\n- Bật mục \"Cài cho iPhone khác\" (Install on Another iPhone) trực tiếp trong tab Cài đặt và mục Thiết bị & Ghép đôi.\n- Kiến trúc tự động thích ứng 2–3 Container (`∞Sideload` Chính + `∞Sideload 1` + `∞Sideload 2`) hoàn toàn tự động (Zero-Config).\n- Tự động nhận diện và bảo vệ ứng dụng phát nhạc/âm thanh nền + Ghim giữ phát nền thủ công (Pin).\n\nIPA chưa ký (`Sideload.ipa` đã kèm sẵn `SideloadRunner1.ipa` và `SideloadRunner2.ipa` bên trong để tự động cài đặt).\n"
+        },
+        {
+          "version": "0.1.0-b1096",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/hongson117/InfinitySideload-releases/releases/download/v0.1.0-b1096/Sideload.ipa",
+          "size": 19559945,
+          "localizedDescription": "∞Sideload 0.1.0 · Build 1096 (Adaptive 2–3 Containers Zero-Config · VI/EN)\n\n- Hỗ trợ đầy đủ song ngữ Tiếng Việt & Tiếng Anh (VI/EN) cho cả ứng dụng, Widget và bộ cài USB Windows/macOS.\n- Bật mục \"Cài cho iPhone khác\" (Install on Another iPhone) trực tiếp trong tab Cài đặt và mục Thiết bị & Ghép đôi.\n- Kiến trúc tự động thích ứng 2–3 Container (`∞Sideload` Chính + `∞Sideload 1` + `∞Sideload 2`) hoàn toàn tự động (Zero-Config).\n- Tự động nhận diện và bảo vệ ứng dụng phát nhạc/âm thanh nền + Ghim giữ phát nền thủ công (Pin).\n\nIPA chưa ký (`Sideload.ipa` đã kèm sẵn `SideloadRunner1.ipa` và `SideloadRunner2.ipa` bên trong để tự động cài đặt).\n"
+        },
+        {
+          "version": "0.1.0-b1095",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/hongson117/InfinitySideload-releases/releases/download/v0.1.0-b1095/Sideload.ipa",
+          "size": 19531976,
+          "localizedDescription": "∞Sideload 0.1.0 · Build 1095 (Adaptive 2–3 Containers Zero-Config · VI/EN)\n\n- Hỗ trợ đầy đủ song ngữ Tiếng Việt & Tiếng Anh (VI/EN) cho cả ứng dụng, Widget và bộ cài USB Windows/macOS.\n- Bật mục \"Cài cho iPhone khác\" (Install on Another iPhone) trực tiếp trong tab Cài đặt và mục Thiết bị & Ghép đôi.\n- Kiến trúc tự động thích ứng 2–3 Container (`∞Sideload` Chính + `∞Sideload 1` + `∞Sideload 2`) hoàn toàn tự động (Zero-Config).\n- Tự động nhận diện và bảo vệ ứng dụng phát nhạc/âm thanh nền + Ghim giữ phát nền thủ công (Pin).\n\nIPA chưa ký (`Sideload.ipa` đã kèm sẵn `SideloadRunner1.ipa` và `SideloadRunner2.ipa` bên trong để tự động cài đặt).\n"
+        },
         {
           "version": "0.1.0-b1094",
           "date": "2026-12-08",
@@ -5002,12 +5023,26 @@
       "bundleIdentifier": "online.xccmyvps.ipa.liuliuya2333.lilite",
       "developerName": "liuliuya2333",
       "subtitle": "哔哩哔哩第三方客户端",
-      "version": "1.0.69",
-      "versionDate": "2026-12-09",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
-      "size": 37302136,
+      "version": "1.0.71",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
+      "size": 37794235,
       "localizedDescription": "哔哩哔哩第三方客户端，SwiftUI 原生界面。",
       "versions": [
+        {
+          "version": "1.0.71",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
+          "size": 37794235,
+          "localizedDescription": "### 新功能\n\n- 主题商店的预览改成展示主题的「我的」页：\n  - 卡片上能看到这个主题的「我的」页头图。\n  - 详情页把「我的」页和首页并排摆出来。\n  - 没有「我的」页头图的主题照旧显示首页。\n- 主题可以给「我的」页头部放一段循环视频：\n  - 视频没有声音，叠在同一位置的头图上播放。\n  - 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n  - 和头图一样只在 iPhone 上显示。\n- 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n  - 在设置 › 播放器 › 字幕样式里调。\n  - 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n- 「我的」加了大会员入口：\n  - 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n  - 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n### 改进\n\n- 主题商店更快了：\n  - 主题列表压缩后再传，没有变化时不再整份重新下载。\n  - 预览图会缓存，翻回来不用重新加载。\n  - 卡片不再画看不见的阴影和图标。\n  - 主题装扮页的已安装列表、搜索和预览也更流畅。\n- iPhone Duo 展开竖着拿时，首页和动态的顶栏升到状态栏那一行，卡片往上多出约 107 pt。\n- iPad 和 iPhone Duo 上，主题不再画首页顶区图和「我的」页头图（这两张图是照手机画的）。主题的颜色、图标、底栏和壁纸照常生效。\n- 观看历史、我的订阅等列表左滑删除时，确认框从被滑的那一行弹出，不再出现在页面顶上（#36）。\n\n### 修复\n\n- 打开「首页推荐不显示竖屏视频」后，有的账号整页推荐都被当成竖屏滤掉，只剩「这一页没有可显示的视频」：\n  - 现在只按画面宽高判断是不是竖屏。\n  - 第一页被滤空时会继续往下加载"
+        },
+        {
+          "version": "1.0.70",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
+          "size": 37697627,
+          "localizedDescription": "### 新功能\n\n- 主题商店（GitHub 版）：\n  - 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n  - 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n  - 主题存放在公开仓库 [LiLite-Themes](https://github.com/liuliuya2333/LiLite-Themes)，那里有制作文档，还有让 AI 帮你做主题的技能。\n- 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n- 主题能改的东西更多了：\n  - 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n  - 视频详情里简介和评论区的底色，列表页的壁纸。\n  - 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n  - 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n  - 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n  - 首页右上角竖屏和扫一扫按钮的图标。\n  - 可以导入只有配色的 theme.json，也能从剪贴板导入。\n- 竖屏刷视频：从右往左滑，进入这个 UP 主的投稿连刷，上下翻看前后的投稿；向右滑或点返回，回到原来的视频。照官方客户端做的。\n- 首页顶栏右上角的按钮可以选：自动、消息中心、竖屏刷视频、扫一扫、搜索或不显示，带实时预览（设置 › 导航布局 › 首页顶栏）。「收起首页搜索框」也能关掉，让搜索框一直显示。\n- GitHub 版能打开 bilibili:// 链接，比如网页里的「打开 App」、别的 App "
+        },
         {
           "version": "1.0.69",
           "date": "2026-12-09",
@@ -5555,12 +5590,19 @@
       "bundleIdentifier": "com.example.Mirarr",
       "developerName": "Mirarr",
       "subtitle": "电影电视剧应用",
-      "version": "3.3.5",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa",
-      "size": 11733270,
+      "version": "3.3.6",
+      "versionDate": "2026-12-09",
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa",
+      "size": 11801168,
       "localizedDescription": "开源电影电视剧应用，聚合多个片源。",
       "versions": [
+        {
+          "version": "3.3.6",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa",
+          "size": 11801168,
+          "localizedDescription": "- fix some unreadable text here and there\r\n- add a retro design theme"
+        },
         {
           "version": "3.3.5",
           "date": "2026-12-02",
@@ -7193,6 +7235,13 @@
           "localizedDescription": "### 🚀 Automated Release\n\n**Build Date:** 2025-09-10 03:55:05\n**Commit:** fd43e73c29c5b85c657122e8ece7a2a5d21af93e\n\n#### 📦 Changes\n- Updated RyukSign IPA to latest build\n- Built from Feather commit: fd43e73\n\n#### 📥 Download\nDownload the IPA file from the release assets below.\n\n---\n*This release was automatically generated*\n"
         },
         {
+          "version": "4.4.0",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
+          "size": 22580668,
+          "localizedDescription": "## What's new in 4.4.0\r\n\r\n### New\r\n- Added auto-connect for LocalDevVPN, so idevice installs turn it on and wait for it instead of failing\r\n- Added a custom User-Agent in Settings › Sources, plus per-source overrides, based on the idea from @miuirussia in [#40](https://github.com/faroukbmiled/RyukSign/pull/40)\r\n- Added Merge Entitlements in Signing Options\r\n- Added Notifications settings to pick which toasts show, their style, position and duration, plus a toast History\r\n- Added RyukSign Source to the recommended sources\r\n- Added a split Settings layout on iPad and the unfolded iPhone Duo\r\n- Added Premium RyukSign Sources to Settings with your premium end date and a reminder before it ends\r\n\r\n### Improvements\r\n- Improved signing on wide screens with app details and options side by side\r\n- "
+        },
+        {
           "version": "4.3.0",
           "date": "2026-12-02",
           "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
@@ -7256,12 +7305,19 @@
       "bundleIdentifier": "online.xccmyvps.ipa.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "在设备上装 SideStore",
-      "version": "2.4.2",
-      "versionDate": "2026-12-07",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
-      "size": 12014652,
+      "version": "2.5.0",
+      "versionDate": "2026-12-10",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+      "size": 12088921,
       "localizedDescription": "在设备上安装 SideStore（iOS 27），无需电脑。",
       "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+          "size": 12088921,
+          "localizedDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mob"
+        },
         {
           "version": "2.4.2",
           "date": "2026-12-07",
@@ -8611,7 +8667,7 @@
           "date": "2026-11-17",
           "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.7/VortX-iOS-v0.5.7-ci.ipa",
           "size": 70046400,
-          "localizedDescription": "# VortX 0.5.7 – Account Recovery, Offline Playback and Better Browsing\n\nBuild 302 for Apple TV, iPhone, iPad, Mac, and Android phones, tablets and TVs. This stable release brings together the changes since 0.5.5, including profile recovery tools, AetherEngine on Apple devices, saved playlists, better add-on and subtitle handling, and playback straight from your downloads.\n\n## Fixed\n\n### Accounts, profiles and cloud sync\n\n- **Older profiles that stalled at sign-in.** Recovery recognizes tagged names and titles such as `[RD] [4K]` and preserves valid older display values. If a supported saved preference is unreadable, recovery sets it aside in the repaired copy. A name that cannot be read can display as “Untitled.” Recovery keeps the original encrypted backup and distinguishes missing data f"
+          "localizedDescription": "# VortX 0.5.7: Account Recovery, Offline Playback and Better Browsing\n\nBuild 302 for Apple TV, iPhone, iPad, Mac, and Android phones, tablets and TVs. This stable release brings together the changes since 0.5.5, including profile recovery tools, AetherEngine on more Apple devices, saved playlists, better add-on and subtitle handling, and playback straight from your downloads.\n\n**VortX is Apple first.** Android is available as a technical preview, so expect missing features and rough edges compared with the Apple apps.\n\n## Fixed\n\n### Accounts, profiles and cloud sync\n\n- **Older profiles that stalled at sign-in.** Recovery reads tagged names and titles such as `[RD] [4K]` and keeps valid older values. An unreadable saved preference is set aside in the repaired copy, and a name that cannot be"
         },
         {
           "version": "0.5.6-beta.15",
@@ -12027,7 +12083,7 @@
           "date": "2026-12-07",
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.49.5_1.2.1.ipa",
           "size": 140557301,
-          "localizedDescription": "### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.0 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.0)\r\n> - 📺 Functional YT Cast \r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode` \r\n> -  `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now."
+          "localizedDescription": "### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.1 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.1)\r\n> - 📺 Functional YT Cast \r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode` \r\n> -  `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now."
         },
         {
           "version": "youproextra-ipa2",
@@ -12055,7 +12111,7 @@
           "date": "2026-12-07",
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa1/YTKACE_21.33.6_1.2.1.ipa",
           "size": 129597452,
-          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.0 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.0)\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 📺 Functional YT Cast \r\n> - 🆕 `YTLowContrastMode` tweak\r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode`\r\n> - `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`"
+          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.1 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.1)\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 📺 Functional YT Cast \r\n> - 🆕 `YTLowContrastMode` tweak\r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode`\r\n> - `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`"
         },
         {
           "version": "youmod-ipa1",
