@@ -839,16 +839,16 @@
       "subtitle": "原生 iOS Cloudflare 管理客户端：DNS、SSL、规则、流量分析",
       "version": "1.2.0",
       "versionDate": "2026-12-12",
-      "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.0/SteveCFDNS_v1.2.0_b9.ipa",
-      "size": 20770272,
+      "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.0/SteveCFDNS_v1.2.0.ipa",
+      "size": 20767733,
       "localizedDescription": "原生 iOS / iPadOS Cloudflare 管理客户端：DNS 记录、SSL/TLS、规则、流量分析、Workers / Pages / D1 / KV / R2 与小组件、AI 助手。未签名，需自签安装。",
       "versions": [
         {
           "version": "1.2.0",
           "date": "2026-12-12",
-          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.0/SteveCFDNS_v1.2.0_b9.ipa",
-          "size": 20770272,
-          "localizedDescription": "## SteveCFDNS v1.2.0 (Build 9)\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.3.0`（同步升级 `MarkdownView 4.9.1` 与 `Litext 3.8.1`）**：\n  - **Apple `FoundationModels` 统一工具桥接**：移除旧版 8 个端侧只读工具，统一通过 `AssistantFoundationModelsToolProxy` 将全部 25 个 Cloudflare 读写工具、Skills 与外部 MCP 工具无重复桥接至 Apple Intelligence 与 Private Cloud Compute，完整保留域名范围过滤、写操作内联审批与活动轨迹卡片。\n  - **iOS 半屏上下文助手与双端代码块动作**：为 iOS 域名详情页与开发者平台主页新增 `AssistantIOSCopilotSheet` 半屏 AI 诊断入口（自动锁定当前域名/账户、一键附带实时快照与专属快捷诊断卡片）；双端统一支持 Markdown 代码块中的 Wirefilter 一键建 WAF 规则、SQL 复制/跳转与「引用追问」。\n  - **Cloudflare Dashboard 引用解析、外部 MCP 治理与 macOS 检查器遥测**：所有 Cloudflare 只读工具自动注册官方 Dashboard 直达链接，模型回复中的 `[^1]` 引用经 `AssistantCitationResolver` 自动转为可点击链接；接入 `.mcpDefault` 按会话外部 MCP 工具组开关与双端 `AssistantMCPServerEditorSheet`（Streamable HTTP + Legacy SSE + Keychain 请求头）；macOS"
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.0/SteveCFDNS_v1.2.0.ipa",
+          "size": 20767733,
+          "localizedDescription": "## SteveCFDNS v1.2.0\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.3.0`（同步升级 `MarkdownView 4.9.1` 与 `Litext 3.8.1`）**：\n  - **Apple `FoundationModels` 统一工具桥接**：移除旧版 8 个端侧只读工具，统一通过 `AssistantFoundationModelsToolProxy` 将全部 25 个 Cloudflare 读写工具、Skills 与外部 MCP 工具无重复桥接至 Apple Intelligence 与 Private Cloud Compute，完整保留域名范围过滤、写操作内联审批与活动轨迹卡片。\n  - **iOS 半屏上下文助手与双端代码块动作**：为 iOS 域名详情页与开发者平台主页新增 `AssistantIOSCopilotSheet` 半屏 AI 诊断入口（自动锁定当前域名/账户、一键附带实时快照与专属快捷诊断卡片）；双端统一支持 Markdown 代码块中的 Wirefilter 一键建 WAF 规则、SQL 复制/跳转与「引用追问」。\n  - **Cloudflare Dashboard 引用解析、外部 MCP 治理与 macOS 检查器遥测**：所有 Cloudflare 只读工具自动注册官方 Dashboard 直达链接，模型回复中的 `[^1]` 引用经 `AssistantCitationResolver` 自动转为可点击链接；接入 `.mcpDefault` 按会话外部 MCP 工具组开关与双端 `AssistantMCPServerEditorSheet`（Streamable HTTP + Legacy SSE + Keychain 请求头）；macOS AI 检查器新增最"
         },
         {
           "version": "1.1.1",
