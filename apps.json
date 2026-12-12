@@ -529,12 +529,19 @@
       "bundleIdentifier": "online.xccmyvps.ipa.kolbicz.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "",
-      "version": "0.9.51",
-      "versionDate": "2026-12-10",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
-      "size": 3678660,
+      "version": "0.9.60",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.60/WQFiles.ipa",
+      "size": 3719354,
       "localizedDescription": "WQFiles",
       "versions": [
+        {
+          "version": "0.9.60",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.60/WQFiles.ipa",
+          "size": 3719354,
+          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query (or hotd0g with **Prefer hotd0g**); iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g. Tested through hotd0g on iOS 16 and 18.5.\n> **hotd0g needs:** a signature and provisioning profile with `com.apple.developer.siri`. On iOS 18 and iOS 27 it also needs a FileProvider carrier bookmark; iOS 16/17 reach the folders without one. Where worse_query works (iOS 26/27), the carrier is optional and only speeds up listing. Without Siri the app still opens its own folders and says why other apps' data stays closed; see [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.60\n\nWQ Files now runs on iOS 16, 17 and 18, and keeps working on iOS 27.3 beta 2 and later, throug"
+        },
         {
           "version": "0.9.51",
           "date": "2026-12-10",
@@ -555,13 +562,6 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
           "size": 2411848,
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\n## New\n\n- **Compare a backup with the current data:** the **Restore …?** question has a new button"
-        },
-        {
-          "version": "0.9.32",
-          "date": "2026-11-30",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "size": 2368670,
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\n## New\n\n- **Back up App Groups:** many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see [#78](https://github.c"
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/WQFiles.png"
@@ -1082,12 +1082,19 @@
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
       "subtitle": "iOS 系统美化工具：钱包卡面、状态栏、图标替换",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "versionDate": "2026-12-12",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.6/Facet_0.1.5.ipa",
-      "size": 752452,
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.7/Facet_0.1.7.ipa",
+      "size": 787925,
       "localizedDescription": "免越狱 iOS 自定义工具（基于 hotd0g 漏洞）。可更换 Apple Wallet 卡面图、替换主屏幕 App 图标、改状态栏运营商/信号/时钟/电量显示、关通话录音提示音、冻结时钟秒针、开 Metal 性能 HUD，内置注销（respring）与日志查看。支持简体中文。iOS 16.0–27.3 RC。",
       "versions": [
+        {
+          "version": "0.1.7",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.7/Facet_0.1.7.ipa",
+          "size": 787925,
+          "localizedDescription": "### Added\n- **Status Bar (iOS 27+)**: cellular **Network type** selector (`5G`, `5GA`, `5G+`, `5G UW`, `5G UC`, `5GE`, `4G`, `LTE`, `LTE-A`, `LTE+`, `3G`, `EDGE`, `GPRS`, `1x`, `Satellite`, `None`), defaulting to `5G`.\n- **Status Bar (iOS 27+)**: **Hide Bluetooth** toggle (`STStatusBarDataBluetoothEntry`)."
+        },
         {
           "version": "0.1.6",
           "date": "2026-12-12",
@@ -1115,13 +1122,6 @@
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.2/Facet_0.1.2.ipa",
           "size": 728075,
           "localizedDescription": "- 修复：iOS 27 状态栏覆盖（运营商名、电量、Wi-Fi）归档编码类型错误导致不生效的问题"
-        },
-        {
-          "version": "0.1.1",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.1/Facet_0.1.1.ipa",
-          "size": 728084,
-          "localizedDescription": "新增：修改桌面应用图标（支持选择桌面应用、正方形拖动缩放裁剪、自动隐藏原图标并原地替换，以及单条或一键还原原始布局）。"
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/com.huami.facet.png"
