@@ -540,7 +540,7 @@
           "date": "2026-12-12",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa",
           "size": 3725934,
-          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** a development signature (`get-task-allow`) or `com.apple.developer.siri`. On iOS 18 and iOS 27 it also needs a FileProvider carrier; iOS 16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.61\n\nhotd0g needs less than 0.9.60 said: a development signature is enough, without the Siri entitlement, and a signature without an App Group now falls back to hotd0g instead of failing the startup check. Choose Icon also takes your own images.\n\n## New\n\n- **Choose Icon from Photos or Files:** touch and "
+          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested on iPadOS 27.0.1 with free, development and Ad Hoc distribution signatures). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.61\n\nhotd0g needs less than 0.9.60 said: no Siri entitlement, and a signature without an App Group now falls back to hotd0g instead of failing the startup check. Choose Icon also takes your own images.\n\n## New\n\n- **Choose Icon from Photos or Files:** touch and hold an app → *"
         },
         {
           "version": "0.9.60",
@@ -683,12 +683,19 @@
       "bundleIdentifier": "com.broguece.ios-zh",
       "developerName": "Brogue CE 中文版",
       "subtitle": "",
-      "version": "7.2",
-      "versionDate": "2026-12-07",
-      "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
-      "size": 1501595,
+      "version": "8.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0/BrogueCE-1.16-zh-ios-unsigned.ipa",
+      "size": 1502380,
       "localizedDescription": "回合制 Roguelike 地牢探险游戏，全中文版；关键名字中英对照，边玩边学英文。仅 iPhone 横屏，未签名，需自签安装。",
       "versions": [
+        {
+          "version": "8.0",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0/BrogueCE-1.16-zh-ios-unsigned.ipa",
+          "size": 1502380,
+          "localizedDescription": "## v8.0\r\n\r\n跟进上游 Brogue CE v1.16（2026-12-07 发布）：\r\n\r\n### 新增\r\n- 两个新 feat：镜像分身 (Mirror Image)（克隆你自己）、秘传 (Esoteric)（教一只盟友海怪飞行）。\r\n- 游戏设置持久化保存（变体、图形、颜色效果、潜行范围等）。\r\n\r\n### 修复与平衡（上游）\r\n- 盟友行为改进（避开无敌怪物、不跟跳深渊等）；护符/光石/护卫在最深层不再被深渊销毁。\r\n- 否定护符范围修正；自动探索避开已知魔法符文；物品描述显示完整防具值。\r\n- 大量 bug 修复，详见上游 v1.16 发布说明。\r\n\r\n### 注意\r\n- 地牢生成因修 bug 有变化，部分种子生成的地牢与 1.15 版不同。\r\n- 新增/改动文本已全部翻译。\r\n\r\n### 安装\r\n未签名 .ipa，下载后用 SideStore / AltStore 自签安装（免费 Apple ID，7 天有效），\r\n方法见 README-自签安装说明.txt。"
+        },
         {
           "version": "7.2",
           "date": "2026-12-07",
