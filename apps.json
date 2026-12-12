@@ -529,12 +529,19 @@
       "bundleIdentifier": "online.xccmyvps.ipa.kolbicz.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "",
-      "version": "0.9.61",
+      "version": "0.9.62",
       "versionDate": "2026-12-12",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa",
-      "size": 3725934,
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
+      "size": 3755035,
       "localizedDescription": "WQFiles",
       "versions": [
+        {
+          "version": "0.9.62",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
+          "size": 3755035,
+          "localizedDescription": "> **Requires:** iOS 15.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested with a free Apple ID certificate on iOS 15.8.8, 16, 17, 18 and iPadOS 27.0.1). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.62\n\nWQ Files now runs on iOS 15. The Cache Cleaner deletes crash logs from both folders iOS keeps them in, and lists and scans no longer sit on an empty or full bar while they wait.\n\n## New\n\n- **iOS 15 support:** tested on an iPad (iPad5,3) with iOS 15.8.8 through hotd0"
+        },
         {
           "version": "0.9.61",
           "date": "2026-12-12",
