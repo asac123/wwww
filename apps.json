@@ -711,12 +711,19 @@
       "bundleIdentifier": "com.huami.wclab",
       "developerName": "huami1314",
       "subtitle": "微信实验室：开关微信灰度实验",
-      "version": "1.0.4",
-      "versionDate": "2026-12-07",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
-      "size": 993354,
+      "version": "2.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0/WCLab_2.0.ipa",
+      "size": 1133788,
       "localizedDescription": "在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱。",
       "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0/WCLab_2.0.ipa",
+          "size": 1133788,
+          "localizedDescription": "- 新增：hotd0g 利用链，**无需 App Group**，自签名 / 没有 Group 的证书也能读写微信容器\r\n- 调整：侧载支持范围按上游 hotd0g 的说明为 **iOS 15.0 – 27.3 RC**\r\n- 新增：关于页「利用链」切换（hotd0g / worse_query），默认 hotd0g。\r\n- 新增：英 / 繁 / 简 / 越 四种语言的 README"
+        },
         {
           "version": "1.0.4",
           "date": "2026-12-07",
