@@ -1118,6 +1118,27 @@
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/com.huami.facet.png"
+    },
+    {
+      "name": "HDManager",
+      "bundleIdentifier": "mumu.pduola.HDManager",
+      "developerName": "hseons",
+      "subtitle": "App 数据管理/备份/清理（hotd0g，无需 App Group）",
+      "version": "0.7.1",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://github.com/hseons/HDManager/releases/download/v0.7.1/HDmanager-0.7.1.ipa",
+      "size": 2034374,
+      "localizedDescription": "基于 hotd0g 沙盒逃逸的 App 数据管理工具：按 App 查看、备份/恢复、清理应用数据，无需 App Group。iOS 16.0–27.3 RC。签名时 bundle id 须与描述文件 App ID 一致。",
+      "versions": [
+        {
+          "version": "0.7.1",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/hseons/HDManager/releases/download/v0.7.1/HDmanager-0.7.1.ipa",
+          "size": 2034374,
+          "localizedDescription": "# HDmanager 0.7.1\n\nHDmanager is a separately maintained iOS app data manager powered by [hotd0g](https://github.com/lostfnm/hotd0g). **Minimum deployment target: iOS 16.0.** The versions listed by hotd0g upstream are not a list of iOS versions tested with HDmanager.\n\n- List app containers directly, show app names first, then fill in storage sizes.\n- Fix the HDmanager share-import entry point and align the app/extension App Group configuration.\n- Keep the `.wqbackup` format compatible with WQManager. The [README](https://github.com/hseons/HDManager#readme) now includes English and Simplified Chinese documentation and shared UI screenshots with sample data.\n\nThis release passed local tests, a simulator Debug build and an unsigned device-target Release build. **Share import on iOS 16/17 devic"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/mumu.pduola.HDManager.png"
     }
   ]
 }
