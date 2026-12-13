@@ -886,12 +886,19 @@
       "bundleIdentifier": "online.xccmyvps.ipa.mirazbakis.altload",
       "developerName": "mirazbakis",
       "subtitle": "在设备上装 AltStore",
-      "version": "2.1.0",
-      "versionDate": "2026-12-05",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.1.0/AltLoad.ipa",
-      "size": 12394782,
+      "version": "2.2.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.2.0/AltLoad.ipa",
+      "size": 12655110,
       "localizedDescription": "在设备上安装 AltStore/SideStore，无需电脑。",
       "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.2.0/AltLoad.ipa",
+          "size": 12655110,
+          "localizedDescription": "## AltLoad 2.2.0\n\nLocalDevVPN left the App Store, so AltLoad now works with WireGuard, and a step-by-step guide sets it up for you.\n\n### New\n- **No more LocalDevVPN.** AltLoad adds its own tunnel to the free WireGuard app and answers it on your iPhone. Only the address your iPhone uses to reach itself goes through it, so your browsing never does.\n- **Works with other apps.** SideStore, StikDebug and other apps made for LocalDevVPN can use the same tunnel. Turn on **Work for other apps** in VPN Options.\n- **First steps.** A new install shows you how to pair your iPhone and turn on the VPN, one step at a time, with pictures and a button that reads each step aloud.\n- **Deactivate and activate apps.** Free up one of your app slots without losing the app or its data, then activate it again when"
+        },
         {
           "version": "2.1.0",
           "date": "2026-12-05",
@@ -4075,7 +4082,7 @@
           "date": "2026-12-11",
           "downloadURL": "https://github.com/hongson117/InfinitySideload-releases/releases/download/v0.1.0-b1097/Sideload.ipa",
           "size": 19553888,
-          "localizedDescription": "∞Sideload 0.1.0 · Build 1097 (Adaptive 2–3 Containers Zero-Config · VI/EN)\n\n- Hỗ trợ đầy đủ song ngữ Tiếng Việt & Tiếng Anh (VI/EN) cho cả ứng dụng, Widget và bộ cài USB Windows/macOS.\n- Bật mục \"Cài cho iPhone khác\" (Install on Another iPhone) trực tiếp trong tab Cài đặt và mục Thiết bị & Ghép đôi.\n- Kiến trúc tự động thích ứng 2–3 Container (`∞Sideload` Chính + `∞Sideload 1` + `∞Sideload 2`) hoàn toàn tự động (Zero-Config).\n- Tự động nhận diện và bảo vệ ứng dụng phát nhạc/âm thanh nền + Ghim giữ phát nền thủ công (Pin).\n\nIPA chưa ký (`Sideload.ipa` đã kèm sẵn `SideloadRunner1.ipa` và `SideloadRunner2.ipa` bên trong để tự động cài đặt).\n"
+          "localizedDescription": "## ∞Sideload `v0.1.0-b1097` — WireGuard Cục Bộ `127.0.0.1:51820` (0 cần VPS) · `LocalDevVPN › WireGuard`\n\n### Có gì mới ở Build `1097`\n- **Tích hợp sẵn bộ phản xạ WireGuard cục bộ (`127.0.0.1:51820`, 0 cần VPS):** Chạy trực tiếp bên trong lõi Rust của `∞Sideload` (chuẩn WireGuard `Noise_IKpsk2_25519_ChaChaPoly_BLAKE2s`, tương thích hoàn toàn với `Loopback.conf` & `SideStore.conf`). Hoạt động 100% offline trên chính iPhone (`<1 ms`), không cần máy chủ ngoài hay app VPN trung gian.\n- **Xuất `Loopback.conf` 1 chạm vào WireGuard chính chủ:** Vào **Cài đặt → Địa chỉ VPN loopback** (hoặc tab **Thiết bị**) → kiểm tra dòng xanh **`WireGuard cục bộ: 127.0.0.1:51820 · Sẵn sàng`** → bấm **Xuất `Loopback.conf` vào WireGuard (0 cần VPS)** → chọn biểu tượng **WireGuard → Lưu** *(hoặc tải file trực tiếp:"
         },
         {
           "version": "0.1.0-b1096",
@@ -5023,12 +5030,33 @@
       "bundleIdentifier": "online.xccmyvps.ipa.liuliuya2333.lilite",
       "developerName": "liuliuya2333",
       "subtitle": "哔哩哔哩第三方客户端",
-      "version": "1.0.71",
-      "versionDate": "2026-12-11",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
-      "size": 37794235,
+      "version": "1.0.74",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+      "size": 38807774,
       "localizedDescription": "哔哩哔哩第三方客户端，SwiftUI 原生界面。",
       "versions": [
+        {
+          "version": "1.0.74",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+          "size": 38807774,
+          "localizedDescription": "### 新功能\n\n- Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n  - 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n  - 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n  - 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n  - 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n  - 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n  - 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n- 消息提醒（设置 › 通知 › 消息推送）：\n  - iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。\n  - 提醒可能延迟，低电量模式下可能暂停；从后台划掉轻哩后要重新打开才能继续。\n  - 为了锁屏时也能查询，当前账号的 SESSDATA 会单独存一份在本机钥匙串，关闭后删除。\n\n### 改进\n\n- 评论回复详情页（点「共 N 条回复」进入）：\n  - 推入时不再掉帧。\n  - 返回手势跟手：页面和手指对齐，松手按速度滑出或弹回。\n  - 竖屏评论抽屉和 iPad / Duo 的右侧评论栏也一样（右侧栏还没在真机上试过）。\n- 竖屏评论区的「简介 / 评论」切换：下划线跟着手指滑动，过半就切换，不再等页面停稳才动。\n- 竖屏左滑进 UP 主的视频后弹出的投稿列表改成白底，和评论区一致。\n\n#"
+        },
+        {
+          "version": "1.0.73",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
+          "size": 38424180,
+          "localizedDescription": "### 新功能\n\n- 听视频页重做成音乐播放器的样子：\n  - 封面为主，底色取自封面；宽窗口分两栏。\n  - 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n  - 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n- 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n  - 双列卡片，正在播放的那条有标记，打开时停在它上面。\n  - 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n- 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n  - 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n  - 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n  - 竖屏和普通播放器都能用。\n- 换主题有了过渡动画：新主题从点的位置以圆形展开。\n- 主题商店：\n  - 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n  - 去掉了「只下载，先不使用」。\n- 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n### 改进\n\n- 竖屏视频上下滑动更灵敏：慢一点的竖滑不会再被吞掉。\n- 竖屏点评论，评论区立刻跟着升起，不再顿一下。\n- 主题页和主题商店滚动更流畅；商店卡片直接显示主题的头图。\n- 主题商店在连不上 jsDelivr 主域名的网络下，会换其他节点下载主题包和图片。\n- 空间页等页面右上角的按钮进页面时就在，跟着系统的玻璃过渡出现，不再闪出来。\n- 屏蔽动态关键词、空降助手地址这类文字输入去掉了保存按钮，编辑结束即生效。\n- 空降助手不再内置服务器：公共服务已停止，默认留空，可以填自己的地址。\n\n### 修复\n\n- 竖屏视频评论区：\n  - 从楼"
+        },
+        {
+          "version": "1.0.72",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
+          "size": 38264595,
+          "localizedDescription": "### 新功能\n\n- CarPlay 可以听视频（#34）：\n  - 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n  - 离线缓存在车上没网也能听，进度会记回缓存。\n  - 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n- 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n  - 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n  - 只换封装、不重新编码，画质不变；有进度、可取消。\n  - 可以存到相册，也可以分享或存到「文件」。\n- 视频页返回键旁加了「回首页」按钮：\n  - 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n  - 从首页直接点开的视频不显示。\n- 内置「哔哩哔哩」应用图标，带深色和着色版本。\n- 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n- 主题商店：\n  - 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。\n  - 旧版本不认这个限制。\n\n### 改进\n\n- 进度条拖动改成官方手感：\n  - 按手指移动的距离拖，按下时进度不会跳到手指处。\n  - 半屏和全屏可以点按跳转。\n  - 竖屏视频的进度条更高，点按不跳转，长按拖动会吸附章节。\n- 后台画中画更省电：\n  - 小窗限 30 帧，后台暂停直播聊天、弹幕排布等高频刷新。\n  - 能拿到硬解画面时直接交给小窗，不再经过软件缩放。\n- 首页单列模式在「外观与布局 › 布局与交互」里也能开关，设置搜索「单排」也能找到（#41）。\n- 视频线路测速：边缘节点和 bcache 地址也能换到各家镜像，不再全是「样片不提供」（"
+        },
         {
           "version": "1.0.71",
           "date": "2026-12-11",
@@ -8656,12 +8684,19 @@
       "bundleIdentifier": "com.stremiox.app.native",
       "developerName": "VortXTV",
       "subtitle": "Stremio 兼容流媒体客户端",
-      "version": "0.5.7",
-      "versionDate": "2026-11-17",
-      "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.7/VortX-iOS-v0.5.7-ci.ipa",
-      "size": 70046400,
+      "version": "0.5.8-beta.1",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.1/VortX-iOS-v0.5.8-beta.1-ci.ipa",
+      "size": 70918227,
       "localizedDescription": "Stremio 兼容流媒体客户端，iPhone/iPad/Apple TV 通用。",
       "versions": [
+        {
+          "version": "0.5.8-beta.1",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.1/VortX-iOS-v0.5.8-beta.1-ci.ipa",
+          "size": 70918227,
+          "localizedDescription": "# VortX 0.5.8 beta 1: Android Sign in Fix, Subtitle Timing, Usenet Memory and a Top Shelf Spotlight\r\n\r\nBuild 303 for Apple TV, iPhone, iPad, Mac and Android. This beta shows and fixes subtitle timing, remembers which usenet releases work, brings a spotlight to the Apple TV Top Shelf and gives source rows clearer quality, range and audio details. The web app gets the matching changes with its next update.\r\n\r\n**VortX is Apple first.** Android is available as a technical preview, so expect missing features and rough edges compared with the Apple apps.\r\n\r\n## New\r\n\r\n- **Automatic subtitle timing you can see.** With VortX Player, add-on, community and your own subtitles are checked against the video's own subtitle track and lined up by themselves, and a short notice says what changed, such as \"S"
+        },
         {
           "version": "0.5.7",
           "date": "2026-11-17",
@@ -10287,12 +10322,19 @@
       "bundleIdentifier": "tv.twitch",
       "developerName": "gunnerkidBT",
       "subtitle": "Twitch 去广告版",
-      "version": "32.4-0.1.32",
-      "versionDate": "2026-12-08",
-      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.32/tv.twitch-32.4-TwitchAdBlock-0.1.32-no-plugins.ipa",
-      "size": 188579172,
+      "version": "32.4-0.1.33",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
+      "size": 188683339,
       "localizedDescription": "Twitch 去广告增强版，带界面与聊天增强功能。",
       "versions": [
+        {
+          "version": "32.4-0.1.33",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
+          "size": 188683339,
+          "localizedDescription": "## What's New\r\n\r\n**Sign in with Google and Amazon works.** These used to fail straight away in the sideloaded app. The sign-in page now opens inside Twitch instead. Sign in with Apple still doesn't work in the sideloaded app.\r\n\r\n**Less battery use in busy chats.** Emotes are loaded once and kept ready, animated emotes take much less work to play, and on 120 Hz phones they redraw at 60. In a busy chat, emotes now cost about the same as having them off.\r\n\r\n**Faster, more reliable emotes.** The emote picker fills in quickly on big channels, reuses emotes you've already seen in chat, and no longer leaves blanks. When 7TV is slow, a few stuck images no longer stop the rest of chat's emotes from showing.\r\n\r\n**Still Emotes in Picker.** New setting under Chat that shows the picker's 7TV emotes as "
+        },
         {
           "version": "32.4-0.1.32",
           "date": "2026-12-08",
@@ -11092,12 +11134,19 @@
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "developerName": "CyrilPeng",
       "subtitle": "跨平台漫画阅读器",
-      "version": "1.19.0",
-      "versionDate": "2026-12-03",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa",
-      "size": 22073920,
+      "version": "1.20.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0%2B257.ipa",
+      "size": 22098051,
       "localizedDescription": "跨平台漫画阅读器，支持本地、WebDAV、扩展源。",
       "versions": [
+        {
+          "version": "1.20.0",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0%2B257.ipa",
+          "size": 22098051,
+          "localizedDescription": "### 新增\n\n- 升级后新增「更新完成」提示，可查看本次更新、进入赞助页、打开 GitHub 或反馈问题。跳转返回后保留提示，主动关闭后本版本不再自动显示；首次安装和同版本重装不会提示。\n- 评论支持源定义的图文顺序、折叠剧透和图片放大，详情评论与阅读器章节评论使用相同的展示方式（#232）。\n- 漫画源可为缩略图提供加载失败恢复配置，在下载失败或空响应时切换地址进行有限重试（#220）。\n- 单源搜索结果支持多选已加载且未被屏蔽的漫画，并一次加入同一本地收藏夹。分页模式下可选择当前页的作品（#163）。\n- 应用、官网和项目说明同时提供爱发电、Ko-fi 赞助入口。\n- 单独鸣谢合并当前与历史记录，用分隔线区分置顶与普通名单；各组按最近赞助时间排序，续费后更新顺序，保留已有鸣谢权益。\n\n### 改进\n\n- 从升级提示打开更新日志时直接选中当前安装版本，离线也能查看；若该版本没有附带说明，会明确提示。\n- 安装包与分发信息中的作者统一显示为「Cyril Peng」；Windows 升级继续沿用原来的数据和缓存目录。\n- 支持源提供有序章节列表，保留章节与分组顺序（#232）。\n- 归档列表可先显示最近获取的名单并后台刷新，刷新失败时保留已有列表，减少反复进入大目录时的等待（#238）。\n- 探索和分类支持「下拉列表／横向标签」两种切换方式，分别记住本机选择；可按页面名或源名快速查找，切换后保留当前页面与滚动位置（#230）。\n- 「管理与排序」入口固定在搜索旁，可集中管理探索、分类、网络收藏和搜索源。长按排序手柄拖动，轻点可上移或下移，减少滑动时的误触（#230）。\n- 搜索范围改为可筛选的选择器，方便查找单个源，并保留聚合搜索（#230）。\n- 阅读菜单的小锁支持长按拖动并吸附到上下左右边缘，分别记住横竖屏位置；以锁形图标呈现，闲置时去掉底色、操作时增强反馈，也可在阅读"
+        },
         {
           "version": "1.19.0",
           "date": "2026-12-03",
@@ -12034,7 +12083,7 @@
           "date": "2026-12-07",
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa",
           "size": 156325581,
-          "localizedDescription": "### Latest Release, ENJOY!!\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝 Video player bar glitch is fixed now\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`  `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now."
+          "localizedDescription": "### Latest Release, ENJOY!!\r\n\r\n> [!WARNING]\r\n> - Disable Classic video quality option to fix crash until next update or install 21.33.6\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝 Video player bar glitch is fixed now\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`  `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> - 21.34"
         },
         {
           "version": "ytl-ipa6",
@@ -12045,17 +12094,17 @@
         },
         {
           "version": "ytl-ipa5",
-          "date": "2026-12-02",
+          "date": "2026-12-12",
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa5/YouTubePlus_20.21.6_6.0.1.ipa",
-          "size": 124943168,
-          "localizedDescription": "### iOS15+ Release, ENJOY!!\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support with YTUHD\r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1)\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n> - - -\r\n\r\n> [!WARNING]\r\n> - ⚠️ Disable Liquid Glass option in Interface setting if you're on iOS26+\r\n"
+          "size": 125730693,
+          "localizedDescription": "### iOS15+ Release, ENJOY!!\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support with YTUHD\r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1)\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n> - - -\r\n\r\n> [!WARNING]\r\n> - ⚠️ Disable Liquid Glass option in Interface setting if you're on iOS26+\r\n> - ⚠️ Shorts do not work\r\n"
         },
         {
           "version": "ytl-ipa4",
-          "date": "2026-12-02",
+          "date": "2026-12-12",
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa4/YouTubePlus_19.20.2_6.0.1.ipa",
-          "size": 115714580,
-          "localizedDescription": "### iOS14+ Release, ENJOY!!\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support with YTUHD\r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1)\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD`  `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n>\r\n> - - - \r\n\r\n> [!WARNING]\r\n> - ⚠️ Disable Liquid Glass option in Interface setting if you're on iOS26+\r\n> - ⚠️ Full reinstall is recommended if you're downgrading from YT v21 to v19. "
+          "size": 117135781,
+          "localizedDescription": "### iOS14+ Release, ENJOY!!\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support with YTUHD\r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1)\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD`  `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n>\r\n> - - - \r\n\r\n> [!WARNING]\r\n> - ⚠️ Disable Liquid Glass option in Interface setting if you're on iOS26+\r\n> - ⚠️ Full reinstall is recommended if you're downgrading from YT v21 to v19. \r\n> - ⚠️ Shorts do not work. "
         },
         {
           "version": "youproextra-ipa4",
