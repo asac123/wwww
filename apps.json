@@ -541,13 +541,6 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
           "size": 3775340,
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.63\n\nClearer help when the Siri Shortcuts service behind hotd0g stops working, a selection toolbar that fits in every language, and a long list of fixes from a code review: restores, moves, cache cleaning, the editors and Wi-Fi Sharing.\n\n## New\n\n- **Favorites at the top:** in the new design, the Favorites heading has a menu wit"
-        },
-        {
-          "version": "0.9.62",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
-          "size": 3755035,
-          "localizedDescription": "> **Requires:** iOS 15.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested with a free Apple ID certificate on iOS 15.8.8, 16, 17, 18 and iPadOS 27.0.1). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.62\n\nWQ Files now runs on iOS 15. The Cache Cleaner deletes crash logs from both folders iOS keeps them in, and lists and scans no longer sit on an empty or full bar while they wait.\n\n## New\n\n- **iOS 15 support:** tested on an iPad (iPad5,3) with iOS 15.8.8 through hotd0"
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/WQFiles.png"
@@ -1061,12 +1054,19 @@
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
       "subtitle": "iOS 系统美化工具：钱包卡面、状态栏、图标替换",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "versionDate": "2026-12-13",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.9/Facet_0.1.9.ipa",
-      "size": 966982,
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
+      "size": 980404,
       "localizedDescription": "免越狱 iOS 自定义工具（基于 hotd0g 漏洞）。可更换 Apple Wallet 卡面图、替换主屏幕 App 图标、改状态栏运营商/信号/时钟/电量显示、关通话录音提示音、冻结时钟秒针、开 Metal 性能 HUD，内置注销（respring）与日志查看。支持简体中文。iOS 16.0–27.3 RC。",
       "versions": [
+        {
+          "version": "0.1.10",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
+          "size": 980404,
+          "localizedDescription": "## What's New in v0.1.10\n\n- **Sandbox Token (`YangJiiii/blobswap` compatibility)**: added **About → Sandbox Token (blobswap)** so you can paste and consume sandbox-extension tokens from [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) (`hotd0g` activation helper), allowing Facet to run with any custom Bundle ID alongside other `hotd0g` tools on a single explicit-App-ID certificate.\n- Added [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) to Credits & README.\n\n### 更新内容\n- **适配 `YangJiiii/blobswap` 沙盒 Token**：新增「关于 → 沙盒 Token（blobswap）」，支持一键粘贴导入并消费 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)（`hotd0g` 激活助手）导出的沙盒扩展 Token，单显式 App ID 证书下可任意修改 Bundle ID 与其他 `hotd0g` 工具共存。\n- 在「鸣谢与开源许可」及 README 中补充致谢 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)。"
+        },
         {
           "version": "0.1.9",
           "date": "2026-12-13",
@@ -1094,13 +1094,6 @@
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.6/Facet_0.1.5.ipa",
           "size": 752452,
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.1.6/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- **Status Bar Restore**: always remove `StatusBarOverrides.archive` and `statusBarOverrides` directly (with read-back verification) instead of writing back a potentially stale backup from a previous install/re-sign, and keep the restore button always visible.\n- **Disclaimer**: strengthened the first-run risk warning to explicitly call out device backup, Recovery Mode / bootloop risk, and user responsibility.\n\n"
-        },
-        {
-          "version": "0.1.5",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.5/Facet_0.1.5.ipa",
-          "size": 752203,
-          "localizedDescription": "- 紧急修复：状态栏隐藏图标（定位/专注模式/静音铃铛）使用系统精确子类编码，修复勾选后导致 SpringBoard 崩溃进恢复模式的问题\n- 备份与还原加固：还原前校验备份完整性、保留原始偏好值（#3）；关闭最后一个隐藏图标时自动恢复原归档（#4）"
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/com.huami.facet.png"
