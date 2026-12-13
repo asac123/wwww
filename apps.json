@@ -1075,12 +1075,19 @@
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
       "subtitle": "iOS 系统美化工具：钱包卡面、状态栏、图标替换",
-      "version": "0.1.8",
-      "versionDate": "2026-12-12",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.5.ipa",
-      "size": 820975,
+      "version": "0.1.9",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.9/Facet_0.1.9.ipa",
+      "size": 966982,
       "localizedDescription": "免越狱 iOS 自定义工具（基于 hotd0g 漏洞）。可更换 Apple Wallet 卡面图、替换主屏幕 App 图标、改状态栏运营商/信号/时钟/电量显示、关通话录音提示音、冻结时钟秒针、开 Metal 性能 HUD，内置注销（respring）与日志查看。支持简体中文。iOS 16.0–27.3 RC。",
       "versions": [
+        {
+          "version": "0.1.9",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.9/Facet_0.1.9.ipa",
+          "size": 966982,
+          "localizedDescription": "## What's New in v0.1.9\n\n- **Control Center Widgets (iOS 18+)**: added **Clear Badges & Respring** (configurable for all apps or a single app), **Clear All App Badges**, and **Refresh SpringBoard** buttons.\n- **Shortcuts (App Intents)**: added **Clear Badges & Respring**, **Clear All App Badges**, **Clear App Badge** (pick any single app), and **Refresh SpringBoard** actions.\n- **System Tweaks**: moved **Show seconds in system time (`HH:mm:ss`)** into its own **Date & Time** section and clarified it does not affect the status bar.\n\n### 更新内容\n- **控制中心小组件（iOS 18+）**：新增「清空角标并注销」（支持留空清全部或单独指定单个 App）、「一键清除全部红点角标」与「刷新 SpringBoard」三个按钮。\n- **快捷指令（App Intents）**：新增「清空角标并注销」（支持单个或全部）、「一键清除全部红点角标」、「清除单个应用红点角标」与「刷新 SpringBoard」动作。\n- **系统调整**：将「系统时间显示秒数（`HH:mm:ss`）」移入独立「日期与时间」分组，并注明不含状态栏。"
+        },
         {
           "version": "0.1.8",
           "date": "2026-12-12",
@@ -1108,13 +1115,6 @@
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.5/Facet_0.1.5.ipa",
           "size": 752203,
           "localizedDescription": "- 紧急修复：状态栏隐藏图标（定位/专注模式/静音铃铛）使用系统精确子类编码，修复勾选后导致 SpringBoard 崩溃进恢复模式的问题\n- 备份与还原加固：还原前校验备份完整性、保留原始偏好值（#3）；关闭最后一个隐藏图标时自动恢复原归档（#4）"
-        },
-        {
-          "version": "0.1.3",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.3/Facet_0.1.3.ipa",
-          "size": 731738,
-          "localizedDescription": "- 修复：状态栏诊断支持解析二进制归档运营商名称，升级后可直接重新应用已保存配置（#2）\n- 修复：钱包卡面预览窗口缩放时保持裁剪中心点不偏移，优化进度浮层边距（#1）"
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/com.huami.facet.png"
