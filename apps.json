@@ -1209,6 +1209,643 @@
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/com.linkpass888.airbeep.png"
+    },
+    {
+      "name": "D2R Mobile",
+      "bundleIdentifier": "org.d2rmobile.app",
+      "developerName": "jhaizhou-ops",
+      "subtitle": "暗黑2重制版手机版（自备游戏文件）",
+      "version": "2.3.9",
+      "versionDate": "2026-12-07",
+      "downloadURL": "https://github.com/jiayx/d2r-mobile-build/releases/download/v2.3.9-build.29.1/D2RMobile-v2.3.9-build.29.1.ipa",
+      "size": 161145520,
+      "localizedDescription": "在 iPhone 上原生运行暗黑破坏神 II：狱火重生，需自备游戏文件。未签名，需自签安装，签名须保留内存权限。",
+      "versions": [
+        {
+          "version": "2.3.9",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/jiayx/d2r-mobile-build/releases/download/v2.3.9-build.29.1/D2RMobile-v2.3.9-build.29.1.ipa",
+          "size": 161145520,
+          "localizedDescription": "[English](#english) | [简体中文](#简体中文)\n\n## English\n\nSource: `c14e7c786c357b5a7ca7b1f4d2f1c511e6df670d`.\n\n- iOS 26 and later: `D2RMobile-v2.3.9-build.29.1.ipa`.\n- iOS 18–25: `D2RMobile-v2.3.9-build.29.1-ios18.ipa`.\n\nSign and install with [Sideloadly](https://sideloadly.io/), [iloader](https://iloader.app/), [AltStore Classic](https://faq.altstore.io/altstore-classic/your-altstore), [SideStore](https://sidestore.io/).\n\nUse matching Data and, for A14–A16 devices, the Legacy Device Pack for this game version. Imported matching resources can be reused. Metal shaders are included precompiled. This build has not been tested on a physical device.\n\nFor downloads and installation, see the [README](https://github.com/jiayx/d2r-mobile-build/blob/main/README.md).\n\n---\n\n## 简体中文\n\n源码：`c14e7c786c357b5a7ca7b1f"
+        },
+        {
+          "version": "2.3.8",
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/jiayx/d2r-mobile-build/releases/download/v2.3.8-build.28.1/D2RMobile-v2.3.8-build.28.1.ipa",
+          "size": 161145520,
+          "localizedDescription": "[English](#english) | [简体中文](#简体中文)\n\n## English\n\nSource: `98476eb374e6e2c761f99bc750688b550dc4e273`.\n\n- iOS 26 and later: `D2RMobile-v2.3.8-build.28.1.ipa`.\n- iOS 18–25: `D2RMobile-v2.3.8-build.28.1-ios18.ipa`.\n\nSign and install with [Sideloadly](https://sideloadly.io/), [iloader](https://iloader.app/), [AltStore Classic](https://faq.altstore.io/altstore-classic/your-altstore), [SideStore](https://sidestore.io/).\n\nUse matching Data and, for A14–A16 devices, the Legacy Device Pack for this game version. Imported matching resources can be reused. Metal shaders are included precompiled. This build has not been tested on a physical device.\n\nFor downloads and installation, see the [README](https://github.com/jiayx/d2r-mobile-build/blob/main/README.md).\n\n---\n\n## 简体中文\n\n源码：`98476eb374e6e2c761f99bc"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/jhaizhou-ops/d2r-mobile@main/dm/ios/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png"
+    },
+    {
+      "name": "ryP0",
+      "bundleIdentifier": "com.ry0.ryP0",
+      "developerName": "Sami-Wali",
+      "subtitle": "IPA 应用库：发现、下载、管理并跟踪更新",
+      "version": "2.3.2",
+      "versionDate": "2026-11-12",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
+      "size": 16554800,
+      "localizedDescription": "现代化的 iOS 应用库，从 GitHub 等来源发现、下载、管理 IPA 并自动跟踪更新。",
+      "versions": [
+        {
+          "version": "2.3.2",
+          "date": "2026-11-12",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
+          "size": 16554800,
+          "localizedDescription": "## 🌟 What's New\r\n\r\n### 🛠️ Bug Fixes & Improvements\r\n* **Update Tracker:** Resolved issues where app updates were not tracking or displaying properly.\r\n  > **New Setting:** Added **\"Track All Releases\"** — enable this to track the newest versions, even if they are Action builds.\r\n\r\n* **Installation Methods:** Fixed app installation failures and improved overall stability."
+        },
+        {
+          "version": "2.3",
+          "date": "2026-11-10",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3/ryP0-2.3.ipa",
+          "size": 16533197,
+          "localizedDescription": "## 🌟 What's New\r\n\r\n### ❄️ Interactive Winter Theme\r\n* Snow now settles dynamically on cards and category tabs.\r\n* **Shake it loose:** Simply swipe across the category bar or long-press any card to shake the snow off.\r\n\r\n### 🎵 Background Music\r\n* Supports importing and playing your own local `.mp3` files.\r\n\r\n### 🧩 Strata & Kagura Support\r\n* Full compatibility to install apps and monitor updates directly through Strata and Kagura.\r\n\r\n### 🌸 Sakura Accent\r\n* Added a new soft-pink accent palette to refresh your interface aesthetics.\r\n\r\n### 📚 Multi-Source Unified Catalog\r\n* Combine multiple repositories into a single unified view. Choose exactly which sources to browse together.\r\n\r\n### ⚡ Prefer TIPA\r\n* Set TIPA as your default package format preference whenever both standard IPA and TIPA builds "
+        },
+        {
+          "version": "2.2",
+          "date": "2026-10-23",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.2/ryP0-unsigned.ipa",
+          "size": 14531954,
+          "localizedDescription": "# What’s New\r\n\r\n- Install Apps Directly on LiveContainer 1 Without LiveContainer 2 (Thats include any Container App)\r\n- Improved background downloads and Live Activity handling (only for Sideload not work with Containers).\r\n- Added built-in file picker compatibility for **LiveContainer**, without requiring the **Fix File Picker** option.\r\n- Added the new **PS3** theme with and Colors.\r\n- Added Installation Location to track updates for installed apps \r\n- Improved download count and progress indicators on the **Downloads** tab.\r\n- Fix Sign-in with Google Account \r\n- Add sections for Port Category (Ready to Install) (Built it Yourself)\r\n\r\n## Notes\r\n\r\n**LiveContainer or any Container App Users:** Enable **\"Switch App Without Asking\"** from the settings."
+        },
+        {
+          "version": "2.1",
+          "date": "2026-10-16",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.1/ryP0-unsigned.ipa",
+          "size": 11010317,
+          "localizedDescription": "# What’s New\r\n\r\n## ryP0 2.1\r\n\r\n- Fixed IPA downloads for non LiveContainer users.\r\n- Added the new **Orbit** theme.\r\n- App requests now require **GitHub sign-in**, making it easier to track request status.\r\n\r\n## Notes\r\n\r\n**LiveContainer users:** Run ryP0 as a Shared App in LiveContainer 2 to keep LiveContainer 1 available for installations."
+        },
+        {
+          "version": "2.0",
+          "date": "2026-10-11",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.0/ryP0-unsigned.ipa",
+          "size": 10751321,
+          "localizedDescription": "# What's New\r\n\r\n## ryP0 2.0 brings a rebuilt native iOS experience with more ways to discover, download, and organize apps.\r\n\r\n- Native SwiftUI interface with Liquid Glass controls on iOS 26.\r\n- Search, category filters, and support for multiple app sources.\r\n- Favorites and a New Releases page with searchable updates.\r\n- Available version history, release-channel filters, and Patch Notes.\r\n- In-app IPA downloads with progress, cancellation, and retry.\r\n- Background downloads and Live Activities on supported installations.\r\n- Save downloaded IPAs to Files or share them without downloading again.\r\n- LiveContainer, AltStore, and SideStore integrations.\r\n- Return to LiveContainer directly when running inside it.\r\n- Submit app requests and follow their status in My Requests.\r\n- Save app icons "
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/Sami-Wali/ryP0@main/assets/icons/ryP0-iOS-Dark-1024@1x.png"
+    },
+    {
+      "name": "AirCard-iOS",
+      "bundleIdentifier": "com.mak5er.aircard",
+      "developerName": "Mak5er",
+      "subtitle": "定制 Apple Wallet 卡面与锁屏密码盘主题",
+      "version": "1.3.2",
+      "versionDate": "2026-10-04",
+      "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa",
+      "size": 4638147,
+      "localizedDescription": "在 iOS 27 上定制 Apple Wallet 卡面皮肤和锁屏密码盘主题。",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-10-04",
+          "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa",
+          "size": 4638147,
+          "localizedDescription": "## What's Changed in v1.3.2 🚀\n\nThis update brings full feature parity with AirCard macOS v1.2.6, restores robust card discovery across all iOS versions, introduces automatic bank/network recognition with custom card nicknames, delivers an ultra-fast tunnel cache (0.02s connections), and completely resolves wallpaper flashing for Collections and Mercury wallpapers.\n\n### 💳 Wallet Card Discovery & Bank Identification\n• **Universal Wallet Log Parser**: Ported the proven `WalletScanParser` from AirCard macOS. Captures cards from `Dashboard loading (...): for SOO+`, `passIDs[InSession]`, `passIDs[global]`, and modern JSON NFC activations (`\"identifier\": \"HEX\"`).\n• **Automatic Bank & Network Detection**: Recognizes Visa, Mastercard, American Express, UnionPay, Discover, and JCB via applet AIDs du"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-10-01",
+          "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.1/AirCard-iOS.ipa",
+          "size": 4597510,
+          "localizedDescription": "## What's Changed in v1.3.1\n\n### 📲 Pairing File Import (iOS 18 – iOS 26 Support!)\n• **SideStore & LiveContainer Pairing File Support**: You can now import pairing files (`.mobiledevicepairing`, `.plist`, `.mobilepair`) directly from SideStore, LiveContainer, iLoader, AltStore, Jitterbug, or PC/Mac.\n• **No iOS 27 Required**: Users on iOS 18.0 through iOS 26 can now fully use AirCard-iOS by simply importing their pairing file from SideStore or LiveContainer.\n• **Safe Unpair / Reset**: Added a dedicated \"Delete Pairing / Unpair\" button to reset or switch pairing configurations without having to reinstall the app.\n• **In-App Pairing Guide**: Added a step-by-step setup guide sheet with exact paths to locate pairing files in the Files app (e.g. `SideStore/ALTPairingFile.mobiledevicepairing`).\n• "
+        },
+        {
+          "version": "1.3",
+          "date": "2026-09-20",
+          "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3/AirCard-iOS.ipa",
+          "size": 4452235,
+          "localizedDescription": "## What's Changed in v1.3\n\n> **Note**: AirCard-iOS currently supports **iOS 27.0 and newer (iOS 27+)**.\n\n### PosterBoard Wallpapers (.tendies)\n• Added support for importing and unpacking `.tendies` wallpaper archives.\n• Automatic PosterBoard container detection and active descriptor UUID preservation.\n• Integrated instant WebKit NeoSpring respring right after flashing (no device reboot required).\n\n### Apple Wallet & Passcode Theming\n• Added PDF artwork generation for transit passes (Suica, Pasmo, etc.).\n• Fixed keypad preview framing and TelephonyUI cache paths.\n• Cleaned up passcode number localization pickers.\n• Removed sluggish button glide animations when scanning cards and copying logs.\n\n### UI & Quality of Life\n• Centered action buttons and removed misplaced list divider lines across"
+        },
+        {
+          "version": "1.2.5",
+          "date": "2026-09-19",
+          "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.2.5/AirCard-iOS.ipa",
+          "size": 4180858,
+          "localizedDescription": "## What's Changed in v1.2.5\n\n### 🛡️ Crash & Memory Fixes\n- **Stack Overflow Crash Resolved:** Eliminated crashes on iOS 17/18 during TLS PSK and Tokio handshakes by delegating exploit and syslog routines to dedicated 4MB stack threads.\n- **Jetsam OOM Kill Prevention:** SwiftUI card grid now uses memory-efficient 512px thumbnails; full-resolution artwork is loaded on-demand during flash and immediately deallocated.\n\n### 🌐 Network & Tunnel Resilience\n- **LocalDevVPN & Loopback Routing:** Restored loopback priority (127.0.0.1, 10.7.0.1, 10.7.0.3) with adaptive 6s timeouts.\n- **Local Network Prompt:** Automatically verifies and requests Local Network permissions on launch.\n\n### ⚡ AirTraffic & PassKit Enhancements\n- **Airlock Directory Guarantee:** Automatically ensures `/var/mobile/Media/Airlo"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/Mak5er/AirCard-iOS@main/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+    },
+    {
+      "name": "Apollo",
+      "bundleIdentifier": "com.christianselig.Apollo",
+      "developerName": "Apollo-Reborn",
+      "subtitle": "Apollo Reddit 客户端改版（无扩展版）",
+      "version": "4.2.1",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1-NOEXTENSIONS.ipa",
+      "size": 125751994,
+      "localizedDescription": "Apollo Reddit 客户端改版，用自己的 API key，解锁 Ultra 等增强功能。无扩展版。",
+      "versions": [
+        {
+          "version": "4.2.1",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1-NOEXTENSIONS.ipa",
+          "size": 125751994,
+          "localizedDescription": "### Features\n\n- Ship **two IPAs**, **Apollo Reborn** and **Apollo Reborn No Extensions**, in place of six: they're the former GLASS builds under new names and install on the same iOS versions as before (#1878: @IllIIllIllIllII)\n  - Every source you already use, including Standard, No Extensions and GLASS Icons, now installs the matching build and updates it in place\n  - Updating from the Standard build on iOS 26 or 27 turns Liquid Glass on; switch back to the classic look under Settings → Apollo Reborn → Interface → Appearance. Below iOS 26 nothing changes, and the iPhone Duo always uses Liquid Glass\n- Add **Holiday extras** under Settings → Apollo Reborn → Interface → Special, all off by default: **Snowfall** across the app, **Snow on Tab Bar**, and **Holiday Tab Icons** (a gift for Posts"
+        },
+        {
+          "version": "4.2.0",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0-GLASS-NOEXTENSIONS.ipa",
+          "size": 124759278,
+          "localizedDescription": "### Features\n\n- Add Reddit's **For You** feed to Home: pick For You in Home's Sort by… menu to see the posts Reddit picks for you, drawn with Apollo's own post cards (#1641: @jordanearle)\n  - It needs a signed-in account: API-Key-Free accounts load it right away, and API-key accounts sign in to reddit.com once, the same sign-in Polls use. It stays on across launches until you pick another sort\n- Add **GraphQL (Beta)** for **API-Key-Free** accounts: with **Use GraphQL** on, Apollo loads a subreddit's posts, a post's comments and their \"more replies\" through Reddit's GraphQL API, the one Reddit's own apps use, which Reddit counts separately from the usual rate limit (#1811, #1818: @DeltAndy123, @icpryde)\n  - Off by default under Accounts & API Keys → Routes → GraphQL (Beta). It covers a subr"
+        },
+        {
+          "version": "4.1.0",
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.1.0/Apollo-Reborn-4.1.0-GLASS-NOEXTENSIONS.ipa",
+          "size": 119160349,
+          "localizedDescription": "### Features\n\n- Add a **Subreddit Switcher** choice of **Classic** or **Modern** under Interface → Display & Navigation: Classic brings back Apollo's original Favorites popup for title taps and Posts tab holds, and Modern keeps the search sheet (#1604: @IllIIllIllIllII)\n  - Classic is the default on regular iPhones, so updating from 4.0.x brings the popup back; Modern is the default on iPhone Duo\n  - Modern now opens with the keyboard up and starts loading your pick right away, and on the iPhone Duo holding the Posts tab opens the switcher from the side rail and when unfolded\n- Add **Jump Button Navigation** so the comment jump button can step through comments posted since your last visit instead of top-level threads; press and hold to go back one (#1506: @IllIIllIllIllII)\n  - Choose Threa"
+        },
+        {
+          "version": "4.0.1",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.0.1/Apollo-Reborn-4.0.1-GLASS-NOEXTENSIONS.ipa",
+          "size": 118945807,
+          "localizedDescription": "### Performance\n\n- Send fewer Reddit requests on **API-Key-Free** accounts by not repeating link preview lookups for sites that block previews and by briefly reusing the Inbox's reply lookups, so ordinary reading reaches Reddit's rate limit later (#1579: @icpryde)\n  - New replies, and anything you post or edit, still refresh right away\n\n### Fixes\n\n- Fix **multi-photo posts** showing a reddit.com link and 0 photos since Reddit began marking their photos as failed, so the gallery, feed carousel, media viewer, Save All and Gallery View show them again (#1589: @icpryde)\n  - Covers galleries posted from Apollo with Reddit as the Media Upload Host and from other apps; they show as square cards in the feed\n- Fix **API-Key-Free search** showing \"Error searching\" or \"Error loading subreddits\" for p"
+        },
+        {
+          "version": "4.0.0",
+          "date": "2026-10-25",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.0.0/Apollo-Reborn-4.0.0-GLASS-NOEXTENSIONS.ipa",
+          "size": 118896090,
+          "localizedDescription": "### Features\r\n\r\n- Add **iPhone Duo** support with layouts that adapt to the closed display, open portrait, open landscape and partially folded positions, using the existing Apollo Reborn builds (#1245: @IllIIllIllIllII)\r\n  - Browse a feed beside its comments, choose Original or Focused content widths, and open the subreddit list in a Standard or Liquid Glass panel\r\n  - Inbox, Account and Settings gain sidebar/detail layouts in open landscape, while Search can keep results beside the page you open\r\n  - Pixel Pals is unavailable on Duo; regular iPhones keep it\r\n- Add an optional **iPad Layout (Beta)** on iPadOS 18 and later, with a native sidebar, adjustable feed and reader columns, and full-width Gallery View (#1385: @jordanearle)\r\n  - Try it from the one-time invitation or turn on iPad Lay"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/Apollo-Reborn/Apollo-Reborn@main/Resources/ApolloRebornPreviewIcon.png"
+    },
+    {
+      "name": "BuildBox",
+      "bundleIdentifier": "com.mikevillarroel.buildbox",
+      "developerName": "mikevillarroel",
+      "subtitle": "手机上编译 Swift 源码成 IPA 并签名安装",
+      "version": "2.1.9",
+      "versionDate": "2026-11-28",
+      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+      "size": 27614211,
+      "localizedDescription": "在 iPhone 上把 Swift 源码编译成未签名 IPA 并签名安装，全程手机完成。",
+      "versions": [
+        {
+          "version": "2.1.9",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+          "size": 27614211,
+          "localizedDescription": "Maintenance update."
+        },
+        {
+          "version": "2.1.8",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.8/BuildBox-2.1.8.ipa",
+          "size": 25079319,
+          "localizedDescription": "# BuildBox 2.1.8 — What's New (release notes)\n\n**Headline: Sign with Apple ID is here — plus a whole new look.**\n\n- **Sign with Apple ID** — no certificate files needed. Sign in with your Apple ID right in the Sign tab and BuildBox takes care of the rest: sign your IPAs and install them, all on your iPhone. Developer accounts and free Apple IDs both work.\n- **Free Apple IDs install too** — apps signed with a free Apple ID install right from the same page, with the built-in Pair & LocalDev. No computer needed.\n- **Remove Glass theme** — new in Settings → Appearance, on by default: every glass surface becomes one solid grey. You also pick your bottom bar: the BuildBox bar, a floating black bar at Apple's exact size and resting position, or Apple's own bar.\n- **Sign tab polish** — all the pil"
+        },
+        {
+          "version": "2.1.7",
+          "date": "2026-11-07",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.7/BuildBox-2.1.7.ipa",
+          "size": 15942746,
+          "localizedDescription": "Animated .tendie wallpapers inside BuildBox — set a .tendie as your animated background across the whole app.\n\nPlus: solid-blue Catalog buttons, a cleaner Sources tab, the Sideloading filter first, and updated app categories.\n\nRequires iOS 18 or later."
+        },
+        {
+          "version": "2.1.6",
+          "date": "2026-11-06",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.6/BuildBox-2.1.6.ipa",
+          "size": 15597600,
+          "localizedDescription": "Fixes the crash when signing large IPAs (like Instagram), introduced in 2.1.5 — that's why 2.1.5 was pulled. Signing now handles the biggest IPAs end to end, tested on device.\nAlso: BuildBox now shows up in the Files app, so you can manage its folders directly.\n\n**One-time note:** if your current BuildBox was signed with a *different* certificate/team than the one you use now (for example a shared/public cert), iOS won't update it in place — delete BuildBox once and install fresh. Your own certificate installs update normally.\n\nRequires iOS 18 or later.\n"
+        },
+        {
+          "version": "2.1.4",
+          "date": "2026-11-03",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.4/BuildBox-2.1.4.ipa",
+          "size": 15595926,
+          "localizedDescription": "New app icon."
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/mikevillarroel/buildbox-ios@main/docs/assets/buildbox-icon.png"
+    },
+    {
+      "name": "FilzaEscaped27",
+      "bundleIdentifier": "com.jbjf.filza",
+      "developerName": "jbjflab",
+      "subtitle": "Filza 文件管理器（hotd0g，iOS 26/27.2）",
+      "version": "4.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://git.jbjflab.top/admin/FilzaEscaped27/releases/download/v5.0.0/FilzaEscaped27_4.0.ipa",
+      "size": 18135659,
+      "localizedDescription": "FilzaEscaped27 4.0：hotd0g + worse_query 文件管理器，iOS 26/27.2。",
+      "versions": [
+        {
+          "version": "4.0",
+          "date": "2026-12-13",
+          "downloadURL": "https://git.jbjflab.top/admin/FilzaEscaped27/releases/download/v5.0.0/FilzaEscaped27_4.0.ipa",
+          "size": 18135659,
+          "localizedDescription": "FilzaEscaped27 (Filza 4.0) and FilzaEscaped (Filza 5.0) builds for iOS 26/27.2. hotd0g is primary; worse_query is the fallback on iOS 27.2 and earlier, and hotd0g-only on iOS 27.3+.\n\nBuilds in this release:\n\n- FilzaEscaped27 4.0 public: com.jbjf.filza, SSH 2222\n- FilzaEscaped27 4.0 developer: com.jbjf.filzanb, SSH 2222\n- FilzaEscaped 5.0 public: com.jbjf.filza5, SSH 2223\n- FilzaEscaped 5.0 developer: com.jbjf.filzanb5, SSH 2223\n- All four bundle IDs differ, so the apps can be installed side by side.\n\nFeatures:\n\n- SSH Server and WebDAV start automatically on all four builds; the background Picture-in-Picture keep-alive is opt-in and off by default.\n- hotd0g Containers/Media/Library access; per-container worse_query fallback.\n- App Manager real names, data sizes, direct hotd0g scanning and e"
+        }
+      ],
+      "iconURL": "https://ipa.xccmyvps.online/icons/com.jbjf.appsmanager.png"
+    },
+    {
+      "name": "GestaltEdit",
+      "bundleIdentifier": "me.ssus.gestaltedit",
+      "developerName": "frs0n",
+      "subtitle": "iOS 27 MobileGestalt 编辑器",
+      "version": "2.3.1",
+      "versionDate": "2026-11-16",
+      "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
+      "size": 7261456,
+      "localizedDescription": "iOS 27 MobileGestalt 编辑工具。",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
+          "size": 7261456,
+          "localizedDescription": "## What’s new\n\n- Fixed the Watch setup sheet dismissing immediately on its first presentation.\n- Added a native unsupported-system screen on iOS / iPadOS 26 and blocked on-device MobileGestalt access on unsupported systems. On-device editing requires iOS / iPadOS 27 or later.\n\n## Download and signing\n\n`GestaltEdit-v2.3.1-unsigned.ipa` is a local Release build, version **2.3.1 (14)**, containing the iPhone app and Watch helper.\n\nBoth apps carry **ad-hoc placeholder signatures with their App Group entitlements**. Re-sign both with suitable App Group-enabled profiles and preserve the embedded Watch app before installation. For Apple Watch signing and installation, see the community tool [WatchBridge](https://github.com/AdminZachary/WatchBridge), which is not affiliated with this project.\n\nRel"
+        },
+        {
+          "version": "2.3",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3/GestaltEdit-v2.3-unsigned.ipa",
+          "size": 7287092,
+          "localizedDescription": "## What’s new\n\n- Reorganized MG presets and added two-stage Siri AI setup for iOS 27, including recovery of the original device identity after model setup.\n- Added backup change details and clearer restore confirmation.\n- Simplified the expandable device selector and updated the connection status color.\n- Added an unsupported-system message for watchOS 26.\n\n## Download and signing\n\n`GestaltEdit-v2.3-unsigned.ipa` is a local Release build, version **2.3 (13)**, containing the iPhone app and Watch helper.\n\nBoth apps carry **ad-hoc placeholder signatures with their App Group entitlements**. Re-sign both with suitable App Group-enabled profiles and preserve the embedded Watch app before installation. For Apple Watch signing and installation, see the community tool [WatchBridge](https://github."
+        },
+        {
+          "version": "2.2.1",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.2.1/GestaltEdit-v2.2.1-unsigned.ipa",
+          "size": 7218552,
+          "localizedDescription": "## What's new\n\n- Apple Watch now automatically requests a NeoSpring interface restart after Apply, field saves, and backup restores, once writing and readback verification have succeeded.\n- Removed the separate Restart Watch Interface button.\n- If the restart request cannot be confirmed, the successful MG save remains recorded and is not retried automatically.\n\n## Download and signing\n\n`GestaltEdit-v2.2.1-unsigned.ipa` is a local Release build, version **2.2.1 (12)**. It contains both the iPhone app and the Watch helper.\n\nBoth apps have **ad-hoc placeholder signatures with their App Group entitlements**. Re-sign both with suitable App Group-enabled profiles and preserve the embedded Watch app. For Apple Watch signing and installation, see the community tool [WatchBridge](https://github.com"
+        },
+        {
+          "version": "2.2",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.2/GestaltEdit-v2.2-unsigned.ipa",
+          "size": 7219438,
+          "localizedDescription": "## What's new\n\n- Added an Apple Watch helper controlled from GestaltEdit on iPhone, with Watch-specific presets, field editing, backup and restore.\n- Added Hermès and Ultra watch face presets, including class 29/38 layout selection on supported watchOS builds.\n- Combined Watch intelligence options into one Siri AI preset, with automatic MG region adjustment for unsupported regions.\n- Improved device selection: Apple Watch remains discoverable when unpaired, the list starts collapsed, and opening setup or switching devices preserves its expanded state.\n- Added an iPhone control that asks the Watch helper to restart the Watch interface.\n\n## Download and signing\n\n`GestaltEdit-v2.2-unsigned.ipa` is a local Release build, version **2.2 (11)**. It includes both the iPhone app and the Watch helpe"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.1.1/GestaltEdit-v2.1.1.ipa",
+          "size": 5919514,
+          "localizedDescription": "## 更新内容\n\n- 改进重签后的 App Group 兼容性，访问失败时自动尝试其他可用组。\n- 验证 MobileGestalt 实际读写权限，并在必要时切换查询参数。\n- 自动补齐缺失的缓存目录，访问期间保留并恢复原有共享缓存。\n- 加强并发访问保护，细分访问失败原因。\n- 保留 v2.1.0 的 Siri AI 修复。\n\n## 下载与安装\n\n`GestaltEdit-v2.1.1.ipa` 为本地 Release 构建，版本 2.1.1（10）。打包时已嵌入 App Group 权限，仍需使用支持 App Group 的签名工具重新签名安装。\n\n本地构建、缓存处理测试与设备配置测试已通过。尚未对本版本进行真机验证。\n"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/frs0n/GestaltEdit@main/docs/icon.png"
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "App Store IPA 下载与安装工具",
+      "version": "2.3.5",
+      "versionDate": "2026-11-23",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300,
+      "localizedDescription": "iOS App Store IPA 下载器与安装器。公开版停在 2.3.5，后续版本不再公开发布。",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "localizedDescription": "## iPadn 2.3.5\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\r\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\r\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优"
+        },
+        {
+          "version": "2.3.4",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-unsigned.ipa",
+          "size": 49929497,
+          "localizedDescription": "## iPadn 2.3.4\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.4** 体验与稳定性全面升级版：全面打通 **TestFlight 实时同步下载、后台断点续传、统一自动安装与灵动岛进度同步**；取消下载页与「应用包」冗余分组并在全应用（含「已解密」「Wi‑Fi 传输」「存储空间」）统一极简单色 TestFlight 图标；重构下载与 TestFlight 暂停/继续及全状态切换弹性形变动效；根治多账号切换反复触发验证码、多手机号 2FA 与 0 应用账号卡顿；统一「应用包」5 秒侧滑撤销与全应用原生居中弹窗、优化本机配对引导，并补齐 App Store 账单/条款报错引导及原生安装 iOS 17.4+ 与局域网防护。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **TestFlight 同步下载、后台续传、自动安装与灵动岛同步**\r\n  - TestFlight 任务在元数据就绪并实际开始下载后，实时同步显示在「下载」页顶部（准备阶段不提前占位）并联动底部「下载」标签角标，下载过程进度环与常规 App Store 下载体验保持一致。\r\n  - 接入后台传输与前台回退保活，支持真暂停/断点续传（`resumeData` 保存、续传不消耗重试次数、CDN 签名过期自动刷新链接）、实时网速/ETA 估算，并联动「全部暂停 / 全部继续」。\r\n  - TestFlight 同步接入「下载完成后自动安装"
+        },
+        {
+          "version": "2.3.3",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-unsigned.ipa",
+          "size": 49810722,
+          "localizedDescription": "## iPadn 2.3.3\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.3** 全面加固与体验升级版：重点修复下载/领许可时偶发「Apple 暂时无法完成该操作」的协议盲区（补齐 `1008` 会话过期刷新、`-128` 地区自动纠偏、新版条款提示与 HTTP 200 诊断日志）；升级「下载」页多选与统一撤销删除，新增安装包构建 SDK / Xcode 版本速查，修复「应用包」左滑变灰遮罩，并完成一轮覆盖安全脱敏、滚动性能、深浅色对比度与 11 语言本地化的全面审计优化。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **修复 Apple 下载/获取报错「暂时无法完成该操作」与诊断盲区**\r\n  - 补齐 `1008`（设备验证/会话过期）在下载、历史版本票据、领免费许可及 Mac 包路径中的自动刷新与重新登录处理；补充密码已更改（`Your password has changed.`）与账号停用（`Your account is disabled.`）的明确引导。\r\n  - 新增 `-128`（`MZCommerce.CountryMismatch`）自动纠偏：安全校验 Apple 返回的 `resetAndRedirect?dsf=` 商店代码，自动更新账号真实地区并重试，避免 `+86` 手机号或转区账号卡在地区错配。\r\n  - 新增 `buyProductFailure` 新版 App Sto"
+        },
+        {
+          "version": "2.3.2",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.2/iPadn-2.3.2-unsigned.ipa",
+          "size": 46607676,
+          "localizedDescription": "## iPadn 2.3.2\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.2** 修复与体验优化版：全面补全**「已购项目」历史与已下架应用**并大幅提升同步速度，解决切换账号后已购应用图标卡在灰色占位的问题，修复 **TestFlight** 登录误报「暂不支持多个受信任号码」与设备身份缓存失效，并修正深色模式下设置页「可更新」标签看不清的对比度问题。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **完整同步「已购项目」历史记录与已下架应用**\r\n  - 在原有 DMAP 活跃目录同步的基础上，接入 Apple 完整购买历史接口（`/commerce/account/purchases`，自动处理 pod/cookie 握手、401/403 会话静默刷新与多语言购买日期解析），并与 DMAP 结果智能合并，找回大量历史与已下架应用（含俄区等地区已下架应用）。\r\n  - 首次全量历史同步改用 **6 路并发** 拉取（并在列表顶部实时显示 `已完成/总年份` 进度），大幅缩短多年账号等待时间；同步完成后自动记录进度，日常刷新仅增量扫描当年记录，几秒即可完成；右上角菜单亦支持随时手动触发「同步完整购买历史」。\r\n- **修复切换账号后已购列表图标一直加载不出来**\r\n  - 修复切换 Apple 账号后，后台防抖更新商店地区时误中止 `loadOwnedArtwork()` 拉取任务的竞态问题；改为按账号"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.1/iPadn-2.3.1-unsigned.ipa",
+          "size": 46562021,
+          "localizedDescription": "## iPadn 2.3.1\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.0** 的首个快速修复与性能优化版：全面恢复 **iOS / iPadOS 16** 兼容运行，彻底解决快速滑动已缓存及未缓存「历史版本」长列表时的掉帧卡顿，新增跨区下载失败（`2059` / `1010`）后的智能原因提示与一键切换账号重试，并补齐 Xcode / TestFlight CI 编译与初始化稳定性。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **恢复 iOS / iPadOS 16 完整兼容（感谢 [@tageniu](https://github.com/tageniu) 在 PR #108 的贡献）**\r\n  - 修复 `v2.3.0` 构建时将部署目标升至 iOS 17 导致 iOS 16 设备冷启动即因 `dyld` 缺失 `Symbols.framework` 闪退的问题：统一把 SwiftPM、`xtool` 与 Xcode 的最低部署目标恢复为 **iOS 16.0**，并对 `Symbols`、`Translation`、`ActivityKit` 保持弱链接（`LC_LOAD_WEAK_DYLIB`）与完整运行时可用性防护。\r\n  - 修复 iOS 16 设备本地生成安装 PKCS#12 证书时 `SecItemImport` 因默认 AES 算法不兼容导致的失败：iOS 16 上自动回退为兼容"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/mengangs/ipadn@main/iPadn-iOS/iPadn/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
+    },
+    {
+      "name": "iRAM+",
+      "bundleIdentifier": "novadev.iram-plus",
+      "developerName": "NexSideloading",
+      "subtitle": "给侧载 App 开 Increased Memory Limit",
+      "version": "1.3.1",
+      "versionDate": "2026-09-18",
+      "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
+      "size": 4562979,
+      "localizedDescription": "在设备端直接给侧载 App 启用 Increased Memory Limit 内存权限。",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-09-18",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
+          "size": 4562979,
+          "localizedDescription": "Hey everyone,\r\nSorry for not working on or updating this app in a while, but this release fixes the -80045 sign in issue and other bugs!"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-09-13",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.0/iRAM-Plus.ipa",
+          "size": 4556375,
+          "localizedDescription": "- **Fixed login**: Fix GSA authentication & login\r\n- **Dual Entitlements System**: Now supports both Increased Memory Limit and Extended Virtual Addressing with individual toggles\r\n- **Settings Restructuring**: New \"Entitlements\" and \"Options\" sections with improved organization\r\n- **Apple ID → Apple Account**: Renamed throughout the app with automatic credential migration\r\n- **Debug Mode**: New debug toggle that controls API responses, server response buttons, and debug logs\r\n- **Navigation Fixes**: Fixed login flow to properly navigate to app selection instead of skipping to add entitlements\r\n- **Anisette Server Fix**: Fixed server selection reverting to \"Custom\" after selection\r\n- **iPad Optimization**: Added fixed width constraints to prevent excessive width on larger screens\r\n- **Enti"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-08-01",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.2.0/iRAM-Plus.ipa",
+          "size": 2846145,
+          "localizedDescription": "- Add settings page with custom anisette server dropdown, loaded from official SideStore anisette servers list\r\n- Save login to keychain option (Default on) in settings\r\n- Add proper page navigation and back buttons\r\n- Autofill sign in details from keychain if stored\r\n- App logo in 'Choose an app' page\r\n- Bug fixes"
+        },
+        {
+          "version": "1.1.2",
+          "date": "2026-07-26",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.1.2/iRAM-Plus.ipa",
+          "size": 1843232,
+          "localizedDescription": "- Fix various 2FA bugs\r\n- Fix UI Freeze\r\n- Add padding for keyboard input\r\n- Fix page layouts, and wizard navigation"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/NexSideloading/iRAM-Plus@main/iRAM-Plus/Assets.xcassets/AppIcon.appiconset/icon.png"
+    },
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "subtitle": "iOS 种子下载客户端",
+      "version": "2.3.0-1",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+      "size": 25073464,
+      "localizedDescription": "iOS 16+ 的 Torrent 种子下载客户端。",
+      "versions": [
+        {
+          "version": "2.3.0-1",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size": 25073464,
+          "localizedDescription": "## What’s new:\r\n- iPhone Duo support.\r\n- iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC’s playback controls within reach on the bottom half.\r\n- Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\r\n- Tamil and Turkish are now available in iTorrent.\r\n\r\n## Improvements:\r\n- Polished navigation and toolbars for iOS 27.\r\n- Refreshed download Live Activities on the Lock Screen.\r\n- Updated libtorrent to 2.1.2 \r\n- Improved Picture in Picture and AirPlay playback in VLC.\r\n- Refreshed the Patreon supporters list.\r\n\r\n## Fixes:\r\n- Fixed false download-complete notifications when reopening the app.\r\n- Fixed crashes when browsing torrent files or managing trackers.\r\n- Improved stability when switching background download mo"
+        },
+        {
+          "version": "2.2.0-1",
+          "date": "2026-07-19",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
+          "size": 24288935,
+          "localizedDescription": "## What's new:\r\n* Meet the new built-in VLC player. Play compatible video and audio files directly in iTorrent, even while they are still downloading.\r\n* Enjoy Picture in Picture, playback speeds from 0.5x to 2x, audio and subtitle track selection, precise seeking, and system media controls.\r\n* Take playback to a bigger screen with AirPlay or a compatible player discovered on your local network.\r\n* Choose how pieces are downloaded with Sequential and First & Last priority modes, making it easier to start watching sooner.\r\n* Select and share multiple completed files or entire folders in one go.\r\n\r\n## Improvements:\r\n* Refreshed the interface for iOS 26, with Liquid Glass styling, cleaner dialogs, and more polished navigation.\r\n* Made torrent details smoother and easier to use, with clearer d"
+        },
+        {
+          "version": "2.1.1-1",
+          "date": "2025-12-18",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.1-1/iTorrent.ipa",
+          "size": 8362011,
+          "localizedDescription": "## What’s new\r\n* Import/Export of RSS channels\r\n\r\n## Improvements\r\n* Files thumbnails now looks properly\r\n* Minor UI changes\r\n\r\n## Fixes\r\n* HTTPS trackers now works!\r\n* App crash on launch fixed\r\n* RSS magnet links now works\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.1.0-1...v2.1.1-1"
+        },
+        {
+          "version": "2.1.0-1",
+          "date": "2025-10-25",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.0-1/iTorrent.ipa",
+          "size": 7092275,
+          "localizedDescription": "## What’s new\r\n* iOS 26 Support, iTorrent fully adopted new Liquid Glass design\r\n* LibTorrent updated to version 2.0.11\r\n* On first launch, app will ask if you'd like to use Cellular connection, instead of disabling it by default\r\n* Added German localization by @soebbing in https://github.com/XITRIX/iTorrent/pull/369\r\n* Added Italian localization by @fraucs in https://github.com/XITRIX/iTorrent/pull/385\r\n* Added Polish localization by @yaptx in https://github.com/XITRIX/iTorrent/pull/391\r\n* Added Spanish localization  by @Deci8BelioS in https://github.com/XITRIX/iTorrent/pull/396\r\n\r\n## Fixes\r\n* Crash on iOS <18 fixed\r\n\r\n## New Contributors\r\n* @soebbing made their first contribution in https://github.com/XITRIX/iTorrent/pull/369\r\n* @fraucs made their first contribution in https://github.com"
+        },
+        {
+          "version": "2.0.15-1",
+          "date": "2025-09-21",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.15-1/iTorrent.ipa",
+          "size": 7090878,
+          "localizedDescription": "## What’s new\r\n* iOS 26 Support, iTorrent fully adopted new Liquid Glass design\r\n* LibTorrent updated to version 2.0.11\r\n* On first launch, app will ask if you'd like to use Cellular connection, instead of disabling it by default\r\n* Added German localization by @soebbing in https://github.com/XITRIX/iTorrent/pull/369\r\n* Added Italian localization by @fraucs in https://github.com/XITRIX/iTorrent/pull/385\r\n* Added Polish localization by @yaptx in https://github.com/XITRIX/iTorrent/pull/391\r\n* Added Spanish localization  by @Deci8BelioS in https://github.com/XITRIX/iTorrent/pull/396\r\n\r\n## New Contributors\r\n* @soebbing made their first contribution in https://github.com/XITRIX/iTorrent/pull/369\r\n* @fraucs made their first contribution in https://github.com/XITRIX/iTorrent/pull/385\r\n* @yaptx ma"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/XITRIX/iTorrent@main/iTorrent/Core/Assets/Assets.xcassets/AppIcons/AppIcon-Blue.appiconset/AppIcon-Blue.png"
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "subtitle": "电池/充电功率/温度监测",
+      "version": "1.7.1",
+      "versionDate": "2026-12-06",
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+      "size": 3381818,
+      "localizedDescription": "用私有 API 监测 iPhone 电池、真实充电器瓦数、入电芯功率与温度传感器。",
+      "versions": [
+        {
+          "version": "1.7.1",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "size": 3381818,
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 修复\n\n- **电池能量可以直接输入。** 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\n---\n\n## Fixes\n\n- **The battery energy can be typed.** Settings → Battery energy is a number field now, to two decimals (for example 36.59 Wh), applied when you tap Done above the keyboard; the +/− buttons are still there for small adjustments. The range is 1–100 Wh, so an iPad's battery fits too. It used to move 0.1 Wh a tap — 216 taps from 15 Wh to 36.6 Wh. (#34)\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.7.0...v1.7.1\n"
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-11-07",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
+          "size": 3374224,
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **温度可以显示为华氏度。** 设置 → 单位 里可选\"自动 / °C / °F\"。\"自动\"跟随系统地区，以及\"设置 › 通用 › 语言与地区\"里的\"温度\"选项，所以地区使用华氏度的用户升级后会直接看到 °F。App 各页、图表、热力图、悬浮读数、实时活动和小组件都按所选单位显示；原始数据仍显示传感器给出的 °C。(#25)\n- **充电预估。** 充电时，功率页会显示充到 80% 和充到 100% 还要多久，以及大约几点。时间根据电量实际上升的速度推算，不依赖电池能量设置；要等电量变化两次才会出现，通常需要几分钟。80% 以后按典型充电曲线估算，只是近似值。(#27)\n- **显示版本号。** 设置 → 关于 里显示当前版本，原始数据导出的第一行也带上了版本号。(#27)\n- **iPad 布局。** iPad 横屏和 13 英寸竖屏时，各页分成两栏；窄屏时仍是一栏。历史记录里单次充电的详情页在 iPad 上不再横向铺满。(#22)\n- **iPad 热力图。** 在 iPad 上，发热页画的是 iPad 的轮廓，各区域按 iPad Pro 11 英寸的内部布局放置：主板在中间，两侧是电芯，充电芯片在 USB-C 接口旁。设备页和设置里的图标也换成了 iPad。(#13, #22)\n\n## 修复\n\n- 发热：CPU 簇（`pACC`、`eACC`）和图像处理器（`ISP`）等传感器以前被归入\"其他传感器\"，现在算作 SoC，SoC 区域的温度也会把它们算进去。iPhone 11 上 `FrontCameraDie`、`BC"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-10-27",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.6.0/MiniWatts-unsigned.ipa",
+          "size": 3332420,
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **iPhone 18 Pro 高功率充电时会提示读数可能只有一半。** 在 iPhone 18 Pro 系列上用有线充电、协商功率超过 30 W 时，表盘旁会显示\"可能只读到一半\"，功率页和适配器页也会说明原因：这种情况下输入和电芯两侧的传感器都可能只测到一半功率。数值本身不做修正。\n- **新增\"电量核对\"。** 充电时，App 会把电量上升的速度换算成功率，和电芯传感器在同一段时间里测到的功率对比。如果电量涨得明显比传感器测到的快（1.6 倍以上），表盘旁会显示\"读数偏低\"，并给出两边的数值；如果两边一致，会显示核对通过，上面那条\"可能只读到一半\"的提示也会隐藏。电量要上涨至少 3% 才能给出结果，通常需要几分钟。\n- **传感器按 SMC key 识别，重复的读数会合并。** iOS 27 上每个传感器都会出现两份，以前只取第一份，现在取两份的平均值；发热页的列表里每个传感器也只出现一次。发热页和原始数据会在传感器名旁边标出 key（比如电池温度偏高的那个是 `TG0B`）。\n- **电池能量按机型给默认值。** iPhone 18 Pro Max 为 21.75 Wh，iPhone 17 Pro Max 为 19.7 Wh，其他机型仍是 15 Wh。设置 → 电池能量 里会显示本机型的额定值，点\"使用\"即可填入。已经手动设置过的值保持不变。\n- **原始数据新增\"Derived power checks\"一节。** 这一节记录半功率提示是否生效，以及电量核对的结果。\n\n## 修复\n\n- 适配器：iPhone 18 "
+        },
+        {
+          "version": "1.5.1",
+          "date": "2026-10-13",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.5.1/MiniWatts-unsigned.ipa",
+          "size": 3305290,
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **输入读数不完整时，不再当作输入功率显示。** 在 iPad Pro 和 iPhone 18 Pro Max 上，输入传感器只测到了一部分功率（比如实际 43.5 W 只显示 21.8 W）。现在当进入电芯的功率比输入读数还大时，表盘改为显示\"进入电池\"的功率，不再计算效率和适配器利用率，并在功率页和适配器页说明原因。\n- **电池温度改用中位数。** 部分机型有四个同名的电池温度传感器，其中一个明显偏高。\"电池\"读数、热力图上的电池标记和分区标题现在都用中位数，四个读数仍然逐个列出。\n- **异常温度不再参与计算。** 以下读数不再计入热力图和最高温度，但仍保留在\"原始数据\"里，并注明原因：低于 −10 °C 的 PMU 传感器、高于 85 °C 而结温对不上的充电芯片温度、恰好为 0.0 °C 的传感器。\n- **支持 iPad。** 支持横竖屏，内容不再横向拉满。iPad 的传感器对应关系还没有验证，数据仅供参考。\n- **文案更准确。** \"来自充电器\"改为\"手机接口处 / 充电线圈处\"；适配器页注明额定功率是协商出的上限，不是功率计读数。\n- **原始数据更便于反馈。** 每个传感器带上服务编号，并列出被排除的读数。\n\n## 修复\n\n- 适配器：供电规格列表里不再出现\"65.5 V × 65.53 A\"这样的无效档位。\n- 实时活动：App 在前台时，读数变化 0.05 就会更新，不再等到变化 0.2 W 或 0.5 °C。\n\n## 注意\n\n- 这些修复是根据用户反馈的数据做的，没有在对应机型的真机上验证过。如果"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-10-10",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.5.0/MiniWatts-unsigned.ipa",
+          "size": 3284306,
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **缺失的读数不再显示成 0。** 某一侧没有读数时（例如无线充电没有输入电流），图表在那一段断开，不再掉到 0；能量统计也只累计真正测到的时间段。\n- **充电效率更准。** \"电芯占比\"和\"负载与损耗\"只按输入侧、电池侧同时有读数的时间段计算，某一侧中途缺失不会再把结果带偏。\n- **两个标签改名。** \"以热量损失\"改为\"负载与损耗\"：这部分是手机自身耗电加上转换损耗，并不全是发热。\"效率 / 往返效率\"改为\"电芯占比\"。\n- **\"暂停充电\"的判断更稳。** 状态切换要持续 30 秒才生效，不再来回跳；没有电池电流读数时显示\"保持状态未知\"，不再直接当成暂停充电。\n- **耗电估算不再因为切到后台而清空。** 短暂离开 App 再回来，估算值还在。\n- **历史文件损坏时不再被直接覆盖。** 读不出来的历史文件会改名保留，并在\"原始数据\"页给出提示。\n- **发热相关的说明更准确。** 系统热状态只说明\"可能\"在限制充电电流，不再说成确定的原因。\n\n## 修复\n\n- 历史记录：没有测到输入侧的记录，\"输入\"和\"充电器峰值\"显示为\"—\"，不再显示 0；列表里的迷你曲线改画电池侧功率，不再空白。\n- 实时活动：灵动岛展开后，右上角的状态文字和\"结束\"按钮不再被圆角裁掉；暂停提示能完整显示。\n- 原始数据：重名的 HID 服务各占一行，不再被合并。\n\n## 注意\n\n- 升级后历史记录的格式有变化，旧版本读不了新格式。**如果从 1.5.0 降级回旧版本，历史记录会丢失。**\n\n---\n\n## Improvements\n\n-"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/ResistanceTo/MiniWatts@master/docs/icon.png"
+    },
+    {
+      "name": "S2Arm",
+      "bundleIdentifier": "io.s2arm.games",
+      "developerName": "jhaizhou-ops",
+      "subtitle": "iPhone 上原生运行自备 Switch 游戏",
+      "version": "0.8.3",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+      "size": 75903170,
+      "localizedDescription": "在 iPhone/iPad 上原生运行自备的 Switch 游戏（Beta），需自备游戏文件。",
+      "versions": [
+        {
+          "version": "0.8.3",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+          "size": 75903170,
+          "localizedDescription": "# S2Arm v0.8.3\n\n热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。\n***Hotfix: some games built on Windows with 0.8.0–0.8.2 were missing most of their precompiled shaders.***\n\n## 升级须知\n\n- **用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。** 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。**安卓包不会自动提示，请重新出一次包。** 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\n  *If you built games on Windows with 0.8.0, 0.8.1 or 0.8.2, please check whether they need an update. On Windows, those versions left out most of the prepared shaders for some games while still reporting success, so the missing ones are compiled during play and cause extra stutter. Other games are not affected. Updating the "
+        },
+        {
+          "version": "0.8.2",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.2/S2Arm.ipa",
+          "size": 75901048,
+          "localizedDescription": "# S2Arm v0.8.2\n\n这一版主要补齐 **iPhone 上直接出包** 漏掉的按款数据，并修复 0.8.0 / 0.8.1 里大家报得最多的出包、推送和存档问题。\n***This release mainly restores the per-game data that **building directly on iPhone** was leaving out, and fixes the packaging, install and save problems reported most in 0.8.0 / 0.8.1.***\n\n## 升级须知\n\n- **用 0.8.0 或 0.8.1 在 iPhone 上出过包的，请在手机上重新出一次。** 旧包里缺按款数据（缺陷修补、帧率、宽屏和界面布局），只更新 App 补不上，App 也不会自动提示。在电脑上出的包不受这条影响。\n  *If you built games on your iPhone with 0.8.0 or 0.8.1, please build them again on the phone. Those builds are missing per-game data (fix-ups, frame rate, widescreen and interface layout); updating the app alone doesn't add it, and the app won't prompt you. Games built on a computer are not affected.*\n- **iCloud 存档同步：两端都要升到 0.8.2。** 只升一端时，这一版的修复不完整。\n  *iCloud save sync: update both devices to 0"
+        },
+        {
+          "version": "0.8.1",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
+          "size": 75449277,
+          "localizedDescription": "# S2Arm v0.8.1\n\n**iPhone 上直接出包**和 **Linux 电脑出包**（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。\n***Building packages directly on iPhone** and **building packages on a Linux PC** (iPhone / iPad packages, Android packages in Beta) have passed acceptance, and from this release the entry points are open to all players.*\n\n## 入口在哪\n\n- **iPhone 上直接出包**：先把 iPhone 上的 S2Arm 更新到 0.8.1（电脑端启动器里更新 S2Arm，或用发布页的 S2Arm.ipa 自签安装），然后在游戏库右上角齿轮的设置里点「在这台 iPhone 上出包」。\n  *Building on iPhone: first update S2Arm on your iPhone to 0.8.1 (update S2Arm from the desktop launcher, or sideload S2Arm.ipa from the release page), then open the settings under the gear icon at the top right of the library and tap \"Pack on this iPhone\".*\n  - 第一次使用要先选一份密钥文件 prod.keys，App 会拷一份保存，之后不用再选。\n    *The first time, pick your prod.keys file"
+        },
+        {
+          "version": "0.8.0",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.0/S2Arm.ipa",
+          "size": 23851742,
+          "localizedDescription": "# S2Arm v0.8.0\n\n这一版的两个重点：**iPhone 上直接出包**——在 iPhone 上就能把游戏出成包，可以中途退出接着出、切到后台照样跑；**Linux 电脑出包**——Linux 上可以出 iPhone / iPad 包和安卓包。同时修了一批开局即崩、读存档中止、补帧停摆和 Windows 出包路径过长的问题，即时存档更快更小，安卓 Vulkan 有一大批性能和正确性改进。0.7.4 只更新了安卓，Mac / Windows / iPhone 包与 0.7.3 是同一份，所以对苹果和 Windows 玩家，下面是 0.7.3 之后的全部改动。\n*Two highlights in this release: **building game packages directly on your iPhone** — you can quit and resume a build, and it keeps running in the background; and **building packages on Linux** — iPhone / iPad and Android packages can now be built on Linux. This release also fixes a batch of crash-on-start, save-mount aborts, frame interpolation getting stuck and over-long paths when packaging on Windows; save states are faster and smaller, and Android Vulkan gets a large set of performance and correctness i"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/jhaizhou-ops/S2Arm@main/launchers/macos/Branding/AppIcon-1024.png"
+    },
+    {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "subtitle": "原生 SwiftUI 贴吧客户端",
+      "version": "1.4.15",
+      "versionDate": "2026-10-10",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+      "size": 9347637,
+      "localizedDescription": "原生 SwiftUI 非官方百度贴吧客户端。",
+      "versions": [
+        {
+          "version": "1.4.15",
+          "date": "2026-10-10",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "size": 9347637,
+          "localizedDescription": "## What's included\n\n- Stabilizes Home tab reselection and refresh behavior after scrolling.\n- Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed.\n- A Home tap during an in-flight refresh returns to the top without creating a duplicate request.\n- Bumps the app and Open In extension to version `1.4.15` (build `59`).\n\n## Download\n\n`TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing.\n\n- Minimum iOS: `16.4`\n- Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7`\n- SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123`\n\nCI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.\n"
+        },
+        {
+          "version": "1.4.14",
+          "date": "2026-08-24",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.14/TiebaPure-v1.4.14-unsigned.ipa",
+          "size": 3787516,
+          "localizedDescription": "## 修改内容\n\n- 新增帖子本地保存：支持完整楼层和楼中楼离线阅读、媒体下载、搜索、回复更新、存储管理及备份导入导出。\n- 新增内置与自定义阅读字体，并完善首页重复点击刷新。\n- 自动检测账号登录失效，提示后清理当前登录态，同时避免旧请求或网络中断误触发退出。\n- 修复 iOS 16 嵌套搜索布局递归卡死、文字选择与导航手势冲突，并将媒体、字体、语音和存储文件 I/O 移出主线程。\n- 加固本地帖子并发写入、媒体事务崩溃恢复、备份校验与字体目录一致性。\n\n## 验证\n\n- GitHub Actions ci-ok 全部通过，包含单元测试、iOS 16 兼容检查、iPhone/iPad UI 测试和 Release 构建。\n- App 与扩展均为 1.4.14 (58)、arm64、最低 iOS 16.4；IPA 压缩结构正常且未签名。\n- 发帖和回帖夹具 UI 测试通过；本次未改动认证写入路径，因此未重复进行真实账号写入测试。"
+        },
+        {
+          "version": "1.4.13",
+          "date": "2026-08-20",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.13/TiebaPure-v1.4.13-unsigned.ipa",
+          "size": 3509096,
+          "localizedDescription": "## 修改内容\n\n- 修复多图帖子首图放大后停留在低清过渡图的问题，并增加受内存与帧数限制的 GIF 动画显示。\n- 修复回复倒序分页只作用于当前已加载页面的问题，并完善楼中楼进入动画、下拉/右滑退出和阅读位置恢复。\n- 修复 iOS 18 长按选择帖子文字时可能出现的布局卡死。\n- 修复登录账号发帖、回帖时 TBS 刷新失败的问题；恢复签名登录校验，并保留发送结果不明确时不自动重试的保护。\n\n## 验证\n\n- GitHub Actions `ci-ok` 全部通过。\n- 本地发布请求与身份夹具测试 48 项通过。\n- 真实账号发帖和回帖均验证成功。\n"
+        },
+        {
+          "version": "1.4.12",
+          "date": "2026-08-12",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.12/TiebaPure-v1.4.12-unsigned.ipa",
+          "size": 3490394,
+          "localizedDescription": "## 修改内容\n\n- 统一发帖、回帖与图片上传的请求身份，完善安全验证响应处理，并明确提示内容删除、账号受限或冻结风险。\n- 修复首页多层导航返回层级，支持从首页直接进入评论区和点赞，并优化显示模式设置。\n- 修复 iOS 18 深层导航及长按选择文字可能卡住的问题。\n- 压缩搜索与帖子回复筛选区域，统一楼层时间、IP 和楼中楼之间的间距。\n- 修复部分帖子主楼缺失的问题：自动补取，必要时显示首页摘要或明确错误，不再只显示评论；屏蔽主楼时显示对应状态。\n"
+        },
+        {
+          "version": "1.4.8",
+          "date": "2026-08-10",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.8/TiebaPure-v1.4.8-unsigned.ipa",
+          "size": 3335977,
+          "localizedDescription": "## 修改内容\n\n- 最低系统版本调整为 iOS 16.4，并补充标签页、下拉刷新、滚动状态、楼中楼退出和原生返回手势的兼容实现；iOS 18 及以上的现代交互与 iOS 26 Liquid Glass 保持不变。\n- 为浏览历史、最近贴吧、搜索历史、阅读位置和内容草稿增加 iOS 16 安全文件存储与可靠迁移，iOS 17 及以上继续使用 SwiftData。\n- 优化 iPad 横屏双栏布局，提升帖子列表的信息展示宽度，并修复兼容改造引入的栏宽回归。\n"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/infinityf4p/TiebaPure-iOS@main/TiebaPure/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png"
+    },
+    {
+      "name": "YouTube",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "driftywinds",
+      "subtitle": "YouTube 改版（YouMod + Tweaks）",
+      "version": "21.47.6",
+      "versionDate": "2026-11-24",
+      "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/70141015-6cd5-4c7e-90ad-7911d1cfd0YM.ipa",
+      "size": 136285843,
+      "localizedDescription": "YouTube 改版包（YouMod + Tweaks，driftywinds 源）。版本跟随上游托管仓更新。",
+      "versions": [
+        {
+          "version": "21.47.6",
+          "date": "2026-11-24",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/70141015-6cd5-4c7e-90ad-7911d1cfd0YM.ipa",
+          "size": 136285843,
+          "localizedDescription": "YouTube 改版包（YouMod + Tweaks，driftywinds 源）。版本跟随上游托管仓更新。"
+        },
+        {
+          "version": "21.46.3",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.39/7002adf2-0cdb-44ea-be53-bb54184846YM.ipa",
+          "size": 135588277,
+          "localizedDescription": "YouTube 改版包（YouMod + Tweaks，driftywinds 源）。版本跟随上游托管仓更新。"
+        },
+        {
+          "version": "0.38",
+          "date": "2026-11-09",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.38/1e7f2f6f-8d16-49cd-b1e8-e91f23d066YM.ipa",
+          "size": 134197755,
+          "localizedDescription": "YouTube 改版包（YouMod + Tweaks，driftywinds 源）。版本跟随上游托管仓更新。"
+        },
+        {
+          "version": "0.37",
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.37/f61b83c6-8b53-41a9-8c96-57f874c853YM.ipa",
+          "size": 132586619,
+          "localizedDescription": "YouTube 改版包（YouMod + Tweaks，driftywinds 源）。版本跟随上游托管仓更新。"
+        },
+        {
+          "version": "0.36",
+          "date": "2026-10-23",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.36/1c4412f3-3346-4c3b-b0c0-d1bdbca33fYM.ipa",
+          "size": 132159466,
+          "localizedDescription": "YouTube 改版包（YouMod + Tweaks，driftywinds 源）。版本跟随上游托管仓更新。"
+        }
+      ],
+      "iconURL": "https://github.com/driftywinds.png"
+    },
+    {
+      "name": "玻璃助手",
+      "bundleIdentifier": "com.ssdsl.qqglasshelper",
+      "developerName": "OByteDance",
+      "subtitle": "给微信/QQ/X/微博强制开液态玻璃",
+      "version": "1.5.2",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://github.com/OByteDance/QQGlassHelper/releases/download/v1.5.2/QQGlassHelper_1.5.2.ipa",
+      "size": 1170480,
+      "localizedDescription": "给微信、QQ、X、微博强制开启 Liquid Glass 液态玻璃效果。",
+      "versions": [
+        {
+          "version": "1.5.2",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/OByteDance/QQGlassHelper/releases/download/v1.5.2/QQGlassHelper_1.5.2.ipa",
+          "size": 1170480,
+          "localizedDescription": "QQGlassHelper 1.5.2 — force Liquid Glass on WeChat, QQ, X and Weibo (iOS). Requires iOS 26 – iOS 27.3 beta1; uses the worse_query sandbox escape; the signing certificate needs the AppGroup entitlement. Source: Telegram channel @iosjumo (https://t.me/iosjumo)."
+        }
+      ],
+      "iconURL": "https://github.com/OByteDance.png"
     }
   ]
 }
