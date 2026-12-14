@@ -418,17 +418,17 @@
       "developerName": "LiveContainer",
       "subtitle": "在一个 App 内运行未安装的 iOS 应用",
       "version": "3.8.15",
-      "versionDate": "2026-12-05",
+      "versionDate": "2026-12-14",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-      "size": 3073442,
+      "size": 3074007,
       "localizedDescription": "在一个 App 内运行未安装的 iOS 应用（独立版）。",
       "versions": [
         {
           "version": "3.8.15",
-          "date": "2026-12-05",
+          "date": "2026-12-14",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "size": 3073442,
-          "localizedDescription": "**Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1)."
+          "size": 3074007,
+          "localizedDescription": "**Commit:** [5c4900e1f20d802c043646f55c93c66dcd131db0](https://github.com/LiveContainer/LiveContainer/commit/5c4900e1f20d802c043646f55c93c66dcd131db0)\n**Message:** fix #1794\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/49201207089/attempts/1)."
         },
         {
           "version": "3.8.0",
@@ -1146,6 +1146,55 @@
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/mumu.pduola.HDManager.png"
+    },
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "subtitle": "关通话录音提示音（hotd0g）",
+      "version": "3.0.6",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.6/airbeep-v3.0.6-unsigned.ipa",
+      "size": 255855,
+      "localizedDescription": "基于 hotd0g 沙盒逃逸，关掉 iOS 通话录音的开始/结束提示音，一个开关静音、再关恢复原文件（自动备份）。无需配对文件/LocalDevVPN。iOS/iPadOS 26.0–27.3 RC，之后版本未经测试但不拦截。",
+      "versions": [
+        {
+          "version": "3.0.6",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.6/airbeep-v3.0.6-unsigned.ipa",
+          "size": 255855,
+          "localizedDescription": "### English / Changed\n- **System requirement raised to iOS/iPadOS 26.0.** Supported range is now\n  iOS/iPadOS 26.0–27.3 RC; later versions are untested but not blocked.\n  Versions below 26.0 cannot install or run the app. The hotd0g\n  vulnerability cannot access `/private/var/mobile/Library` on iOS 18;\n  on iOS 18.1–18.7, use the old airlift-based\n  [v2.5.2](https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2) instead.\n\n---\n\n### 中文 / 变更\n- **系统要求提高到 iOS/iPadOS 26.0。** 支持范围改为\n  iOS/iPadOS 26.0–27.3 RC，之后的版本未经测试但不拦截。\n  低于 26.0 的版本无法安装或运行。hotd0g 漏洞在 iOS 18 上不支持\n  访问 `/private/var/mobile/Library`；iOS 18.1–18.7 推荐使用旧漏洞\n  airlift 的 [v2.5.2](https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2)。\n"
+        },
+        {
+          "version": "3.0.5",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
+          "size": 260357,
+          "localizedDescription": "## [3.0.5] - 2026-12-13\n\n### English / Improved\n- **iCloud Drive hint.** If detection fails because the carrier bookmark\n  cannot be built, the home screen now suggests opening the Files app and\n  creating any folder or file in iCloud Drive, then trying again. A standing\n  note also reminds you to make sure iCloud Drive is turned on for the\n  system Files app.\n\n---\n\n### 中文 / 优化\n- **iCloud 云盘提示。** 因 carrier bookmark 无法建立导致检测失败时，首页\n  会提示打开「文件」App，在 iCloud 云盘里随便新建一个文件夹或文件后\n  再试；下方注释常驻提醒：请确保系统「文件」App 的 iCloud 云盘处于\n  开启状态。\n\n---\n\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / later versions untested, not blocked）。\n"
+        },
+        {
+          "version": "3.0.4",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.4/airbeep-v3.0.4-unsigned.ipa",
+          "size": 259932,
+          "localizedDescription": "## [3.0.4] - 2026-12-12\n\n### English / Improved\n- **Much smaller app.** Switched to a traditional light/dark icon set; the\n  download shrinks from about 5.3 MB to about 260 KB.\n- **Clearer home screen.** The lock switch is now **Lock cache**, with\n  preventing system write-back explained in its subtitle, and a note to\n  always unlock the cache before uninstalling the app.\n- **Detection failures now explain themselves.** If the current tone state\n  cannot be detected, the home screen shows why the switches are unavailable\n  and links straight to the log.\n- Built with the iOS 27.1 SDK.\n\n---\n\n### 中文 / 优化\n- **包体积大幅减小。** 图标换回传统浅/深图标集，安装包从约 5.3 MB 降到\n  约 260 KB。\n- **首页文案更清楚。** 锁定开关改名为**锁定缓存**，防系统写回写在开关\n  小字里，并新增注释：卸载软件前一定要先解锁缓存。\n- **检测失败有明确提示。** 无法检测当前提示音状态时，首页会说明开关为什么\n  不可用，并可直达日志。\n- 采用 iOS 27."
+        },
+        {
+          "version": "3.0.3",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.3/airbeep-v3.0.3-unsigned.ipa",
+          "size": 5274656,
+          "localizedDescription": "## [3.0.3] - 2026-12-12\n\n### English / Added\n- **Dark app icon.** The icon now follows the system appearance, with a\n  redesigned glyph.\n- Open-source acknowledgements now include WCLab.\n\n### English / Improved\n- **No Siri entitlement needed, any certificate works, including\n  self-signed.** Connection attempts are retried with the known combinations\n  before reporting failure.\n\n---\n\n### 中文 / 新增\n- **深色图标。** 图标跟随系统外观，并重新设计了图形。\n- 开源项目致谢新增 WCLab。\n\n### 中文 / 优化\n- **不再需要 Siri 权限，不挑证书，自签也能用。** 连接失败时先按已知\n  组合自动重试，仍失败才报错。\n"
+        },
+        {
+          "version": "3.0.2",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.2/airbeep-v3.0.2-unsigned.ipa",
+          "size": 2791863,
+          "localizedDescription": "## [3.0.2] - 2026-12-12\n\n### English / Added\n- **Log browser.** The About page now opens the runtime log in the app:\n  error lines are highlighted, with an errors-only filter, refresh, and\n  export. When something fails, the log shows whether it is the signature,\n  the system, or AirBeep.\n- When the system connection fails, the log and the error message now report\n  the running signature, including whether the Siri entitlement is present.\n\n---\n\n### 中文 / 新增\n- **日志浏览。** 关于页可在应用内查看运行日志：错误行标红，可只看错误、\n  刷新和导出。出错时看日志即可判断是签名、系统还是 AirBeep 的问题。\n- 系统连接失败时，日志和错误提示会报告当前签名信息，包括 Siri 权限\n  是否存在。\n"
+        }
+      ],
+      "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/com.linkpass888.airbeep.png"
     }
   ]
 }
