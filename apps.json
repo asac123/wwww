@@ -935,12 +935,19 @@
       "bundleIdentifier": "dev.kryvanta.idesk",
       "developerName": "Kryvanta",
       "subtitle": "iPhone/iPad 桌面模式：外接显示器上用窗口、浏览器和文件",
-      "version": "0.7.5",
-      "versionDate": "2026-12-10",
-      "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.5/iDesk-0.7.5.ipa",
-      "size": 13048963,
+      "version": "0.8.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.8.0/iDesk-0.8.0.ipa",
+      "size": 8429653,
       "localizedDescription": "iPhone 和 iPad 的桌面模式：在外接显示器或浏览器里使用可移动窗口、浏览器、文件和小组件，还能直接运行 IPA 应用，无需越狱。",
       "versions": [
+        {
+          "version": "0.8.0",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.8.0/iDesk-0.8.0.ipa",
+          "size": 8429653,
+          "localizedDescription": "## What's Changed\n\n- feat(security): harden laptop display and SSH TOFU, remove embedded iSH and mini-apps (v0.8.0)\n\n## Install\n\n1. Download **iDesk-0.8.0.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-0.8.0.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sang HDMI/DisplayPort, hoặc bấm **Laptop** để mở trong trình duyệt qua Wi-Fi.\n\nChạy app iOS bên trong iDesk: xem [Chạy IPA App](https://github.com/Kryvanta/iDesk/blob/main/README.vi.md#chạy-ipa-"
+        },
         {
           "version": "0.7.5",
           "date": "2026-12-10",
@@ -968,13 +975,6 @@
           "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.2/iDesk-0.7.2.ipa",
           "size": 10950713,
           "localizedDescription": "## What's Changed\n\n- refactor: remove test artifacts, deduplicate shared helpers, and harden guest runtime\n- feat(i18n): add Simplified Chinese (zh-Hans) localization\n\n## Install\n\n1. Download **iDesk-0.7.2.ipa** below. It is unsigned.\n2. Open it in a signing app (ESign, Feather, Scarlet, etc.), sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [iOS apps from IPA files](https://github.com/Kryvanta/iDesk#ios-apps-from-ipa-files).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.2.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký (ESign, Feather, Scarlet...), ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sang HDMI/DisplayPort, hoặc bấm **Laptop** để mở trong trình duyệt "
-        },
-        {
-          "version": "0.7.1",
-          "date": "2026-12-06",
-          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.1/iDesk-0.7.1.ipa",
-          "size": 10920889,
-          "localizedDescription": "## What's Changed\n\n- chore: optimize codebase, remove dead files, and bump to 0.7.1\n\n## Install\n\n1. Download **iDesk-0.7.1.ipa** below. It is unsigned.\n2. Open it in a signing app (ESign, Feather, Scarlet, etc.), sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [iOS apps from IPA files](https://github.com/Kryvanta/iDesk#ios-apps-from-ipa-files).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.1.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký (ESign, Feather, Scarlet...), ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sang HDMI/DisplayPort, hoặc bấm **Laptop** để mở trong trình duyệt qua Wi-Fi.\n\nChạy app iOS bên trong iDesk: xem [App iOS từ file IPA](https://github."
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/iDesk.png"
@@ -1089,12 +1089,19 @@
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
       "subtitle": "iOS 系统美化工具：钱包卡面、状态栏、图标替换",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "versionDate": "2026-12-14",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
-      "size": 1545858,
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
+      "size": 1549340,
       "localizedDescription": "免越狱 iOS 自定义工具（基于 hotd0g 漏洞）。可更换 Apple Wallet 卡面图、替换主屏幕 App 图标、改状态栏运营商/信号/时钟/电量显示、关通话录音提示音、冻结时钟秒针、开 Metal 性能 HUD，内置注销（respring）与日志查看。支持简体中文。iOS 16.0–27.3 RC。",
       "versions": [
+        {
+          "version": "0.2.2",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
+          "size": 1549340,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.\n\n"
+        },
         {
           "version": "0.2.1",
           "date": "2026-12-14",
@@ -1122,13 +1129,6 @@
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.9/Facet_0.1.9.ipa",
           "size": 966982,
           "localizedDescription": "## What's New in v0.1.9\n\n- **Control Center Widgets (iOS 18+)**: added **Clear Badges & Respring** (configurable for all apps or a single app), **Clear All App Badges**, and **Refresh SpringBoard** buttons.\n- **Shortcuts (App Intents)**: added **Clear Badges & Respring**, **Clear All App Badges**, **Clear App Badge** (pick any single app), and **Refresh SpringBoard** actions.\n- **System Tweaks**: moved **Show seconds in system time (`HH:mm:ss`)** into its own **Date & Time** section and clarified it does not affect the status bar.\n\n### 更新内容\n- **控制中心小组件（iOS 18+）**：新增「清空角标并注销」（支持留空清全部或单独指定单个 App）、「一键清除全部红点角标」与「刷新 SpringBoard」三个按钮。\n- **快捷指令（App Intents）**：新增「清空角标并注销」（支持单个或全部）、「一键清除全部红点角标」、「清除单个应用红点角标」与「刷新 SpringBoard」动作。\n- **系统调整**：将「系统时间显示秒数（`HH:mm:ss`）」移入独立「日期与时间」分组，并注明不含状态栏。"
-        },
-        {
-          "version": "0.1.8",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.5.ipa",
-          "size": 820975,
-          "localizedDescription": "## What's New in v0.1.8\n\n- **App Badges**: customize Home Screen red notification badges (any number or text) or clear all badges at once.\n- **Camera**: dedicated Camera tool with verified customer-build switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators / shutter speed / white balance, Dual front & rear video).\n- **System Tweaks**: renamed from SpringBoard Tweaks and added **Show seconds in system time (`HH:mm:ss`)** with force-restart guidance.\n\n### 更新内容\n- **应用红点角标**：支持自定义任意 App 的桌面红点数字或文字，或一键清除全部红点角标。\n- **相机**：独立「相机」入口，提供已验证的原生相机隐藏开关（实时直方图、长焦画中画小窗、取景框专业参数指示器 / 快门速度 / 白平衡、前后双摄同时录像）。\n- **系统调整**：原「SpringBoard 调整」更名为「系统调整」，新增「系统时间显示秒数（`HH:mm:ss`）」，并优化应用/还原后的强制重启提示。"
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/com.huami.facet.png"
@@ -1138,12 +1138,19 @@
       "bundleIdentifier": "mumu.pduola.HDManager",
       "developerName": "hseons",
       "subtitle": "App 数据管理/备份/清理（hotd0g，无需 App Group）",
-      "version": "0.7.1",
-      "versionDate": "2026-12-13",
-      "downloadURL": "https://github.com/hseons/HDManager/releases/download/v0.7.1/HDmanager-0.7.1.ipa",
-      "size": 2034374,
+      "version": "0.7.1-1",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/hseons/HDManager/releases/download/v0.7.1-1/HDmanager-0.7.1-1.ipa",
+      "size": 1779246,
       "localizedDescription": "基于 hotd0g 沙盒逃逸的 App 数据管理工具：按 App 查看、备份/恢复、清理应用数据，无需 App Group。iOS 16.0–27.3 RC。签名时 bundle id 须与描述文件 App ID 一致。",
       "versions": [
+        {
+          "version": "0.7.1-1",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/hseons/HDManager/releases/download/v0.7.1-1/HDmanager-0.7.1-1.ipa",
+          "size": 1779246,
+          "localizedDescription": "# HDmanager 0.7.1-1\n\nHDmanager is a separately maintained iOS app data manager powered by [hotd0g](https://github.com/lostfnm/hotd0g). **Minimum deployment target: iOS 16.0.** The versions listed by hotd0g upstream are not a list of iOS versions tested with HDmanager.\n\n- Add blobswap / hotd0g sandbox-token activation for app containers, `Media`, and `Library`.\n- Import issued tokens from the clipboard, consume them on launch, and use the activated roots before a normal hotd0g grant.\n- Add token status and clearing controls, active-path display, project links, and GPL attribution.\n- Add the release badge to the English and Simplified Chinese READMEs.\n\nThis release passed local tests, a simulator Debug build, and an unsigned device-target Release build. **Token lifetime across reboots, re-si"
+        },
         {
           "version": "0.7.1",
           "date": "2026-12-13",
