@@ -1082,12 +1082,26 @@
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
       "subtitle": "iOS 系统美化工具：钱包卡面、状态栏、图标替换",
-      "version": "0.1.10",
-      "versionDate": "2026-12-13",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
-      "size": 980404,
+      "version": "0.2.1",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
+      "size": 1544181,
       "localizedDescription": "免越狱 iOS 自定义工具（基于 hotd0g 漏洞）。可更换 Apple Wallet 卡面图、替换主屏幕 App 图标、改状态栏运营商/信号/时钟/电量显示、关通话录音提示音、冻结时钟秒针、开 Metal 性能 HUD，内置注销（respring）与日志查看。支持简体中文。iOS 16.0–27.3 RC。",
       "versions": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
+          "size": 1544181,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.1/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted / plain-HTTP (`http://…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.\n\n"
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.0/Facet_0.2.0.ipa",
+          "size": 1544133,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.0/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **AI Home Organizer**: reads and writes the Home Screen layout directly via `hotd0g` — no pairing, no computer, no VPN tunnel — and applies via a NeoSpring refresh.\n  - Conversational organizing over any OpenAI-compatible endpoint (SSE streaming; works with DeepSeek / OpenAI / OpenRouter / Gemini, etc.) with a customizable style prompt; live reasoning display with a \"Thinking Ns / Thought for Ns\" timer, collapsed by default and expandable to the full chain.\n  - Composer uses native iOS 26 Liquid Glass (interactive), expands to a large editor on focus, switches models from a picker, attaches reference images (vision models), and the send button becomes a stop button while generating.\n  - Previe"
+        },
         {
           "version": "0.1.10",
           "date": "2026-12-13",
@@ -1108,20 +1122,6 @@
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.5.ipa",
           "size": 820975,
           "localizedDescription": "## What's New in v0.1.8\n\n- **App Badges**: customize Home Screen red notification badges (any number or text) or clear all badges at once.\n- **Camera**: dedicated Camera tool with verified customer-build switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators / shutter speed / white balance, Dual front & rear video).\n- **System Tweaks**: renamed from SpringBoard Tweaks and added **Show seconds in system time (`HH:mm:ss`)** with force-restart guidance.\n\n### 更新内容\n- **应用红点角标**：支持自定义任意 App 的桌面红点数字或文字，或一键清除全部红点角标。\n- **相机**：独立「相机」入口，提供已验证的原生相机隐藏开关（实时直方图、长焦画中画小窗、取景框专业参数指示器 / 快门速度 / 白平衡、前后双摄同时录像）。\n- **系统调整**：原「SpringBoard 调整」更名为「系统调整」，新增「系统时间显示秒数（`HH:mm:ss`）」，并优化应用/还原后的强制重启提示。"
-        },
-        {
-          "version": "0.1.7",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.7/Facet_0.1.7.ipa",
-          "size": 787925,
-          "localizedDescription": "### Added\n- **Status Bar (iOS 27+)**: cellular **Network type** selector (`5G`, `5GA`, `5G+`, `5G UW`, `5G UC`, `5GE`, `4G`, `LTE`, `LTE-A`, `LTE+`, `3G`, `EDGE`, `GPRS`, `1x`, `Satellite`, `None`), defaulting to `5G`.\n- **Status Bar (iOS 27+)**: **Hide Bluetooth** toggle (`STStatusBarDataBluetoothEntry`)."
-        },
-        {
-          "version": "0.1.6",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.6/Facet_0.1.5.ipa",
-          "size": 752452,
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.1.6/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- **Status Bar Restore**: always remove `StatusBarOverrides.archive` and `statusBarOverrides` directly (with read-back verification) instead of writing back a potentially stale backup from a previous install/re-sign, and keep the restore button always visible.\n- **Disclaimer**: strengthened the first-run risk warning to explicitly call out device backup, Recovery Mode / bootloop risk, and user responsibility.\n\n"
         }
       ],
       "iconURL": "https://cdn.jsdelivr.net/gh/asac123/wwww@main/icons/com.huami.facet.png"
